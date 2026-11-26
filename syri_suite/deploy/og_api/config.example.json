@@ -1,0 +1,15 @@
+{
+  "_说明": "复制本文件为 config.json 后填入实际值。config.json 已在 .gitignore 中，不入库。",
+  "token": "<随机长串，客户端与服务端必须一致>",
+  "host": "127.0.0.1",
+  "port": 8099,
+  "slots": 2,
+  "orthofinder_env": "/home/share/og/env",
+  "max_seqs_per_file": 5000,
+  "max_total_seqs": 30000,
+  "max_file_bytes": 67108864,
+  "job_timeout_sec": 1800,
+  "min_free_gb": 1.0,
+  "keep_days": 7,
+  "max_species": 50
+}

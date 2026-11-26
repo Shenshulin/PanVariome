@@ -1,0 +1,32 @@
+[Unit]
+Description=OrthoFinder Online Compute API (og_api)
+Documentation=file:///home/share/og/api/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/home/share/og/api
+# 必须用 conda 环境里的解释器：系统 python 只有 3.8，且 orthofinder 依赖 env 里的包
+ExecStart=/home/share/og/env/bin/python /home/share/og/api/server.py
+Restart=always
+RestartSec=5
+# 服务本身很轻，但它会 fork orthofinder（实测单任务峰值 336 MB，2 并发）
+# 给 2G 上限，留出余量给常驻的 RStudio Server + nginx + mysqld（约 1.1 GB）
+MemoryMax=2G
+TasksMax=512
+
+StandardOutput=append:/home/share/og/api/server.log
+StandardError=append:/home/share/og/api/server.log
+
+# 只读系统目录，可写任务目录
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=/home/share/og/api /home/share/og/env
+
+[Install]
+WantedBy=multi-user.target

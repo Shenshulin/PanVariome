@@ -1,0 +1,14 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+B_full               -             85 PanVariomeFamily     -             85   1.4e-61  192.3   3.7   1   1   5.2e-62   1.6e-61  192.1   3.7     1    85     1    85     1    85 1.00 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      family.hmm
+# Target file:     proteome_Species_B.faa
+# Option settings: D:\syri\syri_suite\tools\windows\hmmer\bin\hmmsearch.exe --tblout s01_Species_B.tblout --domtblout s01_Species_B.domtblout --notextw -E 10 --domE 10 --cpu 2 family.hmm proteome_Species_B.faa 
+# Current dir:     [unknown]
+# Date:            Sat Nov  7 16:06:43 2026
+# [ok]

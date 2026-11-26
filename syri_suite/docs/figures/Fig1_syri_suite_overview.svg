@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="183.0mm" height="182.0mm" viewBox="0 0 183.0 182.0" version="1.1">
+<rect width="183.0" height="182.0" fill="#FFFFFF"/>
+<text x="4.00" y="7.00" font-size="3.246" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">a</text>
+<text x="9.50" y="7.00" font-size="2.681" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Analysis workflow of the two analysis modules</text>
+<rect x="4.00" y="16.20" width="6.00" height="1.20" rx="0.6" fill="none" stroke="#2F6BA8" stroke-width="0.42"/>
+<line x1="5.90" y1="16.20" x2="5.90" y2="17.40" stroke="#2F6BA8" stroke-width="0.55" stroke-linecap="round"/>
+<line x1="7.70" y1="16.20" x2="7.70" y2="17.40" stroke="#2F6BA8" stroke-width="0.55" stroke-linecap="round"/>
+<text x="12.00" y="16.80" font-size="2.293" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">STRUCTURAL VARIATION MODULE</text>
+<rect x="4.00" y="21.50" width="40.00" height="27.00" rx="1.8" fill="#E9F2FA" stroke="#2F6BA8" stroke-width="0.3"/>
+<rect x="17.50" y="25.50" width="13.00" height="1.35" rx="0.675" fill="none" stroke="#2F6BA8" stroke-width="0.42"/>
+<rect x="17.50" y="30.95" width="7.54" height="1.35" rx="0.675" fill="none" stroke="#2F6BA8" stroke-width="0.42"/>
+<rect x="26.60" y="30.95" width="3.90" height="1.35" rx="0.675" fill="none" stroke="#2F6BA8" stroke-width="0.42"/>
+<line x1="19.40" y1="26.85" x2="20.90" y2="30.95" stroke="#2F6BA8" stroke-width="0.28" stroke-linecap="round" stroke-dasharray="0.7 0.55" opacity="0.5"/>
+<line x1="23.80" y1="26.85" x2="24.40" y2="30.95" stroke="#2F6BA8" stroke-width="0.28" stroke-linecap="round" stroke-dasharray="0.7 0.55" opacity="0.5"/>
+<line x1="27.30" y1="26.85" x2="28.50" y2="30.95" stroke="#2F6BA8" stroke-width="0.28" stroke-linecap="round" stroke-dasharray="0.7 0.55" opacity="0.5"/>
+<text x="24.00" y="35.60" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">SYRI outputs</text>
+<text x="24.00" y="39.20" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">.out whole-genome alignments</text>
+<text x="24.00" y="41.75" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">GFF3 gene annotation</text>
+<rect x="49.00" y="21.50" width="36.00" height="27.00" rx="1.8" fill="#FDF3E3" stroke="#B9761E" stroke-width="0.3"/>
+<path d="M 60.60,25.90 L 66.40,25.90 L 64.45,29.10 L 64.45,31.90 L 62.55,31.90 L 62.55,29.10 Z" fill="none" stroke="#B9761E" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="70.90" cy="26.40" rx="2.30" ry="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.42"/>
+<line x1="68.60" y1="26.40" x2="68.60" y2="31.40" stroke="#B9761E" stroke-width="0.42" stroke-linecap="round"/>
+<line x1="73.20" y1="26.40" x2="73.20" y2="31.40" stroke="#B9761E" stroke-width="0.42" stroke-linecap="round"/>
+<path d="M 68.60,31.40 A 2.3 0.82 0 0 0 73.20,31.40" fill="none" stroke="#B9761E" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 68.60,28.80 A 2.3 0.82 0 0 0 73.20,28.80" fill="none" stroke="#B9761E" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round" opacity="0.55"/>
+<text x="67.00" y="35.60" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">Preprocessing</text>
+<text x="67.00" y="39.20" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">5 SV classes, length ≥ 10 bp</text>
+<text x="67.00" y="41.75" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">build SQLite index</text>
+<rect x="90.00" y="21.50" width="44.00" height="27.00" rx="1.8" fill="#EAF4EC" stroke="#2F7D4F" stroke-width="0.3"/>
+<rect x="105.50" y="26.70" width="13.00" height="3.20" rx="0.7" fill="none" stroke="#2F7D4F" stroke-width="0.45"/>
+<rect x="105.75" y="27.05" width="2.00" height="2.50" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.2"/>
+<rect x="107.95" y="27.05" width="1.40" height="2.50" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.45"/>
+<rect x="109.55" y="27.05" width="2.50" height="2.50" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.14"/>
+<rect x="112.25" y="27.05" width="1.20" height="2.50" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.52"/>
+<rect x="113.65" y="27.05" width="2.30" height="2.50" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.26"/>
+<rect x="116.15" y="27.05" width="1.20" height="2.50" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.4"/>
+<line x1="109.80" y1="29.90" x2="109.80" y2="31.80" stroke="#2F7D4F" stroke-width="0.62" stroke-linecap="round"/>
+<line x1="110.80" y1="29.90" x2="110.80" y2="31.80" stroke="#2F7D4F" stroke-width="0.62" stroke-linecap="round"/>
+<line x1="114.60" y1="29.90" x2="114.60" y2="30.90" stroke="#2F7D4F" stroke-width="0.34" stroke-linecap="round" opacity="0.85"/>
+<path d="M 113.90,30.90 l 0.7,0.85 l 0.7,-0.85 Z" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<text x="112.00" y="35.60" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">SV analytics</text>
+<text x="112.00" y="39.20" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">type counts · length density</text>
+<text x="112.00" y="41.75" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">shared SVs · gene-window counts</text>
+<rect x="139.00" y="21.50" width="40.00" height="27.00" rx="1.8" fill="#F1ECF8" stroke="#5F4B8B" stroke-width="0.3"/>
+<rect x="152.70" y="25.30" width="12.60" height="7.20" rx="1.0" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<line x1="152.70" y1="27.00" x2="165.30" y2="27.00" stroke="#5F4B8B" stroke-width="0.3" stroke-linecap="round" opacity="0.55"/>
+<circle cx="153.50" cy="26.15" r="0.28" fill="none" stroke="#5F4B8B" stroke-width="0.42" opacity="0.55"/>
+<circle cx="154.55" cy="26.15" r="0.28" fill="none" stroke="#5F4B8B" stroke-width="0.42" opacity="0.55"/>
+<rect x="154.10" y="30.30" width="1.15" height="1.50" rx="0.15" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<rect x="155.60" y="29.00" width="1.15" height="2.80" rx="0.15" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<rect x="157.10" y="29.70" width="1.15" height="2.10" rx="0.15" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<circle cx="162.20" cy="29.60" r="1.60" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<path d="M 162.20,29.60 l 0,-2.1" fill="none" stroke="#5F4B8B" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 162.20,29.60 l 1.6,0.7" fill="none" stroke="#5F4B8B" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="159.00" y="35.60" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">7 interactive views</text>
+<text x="159.00" y="39.20" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">dashboard · statistics · plots</text>
+<text x="159.00" y="41.75" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">gene query · SV details</text>
+<text x="159.00" y="44.30" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">gene annotation</text>
+<text x="159.00" y="47.00" font-size="2.011" font-weight="normal" font-style="italic" fill="#6B7280" text-anchor="middle" dominant-baseline="central">PNG / PDF / SVG / CSV</text>
+<circle cx="6.10" cy="54.00" r="1.45" fill="none" stroke="#2F7D4F" stroke-width="0.4" opacity="0.85"/>
+<circle cx="7.90" cy="54.00" r="1.45" fill="none" stroke="#2F7D4F" stroke-width="0.4" opacity="0.85"/>
+<circle cx="7.00" cy="55.00" r="1.45" fill="none" stroke="#2F7D4F" stroke-width="0.4" opacity="0.85"/>
+<text x="12.00" y="54.30" font-size="2.293" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">PANGENOME MODULE</text>
+<rect x="4.00" y="59.00" width="40.00" height="27.00" rx="1.8" fill="#E9F2FA" stroke="#2F6BA8" stroke-width="0.3"/>
+<rect x="18.10" y="63.00" width="11.80" height="6.80" rx="0.6" fill="none" stroke="#2F6BA8" stroke-width="0.42"/>
+<rect x="18.10" y="63.00" width="11.80" height="1.80" rx="0.6" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.14"/>
+<line x1="18.10" y1="66.00" x2="29.90" y2="66.00" stroke="#2F6BA8" stroke-width="0.26" stroke-linecap="round" opacity="0.55"/>
+<line x1="18.10" y1="67.80" x2="29.90" y2="67.80" stroke="#2F6BA8" stroke-width="0.26" stroke-linecap="round" opacity="0.55"/>
+<line x1="21.60" y1="63.00" x2="21.60" y2="69.80" stroke="#2F6BA8" stroke-width="0.26" stroke-linecap="round" opacity="0.55"/>
+<line x1="25.20" y1="63.00" x2="25.20" y2="69.80" stroke="#2F6BA8" stroke-width="0.26" stroke-linecap="round" opacity="0.55"/>
+<text x="24.00" y="73.10" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">Orthology input</text>
+<text x="24.00" y="76.70" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">GeneCount + trait table</text>
+<text x="24.00" y="79.25" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">protein FASTA of a gene family</text>
+<rect x="49.00" y="59.00" width="36.00" height="27.00" rx="1.8" fill="#FDF3E3" stroke="#B9761E" stroke-width="0.3"/>
+<line x1="62.40" y1="64.70" x2="65.10" y2="63.50" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<line x1="65.10" y1="63.50" x2="66.30" y2="67.30" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<line x1="66.30" y1="67.30" x2="69.00" y2="65.20" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<line x1="69.00" y1="65.20" x2="71.50" y2="68.00" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<line x1="66.30" y1="67.30" x2="67.80" y2="69.40" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<line x1="65.10" y1="63.50" x2="69.00" y2="65.20" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<line x1="62.40" y1="64.70" x2="66.30" y2="67.30" stroke="#B9761E" stroke-width="0.28" stroke-linecap="round" opacity="0.55"/>
+<circle cx="62.40" cy="64.70" r="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.4"/>
+<circle cx="65.10" cy="63.50" r="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.4"/>
+<circle cx="66.30" cy="67.30" r="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.4"/>
+<circle cx="69.00" cy="65.20" r="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.4"/>
+<circle cx="71.50" cy="68.00" r="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.4"/>
+<circle cx="67.80" cy="69.40" r="0.82" fill="#FFFFFF" stroke="#B9761E" stroke-width="0.4"/>
+<text x="67.00" y="73.10" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">Preprocessing</text>
+<text x="67.00" y="76.70" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">orthologr + DIAMOND2 (RBH)</text>
+<text x="67.00" y="79.25" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">derive OG matrix</text>
+<rect x="90.00" y="59.00" width="44.00" height="27.00" rx="1.8" fill="#EAF4EC" stroke="#2F7D4F" stroke-width="0.3"/>
+<rect x="106.30" y="63.45" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.14"/>
+<rect x="108.23" y="63.45" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.34"/>
+<rect x="110.16" y="63.45" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.68"/>
+<rect x="112.09" y="63.45" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.88"/>
+<rect x="114.02" y="63.45" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.4"/>
+<rect x="115.95" y="63.45" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.2"/>
+<rect x="106.30" y="65.48" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.2"/>
+<rect x="108.23" y="65.48" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.54"/>
+<rect x="110.16" y="65.48" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.84"/>
+<rect x="112.09" y="65.48" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.58"/>
+<rect x="114.02" y="65.48" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.3"/>
+<rect x="115.95" y="65.48" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.14"/>
+<rect x="106.30" y="67.51" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.12"/>
+<rect x="108.23" y="67.51" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.24"/>
+<rect x="110.16" y="67.51" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.48"/>
+<rect x="112.09" y="67.51" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.72"/>
+<rect x="114.02" y="67.51" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.44"/>
+<rect x="115.95" y="67.51" width="1.75" height="1.85" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.26"/>
+<text x="112.00" y="73.10" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">Pangenome analytics</text>
+<text x="112.00" y="76.70" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">occupancy · copy number</text>
+<text x="112.00" y="79.25" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">core–pan curve · OG–trait test</text>
+<rect x="139.00" y="59.00" width="40.00" height="27.00" rx="1.8" fill="#F1ECF8" stroke="#5F4B8B" stroke-width="0.3"/>
+<rect x="152.70" y="62.80" width="12.60" height="7.20" rx="1.0" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<line x1="152.70" y1="64.50" x2="165.30" y2="64.50" stroke="#5F4B8B" stroke-width="0.3" stroke-linecap="round" opacity="0.55"/>
+<circle cx="153.50" cy="63.65" r="0.28" fill="none" stroke="#5F4B8B" stroke-width="0.42" opacity="0.55"/>
+<circle cx="154.55" cy="63.65" r="0.28" fill="none" stroke="#5F4B8B" stroke-width="0.42" opacity="0.55"/>
+<rect x="153.40" y="65.65" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.14"/>
+<rect x="154.95" y="65.65" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.5800000000000001"/>
+<rect x="156.50" y="65.65" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.36"/>
+<rect x="158.05" y="65.65" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.14"/>
+<rect x="159.60" y="65.65" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.5800000000000001"/>
+<rect x="161.15" y="65.65" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.36"/>
+<rect x="153.40" y="67.00" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.36"/>
+<rect x="154.95" y="67.00" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.14"/>
+<rect x="156.50" y="67.00" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.5800000000000001"/>
+<rect x="158.05" y="67.00" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.36"/>
+<rect x="159.60" y="67.00" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.14"/>
+<rect x="161.15" y="67.00" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.5800000000000001"/>
+<rect x="153.40" y="68.35" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.5800000000000001"/>
+<rect x="154.95" y="68.35" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.36"/>
+<rect x="156.50" y="68.35" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.14"/>
+<rect x="158.05" y="68.35" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.5800000000000001"/>
+<rect x="159.60" y="68.35" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.36"/>
+<rect x="161.15" y="68.35" width="1.35" height="1.15" rx="0.15" fill="#5F4B8B" stroke="#5F4B8B" stroke-width="0" opacity="0.14"/>
+<circle cx="162.40" cy="67.00" r="1.50" fill="none" stroke="#5F4B8B" stroke-width="0.42"/>
+<path d="M 162.40,67.00 l 0,-2.0" fill="none" stroke="#5F4B8B" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 162.40,67.00 l 1.5,0.6" fill="none" stroke="#5F4B8B" stroke-width="0.3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="159.00" y="73.10" font-size="2.470" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">8 interactive views</text>
+<text x="159.00" y="76.70" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">composition · core–pan</text>
+<text x="159.00" y="79.25" font-size="2.187" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="middle" dominant-baseline="central">heatmap · association</text>
+<text x="159.00" y="81.95" font-size="2.011" font-weight="normal" font-style="italic" fill="#6B7280" text-anchor="middle" dominant-baseline="central">PNG / PDF / SVG / CSV</text>
+<line x1="44.55" y1="35.00" x2="46.90" y2="35.00" stroke="#8A94A6" stroke-width="0.26" stroke-linecap="round"/>
+<polygon points="48.45,35.00 46.90,34.38 46.90,35.62" fill="#8A94A6"/>
+<line x1="44.55" y1="72.50" x2="46.90" y2="72.50" stroke="#8A94A6" stroke-width="0.26" stroke-linecap="round"/>
+<polygon points="48.45,72.50 46.90,71.88 46.90,73.12" fill="#8A94A6"/>
+<line x1="85.55" y1="35.00" x2="87.90" y2="35.00" stroke="#8A94A6" stroke-width="0.26" stroke-linecap="round"/>
+<polygon points="89.45,35.00 87.90,34.38 87.90,35.62" fill="#8A94A6"/>
+<line x1="85.55" y1="72.50" x2="87.90" y2="72.50" stroke="#8A94A6" stroke-width="0.26" stroke-linecap="round"/>
+<polygon points="89.45,72.50 87.90,71.88 87.90,73.12" fill="#8A94A6"/>
+<line x1="134.55" y1="35.00" x2="136.90" y2="35.00" stroke="#8A94A6" stroke-width="0.26" stroke-linecap="round"/>
+<polygon points="138.45,35.00 136.90,34.38 136.90,35.62" fill="#8A94A6"/>
+<line x1="134.55" y1="72.50" x2="136.90" y2="72.50" stroke="#8A94A6" stroke-width="0.26" stroke-linecap="round"/>
+<polygon points="138.45,72.50 136.90,71.88 136.90,73.12" fill="#8A94A6"/>
+<text x="4.00" y="92.50" font-size="3.246" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">b</text>
+<text x="9.50" y="92.50" font-size="2.681" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Interactive views grouped by module</text>
+<rect x="4.00" y="96.50" width="86.00" height="41.00" rx="2.0" fill="#FFFFFF" stroke="#2F6BA8" stroke-width="0.34"/>
+<rect x="4.00" y="96.50" width="86.00" height="7.40" rx="2.0" fill="#E9F2FA" stroke="none"/>
+<rect x="4.00" y="101.90" width="86.00" height="2.00" rx="0" fill="#E9F2FA" stroke="none"/>
+<text x="7.20" y="100.40" font-size="2.540" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Structural variation module</text>
+<text x="86.80" y="100.40" font-size="2.152" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end" dominant-baseline="central">7 views</text>
+<rect x="7.55" y="105.41" width="2.50" height="3.10" rx="0.32" fill="none" stroke="#2F6BA8" stroke-width="0.3"/>
+<line x1="8.05" y1="106.31" x2="9.55" y2="106.31" stroke="#2F6BA8" stroke-width="0.2" stroke-linecap="round" opacity="0.65"/>
+<line x1="8.05" y1="106.96" x2="9.55" y2="106.96" stroke="#2F6BA8" stroke-width="0.2" stroke-linecap="round" opacity="0.65"/>
+<line x1="8.05" y1="107.61" x2="9.55" y2="107.61" stroke="#2F6BA8" stroke-width="0.2" stroke-linecap="round" opacity="0.65"/>
+<text x="13.30" y="106.96" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">1</text>
+<text x="16.90" y="106.96" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">File scan and SV statistics</text>
+<rect x="7.10" y="109.59" width="3.40" height="2.60" rx="0.3" fill="none" stroke="#2F6BA8" stroke-width="0.3"/>
+<line x1="7.10" y1="110.39" x2="10.50" y2="110.39" stroke="#2F6BA8" stroke-width="0.18" stroke-linecap="round" opacity="0.5"/>
+<rect x="7.45" y="111.49" width="0.42" height="0.45" rx="0.08" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<rect x="8.10" y="111.04" width="0.42" height="0.90" rx="0.08" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<circle cx="9.75" cy="111.39" r="0.62" fill="none" stroke="#2F6BA8" stroke-width="0.28"/>
+<line x1="9.75" y1="111.39" x2="9.75" y2="110.79" stroke="#2F6BA8" stroke-width="0.22" stroke-linecap="round"/>
+<text x="13.30" y="110.89" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">2</text>
+<text x="16.90" y="110.89" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Data dashboard: KPI, chromosome map, SV sharing</text>
+<path d="M 8.80,114.81 L 8.80,113.51 A 1.3 1.3 0 0 1 9.93,114.16 Z" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round" opacity="0.32"/>
+<circle cx="8.80" cy="114.81" r="1.30" fill="none" stroke="#2F6BA8" stroke-width="0.42"/>
+<circle cx="8.80" cy="114.81" r="0.50" fill="#FFFFFF" stroke="#2F6BA8" stroke-width="0.3"/>
+<text x="13.30" y="114.81" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">3</text>
+<text x="16.90" y="114.81" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Type statistics: composition, length density</text>
+<rect x="7.35" y="119.09" width="0.52" height="0.85" rx="0.08" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.72"/>
+<rect x="8.13" y="118.39" width="0.52" height="1.55" rx="0.08" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.72"/>
+<rect x="8.91" y="118.79" width="0.52" height="1.15" rx="0.08" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.72"/>
+<rect x="9.69" y="117.79" width="0.52" height="2.15" rx="0.08" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.72"/>
+<text x="13.30" y="118.74" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">4</text>
+<text x="16.90" y="118.74" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Visualization: stacked bars, density curves</text>
+<circle cx="8.45" cy="122.31" r="1.00" fill="none" stroke="#2F6BA8" stroke-width="0.38"/>
+<line x1="9.25" y1="123.11" x2="10.25" y2="124.11" stroke="#2F6BA8" stroke-width="0.42" stroke-linecap="round"/>
+<text x="13.30" y="122.66" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">5</text>
+<text x="16.90" y="122.66" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Gene query: window counts, INS/DEL track, SV matrix</text>
+<rect x="7.25" y="125.34" width="3.10" height="2.50" rx="0.24" fill="none" stroke="#2F6BA8" stroke-width="0.3"/>
+<line x1="7.25" y1="126.19" x2="10.35" y2="126.19" stroke="#2F6BA8" stroke-width="0.18" stroke-linecap="round" opacity="0.5"/>
+<line x1="8.45" y1="125.34" x2="8.45" y2="127.84" stroke="#2F6BA8" stroke-width="0.18" stroke-linecap="round" opacity="0.5"/>
+<text x="13.30" y="126.59" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">6</text>
+<text x="16.90" y="126.59" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Structural variant details</text>
+<line x1="7.20" y1="130.51" x2="10.40" y2="130.51" stroke="#2F6BA8" stroke-width="0.22" stroke-linecap="round" opacity="0.65"/>
+<rect x="7.35" y="129.76" width="0.50" height="1.50" rx="0.1" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<rect x="8.45" y="129.76" width="0.65" height="1.50" rx="0.1" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<rect x="9.60" y="129.76" width="0.50" height="1.50" rx="0.1" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<text x="13.30" y="130.51" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F6BA8" text-anchor="start" dominant-baseline="central">7</text>
+<text x="16.90" y="130.51" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Gene annotation: promoter, UTR, CDS</text>
+<line x1="7.20" y1="134.44" x2="10.40" y2="134.44" stroke="#2F6BA8" stroke-width="0.22" stroke-linecap="round" opacity="0.65"/>
+<rect x="7.35" y="133.69" width="0.50" height="1.50" rx="0.1" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<rect x="8.45" y="133.69" width="0.65" height="1.50" rx="0.1" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<rect x="9.60" y="133.69" width="0.50" height="1.50" rx="0.1" fill="#2F6BA8" stroke="#2F6BA8" stroke-width="0" opacity="0.55"/>
+<text x="16.90" y="134.44" font-size="2.082" font-weight="normal" font-style="italic" fill="#6B7280" text-anchor="start" dominant-baseline="central">† gene-model projection across genomes</text>
+<rect x="93.00" y="96.50" width="86.00" height="41.00" rx="2.0" fill="#FFFFFF" stroke="#2F7D4F" stroke-width="0.34"/>
+<rect x="93.00" y="96.50" width="86.00" height="7.40" rx="2.0" fill="#EAF4EC" stroke="none"/>
+<rect x="93.00" y="101.90" width="86.00" height="2.00" rx="0" fill="#EAF4EC" stroke="none"/>
+<text x="96.20" y="100.40" font-size="2.540" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Pangenome module</text>
+<text x="175.80" y="100.40" font-size="2.152" font-weight="normal" font-style="normal" fill="#6B7280" text-anchor="end" dominant-baseline="central">8 views</text>
+<line x1="96.70" y1="106.06" x2="99.00" y2="105.96" stroke="#2F7D4F" stroke-width="0.2" stroke-linecap="round" opacity="0.5"/>
+<line x1="96.70" y1="106.06" x2="97.80" y2="108.06" stroke="#2F7D4F" stroke-width="0.2" stroke-linecap="round" opacity="0.5"/>
+<line x1="99.00" y1="105.96" x2="97.80" y2="108.06" stroke="#2F7D4F" stroke-width="0.2" stroke-linecap="round" opacity="0.5"/>
+<circle cx="96.70" cy="106.06" r="0.42" fill="#FFFFFF" stroke="#2F7D4F" stroke-width="0.3"/>
+<circle cx="99.00" cy="105.96" r="0.42" fill="#FFFFFF" stroke="#2F7D4F" stroke-width="0.3"/>
+<circle cx="97.80" cy="108.06" r="0.42" fill="#FFFFFF" stroke="#2F7D4F" stroke-width="0.3"/>
+<text x="102.30" y="106.96" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">1</text>
+<text x="105.90" y="106.96" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Homology inference: orthologr + DIAMOND2</text>
+<line x1="97.80" y1="111.64" x2="97.80" y2="110.44" stroke="#2F7D4F" stroke-width="0.34" stroke-linecap="round"/>
+<path d="M 97.18,110.54 L 97.80,109.74 L 98.42,110.54 Z" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 96.45,111.34 L 96.45,112.14 L 99.15,112.14 L 99.15,111.34" fill="none" stroke="#2F7D4F" stroke-width="0.34" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102.30" y="110.89" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">2</text>
+<text x="105.90" y="110.89" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Data import and genome-name check</text>
+<path d="M 97.80,114.81 L 97.80,113.51 A 1.3 1.3 0 0 1 98.93,114.16 Z" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.15" stroke-linejoin="round" stroke-linecap="round" opacity="0.32"/>
+<circle cx="97.80" cy="114.81" r="1.30" fill="none" stroke="#2F7D4F" stroke-width="0.42"/>
+<circle cx="97.80" cy="114.81" r="0.50" fill="#FFFFFF" stroke="#2F7D4F" stroke-width="0.3"/>
+<text x="102.30" y="114.81" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">3</text>
+<text x="105.90" y="114.81" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Pangenome composition: five occupancy classes</text>
+<line x1="96.30" y1="117.34" x2="96.30" y2="120.24" stroke="#2F7D4F" stroke-width="0.32" stroke-linecap="round" opacity="0.7"/>
+<line x1="96.30" y1="120.24" x2="99.30" y2="120.24" stroke="#2F7D4F" stroke-width="0.32" stroke-linecap="round" opacity="0.7"/>
+<path d="M 96.40,119.99 C 97.30,119.89 97.50,118.84 98.20,118.19 C 98.80,117.69 99.00,117.59 99.20,117.54" fill="none" stroke="#2F7D4F" stroke-width="0.42" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102.30" y="118.74" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">4</text>
+<text x="105.90" y="118.74" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Core–Pan accumulation curve with 95% CI</text>
+<rect x="96.35" y="121.26" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.15"/>
+<rect x="97.37" y="121.26" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.45"/>
+<rect x="98.39" y="121.26" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.8"/>
+<rect x="96.35" y="122.28" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.3"/>
+<rect x="97.37" y="122.28" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.7"/>
+<rect x="98.39" y="122.28" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.35"/>
+<rect x="96.35" y="123.30" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.1"/>
+<rect x="97.37" y="123.30" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.25"/>
+<rect x="98.39" y="123.30" width="0.86" height="0.86" rx="0.1" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0" opacity="0.55"/>
+<text x="102.30" y="122.66" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">5</text>
+<text x="105.90" y="122.66" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Copy-number heatmap</text>
+<line x1="96.30" y1="125.19" x2="96.30" y2="128.09" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round" opacity="0.7"/>
+<line x1="96.30" y1="128.09" x2="99.30" y2="128.09" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round" opacity="0.7"/>
+<circle cx="96.90" cy="127.59" r="0.30" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.1"/>
+<circle cx="97.30" cy="126.89" r="0.30" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.1"/>
+<circle cx="97.90" cy="127.24" r="0.30" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.1"/>
+<circle cx="98.30" cy="126.29" r="0.30" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.1"/>
+<circle cx="98.80" cy="125.79" r="0.30" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.1"/>
+<text x="102.30" y="126.59" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">6</text>
+<text x="105.90" y="126.59" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Multi-state OG association (Spearman)</text>
+<line x1="97.80" y1="129.06" x2="97.80" y2="129.96" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round" opacity="0.75"/>
+<line x1="97.80" y1="131.06" x2="97.80" y2="131.96" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round" opacity="0.75"/>
+<line x1="97.20" y1="129.06" x2="98.40" y2="129.06" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round" opacity="0.75"/>
+<line x1="97.20" y1="131.96" x2="98.40" y2="131.96" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round" opacity="0.75"/>
+<rect x="96.45" y="129.96" width="2.70" height="1.10" rx="0.15" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="0.3" opacity="0.22"/>
+<line x1="97.80" y1="129.96" x2="97.80" y2="131.06" stroke="#2F7D4F" stroke-width="0.26" stroke-linecap="round"/>
+<text x="102.30" y="130.51" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">7</text>
+<text x="105.90" y="130.51" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Two-state OG association (Welch t, BH-FDR)</text>
+<circle cx="97.45" cy="134.09" r="1.00" fill="none" stroke="#2F7D4F" stroke-width="0.38"/>
+<line x1="98.25" y1="134.89" x2="99.25" y2="135.89" stroke="#2F7D4F" stroke-width="0.42" stroke-linecap="round"/>
+<text x="102.30" y="134.44" font-size="2.223" font-weight="bold" font-style="normal" fill="#2F7D4F" text-anchor="start" dominant-baseline="central">8</text>
+<text x="105.90" y="134.44" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Single-OG lookup</text>
+<text x="4.00" y="142.50" font-size="3.246" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">c</text>
+<text x="9.50" y="142.50" font-size="2.681" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Two editions of the same code base</text>
+<rect x="4.00" y="147.50" width="175.00" height="4.60" rx="0.6" fill="#ECEEF3" stroke="none"/>
+<text x="6.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Feature</text>
+<text x="68.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Online edition (bpmdb.info/online)</text>
+<text x="124.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Standalone edition (local package)</text>
+<text x="6.00" y="154.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Access</text>
+<text x="68.00" y="154.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">web browser, no installation</text>
+<text x="124.00" y="154.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">local browser, works offline</text>
+<line x1="4" y1="155.90" x2="179" y2="155.90" stroke="#D7DCE3" stroke-width="0.18"/>
+<rect x="4.00" y="155.90" width="175.00" height="3.80" rx="0" fill="#FAFBFC" stroke="none"/>
+<text x="6.00" y="157.80" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Data provided</text>
+<text x="68.00" y="157.80" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">15 B. napus genomes, pre-built index</text>
+<text x="124.00" y="157.80" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">same dataset, bundled</text>
+<line x1="4" y1="159.70" x2="179" y2="159.70" stroke="#D7DCE3" stroke-width="0.18"/>
+<text x="6.00" y="161.60" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">User SV data</text>
+<text x="68.00" y="161.60" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">4 of 7 views, no upload</text>
+<text x="124.00" y="161.60" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">all 7 views, .out + GFF3 upload</text>
+<line x1="4" y1="163.50" x2="179" y2="163.50" stroke="#D7DCE3" stroke-width="0.18"/>
+<rect x="4.00" y="163.50" width="175.00" height="3.80" rx="0" fill="#FAFBFC" stroke="none"/>
+<text x="6.00" y="165.40" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Gene-model comparison</text>
+<text x="68.00" y="165.40" font-size="2.223" font-weight="normal" font-style="italic" fill="#6B7280" text-anchor="start" dominant-baseline="central">not supported</text>
+<text x="124.00" y="165.40" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">supported</text>
+<line x1="4" y1="167.30" x2="179" y2="167.30" stroke="#D7DCE3" stroke-width="0.18"/>
+<text x="6.00" y="169.20" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Homology inference</text>
+<text x="68.00" y="169.20" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">remote OrthoFinder server</text>
+<text x="124.00" y="169.20" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">orthologr + DIAMOND2, on-device</text>
+<line x1="4" y1="171.10" x2="179" y2="171.10" stroke="#D7DCE3" stroke-width="0.18"/>
+<rect x="4.00" y="171.10" width="175.00" height="3.80" rx="0" fill="#FAFBFC" stroke="none"/>
+<text x="6.00" y="173.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Data locality</text>
+<text x="68.00" y="173.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">computation on the server</text>
+<text x="124.00" y="173.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">all computation stays local</text>
+<line x1="4" y1="174.90" x2="179" y2="174.90" stroke="#D7DCE3" stroke-width="0.18"/>
+<line x1="4" y1="147.5" x2="179" y2="147.5" stroke="#AEB6C2" stroke-width="0.26"/>
+<line x1="4" y1="152.1" x2="179" y2="152.1" stroke="#AEB6C2" stroke-width="0.26"/>
+<text x="4" y="179.60" font-size="2.011" font-style="italic" fill="#6B7280" text-anchor="start" dominant-baseline="central">RBH, reciprocal best hit;  OG, orthologous group;  SV, structural variant;  CI, confidence interval.   † Standalone edition only.</text>
+</svg>

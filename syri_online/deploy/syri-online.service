@@ -1,0 +1,49 @@
+[Unit]
+Description=PanVariome Online - Shiny web app (structural variation + pangenome)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/home/share/syri_online
+
+## 服务器上没有 zh_CN.UTF-8，写它会让 setlocale 静默失败退回 C locale，
+## 随后 R 解析含中文的 .R 文件会报一堆毫不相关的 "Possible missing comma"。
+## 这个坑在 syri-suite 上已经踩过一次，这里直接用 C.UTF-8。
+Environment=LANG=C.UTF-8
+Environment=LC_ALL=C.UTF-8
+Environment=TZ=Asia/Shanghai
+
+## 监听回环，由 nginx 反代到 /online/
+## 3840 = syri-suite(3839) 的下一个空闲端口，3838 被 shiny-server 占着
+Environment=GB_HOST=127.0.0.1
+Environment=GB_PORT=3840
+## 服务器上没有浏览器，也绝不能试图拉起一个
+Environment=GB_NO_BROWSER=1
+
+## 在线版的全部数据就是这一个裁剪库（五类 SV + len>=10，约 139 MB）
+Environment=GB_DB_PATH=/home/share/syri_online/db/gene_browser.db
+## 在线版不带 .out 原始文件，这个路径刻意指向不存在的位置：
+## GB_HAS_OUT 会算成 FALSE，页面不会去扫目录，也不会提示「未找到 .out」
+Environment=GB_DATA_DIR=/home/share/syri_online/syri_out_absent
+Environment=PG_DATA_DIR=/home/share/syri_online/data/pangenome
+
+## ⑧ 在线计算（OrthoFinder）走远程服务，配置在 config/orthofinder.json
+## 相对于 WorkingDirectory 解析，无需额外指定
+
+ExecStart=/usr/bin/Rscript run_app.R
+
+Restart=always
+RestartSec=5
+## 比 syri-suite 的 1500M 更紧：在线版没有上传建索引，库也只有 139 MB。
+## 机器总共 3.7 GB，两个服务同时在线时要留够余量给 SQLite page cache 之外的系统进程。
+MemoryMax=800M
+TimeoutStopSec=20
+
+StandardOutput=append:/home/share/syri_online/logs/app.log
+StandardError=append:/home/share/syri_online/logs/app.log
+
+[Install]
+WantedBy=multi-user.target

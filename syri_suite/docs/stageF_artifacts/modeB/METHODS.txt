@@ -1,0 +1,88 @@
+PanVariome / HMMER gene-family identification -- METHODS
+==========================================================
+task_id        : hm_pv_20261107_160633_5ffbc575_10768
+generated      : 2026-11-07 16:06:44
+mode           : family (Mode B: reference FASTA -> MAFFT -> hmmbuild -> hmmsearch)
+
+1. SOFTWARE (Windows x64 native, bundled with PanVariome)
+   HMMER 3.4 (Aug 2023), MAFFT 7.526. All binaries are located by
+   R/external_tools.R::pv_get_tool_path() and executed through
+   R/external_tools.R::pv_run_external(); no PATH / WSL / Conda / network.
+
+2. FILTERING PARAMETERS (all parameterised; values used in this run)
+   full_evalue          = 1e-05   (max full-sequence E-value for significance)
+   dom_evalue           = 1e-05   (max domain i-Evalue for significance)
+   partial_dom_evalue   = 1e-05   (max domain i-Evalue for partial-domain)
+   min_hmm_coverage     = 0.7000 (min HMM model coverage for high-confidence)
+   min_protein_coverage = 0.0000 (0 = not applied)
+   min_bit_score        = NULL   (NULL = not applied)
+   min_dom_bit_score    = NULL   (NULL = not applied)
+   cpu                  = 2
+   report_evalue / report_dom_evalue = 10 / 10 (HMMER -E / --domE;
+        deliberately permissive so low-confidence hits are retained,
+        NOT used as the acceptance threshold)
+
+3. COVERAGE DEFINITIONS (HMMER coordinates are CLOSED intervals)
+   Per domain:
+     HMM Coverage     = (hmm_to - hmm_from + 1) / qlen
+     Protein Coverage = (ali_to - ali_from + 1) / tlen
+   qlen = HMM MODEL length (domtblout column 6 / hmmstat M);
+   tlen = PROTEIN length (domtblout column 3).
+   Protein length is NEVER used as the HMM model length.
+   For several domains of one protein against one model, aggregate coverage
+   is the UNION of closed intervals / model length (or protein length),
+   so overlapping / repeated domains are not double counted.
+   Coverage for different models is computed separately with each qlen.
+
+4. EVIDENCE GRADING (rule applied to each species x protein x model row)
+   significant := full_evalue <= full_evalue
+                  AND best_dom_evalue <= dom_evalue
+                  AND protein_coverage >= min_protein_coverage
+                  AND [optional] full_score >= min_bit_score
+                  AND [optional] max_domain_bit_score >= min_dom_bit_score
+   high_confidence := significant AND hmm_coverage >= min_hmm_coverage
+   partial_domain  := significant AND hmm_coverage <  min_hmm_coverage
+                      AND n_domains >= 1
+                      AND best_dom_evalue <= partial_dom_evalue
+   low_confidence  := any other HMMER-reported row (kept for review)
+
+5. SCIENTIFIC LIMITATIONS (do NOT over-interpret)
+   * 'high_confidence' is COMPUTATIONAL HMM EVIDENCE ONLY; it does NOT
+     mean the gene function has been experimentally validated.
+   * A protein with a partial / local domain hit is NOT automatically a
+     full member of the gene family. Check hmm_coverage, n_domains and
+     domain_hits.csv before drawing biological conclusions.
+   * Domain coordinates, bit scores and E-values are HMMER heuristic
+     estimates; results should be confirmed by phylogeny / experiment.
+
+6. OUTPUT FILES
+   all_hits.csv              sequence-level x model, all reported hits
+   high_confidence.csv       subset: evidence_level = high_confidence
+   partial_domain.csv        subset: evidence_level = partial_domain
+   low_confidence.csv        subset: evidence_level = low_confidence
+   domain_hits.csv           ONE ROW PER DOMAIN (positions + scores kept)
+   family_summary.csv        per species x model counts
+   identified_sequences.faa  high-confidence + partial-domain proteins
+   all_protein_sequences.faa every reported protein (traceability)
+   raw_hmmer/                original HMMER stdout, --tblout, --domtblout
+   METHODS.txt / run_report.txt
+
+7. MODELS USED
+   - family.hmm (built from ref__ref_familyA.faa)
+
+8. COMMANDS (via pv_run_external, cwd = task work directory)
+   "D:/syri/syri_suite/tools/windows/mafft/usr/bin/bash.exe" /usr/bin/pv_mafft --out reference.aln.faa --auto --quiet reference.faa
+   "D:/syri/syri_suite/tools/windows/hmmer/bin/hmmbuild.exe" --amino -n PanVariomeFamily family.hmm reference.sto
+   "D:/syri/syri_suite/tools/windows/hmmer/bin/hmmstat.exe" family.hmm
+   "D:/syri/syri_suite/tools/windows/hmmer/bin/hmmsearch.exe" --tblout s01_Species_A.tblout --domtblout s01_Species_A.domtblout --notextw -E 10 --domE 10 --cpu 2 family.hmm proteome_Species_A.faa
+   "D:/syri/syri_suite/tools/windows/hmmer/bin/hmmsearch.exe" --tblout s01_Species_B.tblout --domtblout s01_Species_B.domtblout --notextw -E 10 --domE 10 --cpu 2 family.hmm proteome_Species_B.faa
+
+9. RUN STATISTICS
+   sequence-level rows = 5 ; domain rows = 7
+
+10. WARNINGS
+   - [Species_A] Species_A 有 1 条短于 10 aa 的序列
+   - [Species_B] (无警告)
+   - [reference] (无警告)
+   - reference.aln.faa 有效比对列 85 / 85
+

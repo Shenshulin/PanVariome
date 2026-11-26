@@ -1,0 +1,48 @@
+[Unit]
+Description=SYRI Suite - Shiny web app (pangenome + OrthoFinder online)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+WorkingDirectory=/home/share/syri_suite
+
+## 必须用服务器上真实存在的 locale。写 zh_CN.UTF-8 而系统没装的话，
+## setlocale 会静默失败退回 C locale，R 随后无法解析含中文的 .R 文件，
+## 报一堆毫无关联的 "Possible missing comma" ——这个问题排查起来非常费时。
+Environment=LANG=C.UTF-8
+Environment=LC_ALL=C.UTF-8
+Environment=TZ=Asia/Shanghai
+
+## 监听回环，由 nginx 反代到 /syri/
+Environment=GB_HOST=127.0.0.1
+Environment=GB_PORT=3839
+## 服务器上没有浏览器，也绝不能试图拉起一个
+Environment=GB_NO_BROWSER=1
+
+## 数据位置：SYRI 侧留空（分发版只带泛基因组示例表）。
+## 以后补了 .out / 索引库，把这两个指向真实路径即可，重启后自动出现在页签里。
+Environment=GB_DB_PATH=/home/share/syri_suite/db/gene_browser.db
+Environment=GB_DATA_DIR=/home/share/syri_suite/syri_out
+Environment=PG_DATA_DIR=/home/share/syri_suite/data/pangenome
+## 上传数据的现场索引落在临时目录，随进程重启清空（不碰正式库）
+Environment=GB_UPLOAD_INDEX_DIR=/tmp/syri_index
+## 在线版：显示页脚的访客地球图 / 访问计数 / ICP 备案号（由 nginx 的 /stats/map.js 填充）。
+## 离线打包版不设这一项，页脚整块不渲染。
+Environment=GB_ONLINE=1
+
+ExecStart=/usr/bin/Rscript run_app.R
+
+Restart=always
+RestartSec=5
+## 2 核 / 3.7 GB 的小机器：R + SQLite 不该吃满，超了宁可重启也别把机器拖死
+MemoryMax=1500M
+TimeoutStopSec=20
+
+StandardOutput=append:/home/share/syri_suite/logs/app.log
+StandardError=append:/home/share/syri_suite/logs/app.log
+
+[Install]
+WantedBy=multi-user.target

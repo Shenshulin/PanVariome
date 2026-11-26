@@ -1,0 +1,8 @@
+OG 回归（5 个测试文件）：362 通过 / 0 失败
+FAIL 行合计：0
+  test_og_adapter.R  pass=78 fail=0 exit=0
+  test_og_family.R  pass=118 fail=0 exit=0
+  test_og_local.R  pass=63 fail=0 exit=5
+  test_og_task.R  pass=36 fail=0 exit=0
+  test_og_validate.R  pass=67 fail=0 exit=0
+ALL_OK

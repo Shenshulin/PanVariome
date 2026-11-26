@@ -1,0 +1,61 @@
+PanVariome 阶段 F -- 多会话隔离测试报告
+生成时间：2026-11-07 16:14:23  R：R version 4.6.0 (2026-04-24 ucrt)
+==========================================================================
+两个会话并发提交，各自的输入文件名刻意取得一样（都用 proteome_A.faa），
+只有物种名不同 —— 这样能同时验证「不靠文件名区分物种」和会话隔离。
+
+---- 1. 会话目录 ----
+  会话 A 目录：D:\syri\_pvtest\tmp\RtmpAhVPmh/hmmer_jobs/3f7c1a9e5b2d4c60
+  会话 B 目录：D:\syri\_pvtest\tmp\RtmpAhVPmh/hmmer_jobs/b81d04f6a2e37c95
+  [PASS] 两个会话的控制目录不同
+  [PASS] 会话目录都落在 tempdir()/hmmer_jobs 下 (hmmer_jobs)
+
+---- 2. 并发提交（同一秒内，两个会话各一个任务）----
+  [PASS] 会话 A 提交成功
+  [PASS] 会话 B 提交成功
+  会话 A 任务号：hm_pv_20261107_161423_c65590f3_21792  目录：hm_20261107_161423
+  会话 B 任务号：hm_pv_20261107_161423_c62b61c8_21792  目录：hm_20261107_161423
+  [PASS] 两个任务号不同
+  [PASS] 两个任务控制目录不同
+  [PASS] 任务控制目录分别在各自会话目录下 (3f7c1a9e5b2d4c60 / b81d04f6a2e37c95)
+
+---- 3. 各自跑完 ----
+  会话 A：state=done  steps=export
+  会话 B：state=done  steps=export
+  [PASS] 会话 A 任务正常结束 (done)
+  [PASS] 会话 B 任务正常结束 (done)
+  会话 A 计算目录：D:/syri/syri_suite/.pv_work/hm_pv_20261107_161423_c65590f3_21792/results
+  会话 B 计算目录：D:/syri/syri_suite/.pv_work/hm_pv_20261107_161423_c62b61c8_21792/results
+  [PASS] 两个会话的计算目录不同
+  [PASS] 计算目录都真实存在
+  [PASS] A 的计算目录里没有 B 的任务号
+  [PASS] B 的计算目录里没有 A 的任务号
+
+---- 4. 结果内容隔离（同名输入、不同物种名）----
+  会话 A 结果里的物种：Sp_Alpha  命中行数：4
+  会话 B 结果里的物种：Sp_Beta  命中行数：4
+  [PASS] A 的结果只含自己的物种名 Sp_Alpha (Sp_Alpha)
+  [PASS] B 的结果只含自己的物种名 Sp_Beta (Sp_Beta)
+  [PASS] 两边的命中表内容不完全相同
+  会话 A task.json 物种：Sp_Alpha  输入文件：proteome_A.faa
+  会话 B task.json 物种：Sp_Beta  输入文件：proteome_A.faa
+  [PASS] task.json 里两边的物种名各自独立
+  [PASS] 两边上传文件名相同但落盘独立（uid 前缀）
+
+---- 5. 会话 A 取消自己的任务，不影响已完成/运行中的会话 B ----
+  [PASS] 会话 A 的第二个任务提交成功
+  会话 A 的第二任务：state=cancelled
+  [PASS] 会话 A 取消后自己是 cancelled (cancelled)
+  [PASS] 取消动作没有改到会话 A 自己的第一个任务 (done)
+  [PASS] 取消动作没有改到会话 B 的任务 (done)
+
+---- 6. 清理只影响本会话 ----
+  hm_cleanup_job 返回：ok=TRUE  耗时=2.2s  目录还在：FALSE
+  [PASS] 会话 A 被取消的任务目录已清理
+  [PASS] 会话 B 的任务目录与结果未被连带清理
+  [PASS] 会话 B 的结果文件仍然可读（命中表非空） (4 行)
+
+--------------------------------------------------------------------------
+结果：通过 25 / 失败 0
+结论：PASS —— 两个会话的控制目录、任务号、计算目录、结果内容、
+      取消与清理动作全部相互隔离。

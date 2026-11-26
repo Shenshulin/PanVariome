@@ -1,0 +1,7 @@
+# target name          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ ----- --- --- ---- --- --- --- --- --- ---------------------
+P_overlap - ModelX - 1e-300 320.5 0.1 1e-300 160.0 0.1 1.7 2 0 0 2 2 2 1 overlap protein
+P_full - ModelX - 0 410.0 0.2 0 205.0 0.1 1.5 2 0 0 2 2 2 1 full protein
+P_shortModel - ModelY - 2.3e-45 95.0 0.0 1e-44 95.0 0.0 1.0 1 0 0 1 1 1 1 partial model
+P_weak - ModelX - 9.9e+03 2.1 0.0 1.2e+04 2.1 0.0 1.0 1 0 0 1 1 1 1 weak hit
+# [ok]

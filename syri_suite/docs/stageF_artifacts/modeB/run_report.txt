@@ -1,0 +1,50 @@
+PanVariome HMMER family -- RUN REPORT
+=====================================
+task_id        : hm_pv_20261107_160633_5ffbc575_10768
+mode           : family
+status         : SUCCESS
+error          : NULL
+message        : 
+started        : 2026-11-07 16:06:34
+finished       : 2026-11-07 16:06:44
+elapsed_sec    : 9.82
+task_dir       : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160633_5ffbc575_10768
+work_dir       : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160633_5ffbc575_10768/work
+results_dir    : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160633_5ffbc575_10768/results
+cancelled      : FALSE
+process_level_cancel : TRUE
+cancel_poll_ms : 300
+
+STAGES
+------
+  [validate_inputs       ] OK       2 个物种 / 参考 FASTA
+  [stage_inputs          ] OK       输入已按纯文件名 stage
+  [mafft                 ] OK       MAFFT 完成 3.8s
+  [validate_alignment    ] OK       5 条序列 / 宽度 85
+  [stockholm             ] OK       5 条 / 85 列 Stockholm
+  [hmmbuild              ] OK       hmmbuild 完成 0.2s
+  [validate_models       ] OK       1 个模型通过 hmmstat
+  [hmmsearch             ] OK       2 次 hmmsearch；5 序列级 / 7 domain 行
+  [export                ] OK       导出完成：9 个必需文件
+
+COUNTS
+------
+  sequence_hits = 5
+  domain_hits   = 7
+  high_confidence = 4
+  partial_domain  = 1
+  low_confidence  = 0
+
+WARNINGS
+--------
+  - [Species_A] Species_A 有 1 条短于 10 aa 的序列
+  - [Species_B] (无警告)
+  - [reference] (无警告)
+  - reference.aln.faa 有效比对列 85 / 85
+
+DIAGNOSTICS
+-----------
+  tool_log.jsonl : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160633_5ffbc575_10768/work/tool_log.jsonl
+  On failure all stdout/stderr, raw HMMER output and intermediate
+  files are retained (no cleanup performed).
+

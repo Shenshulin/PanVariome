@@ -1,0 +1,268 @@
+/* =============================================================================
+   pg.css  --  「泛基因组分析」页签的局部样式
+   全部规则都挂在 .pg-wrap 之下，避免影响 syri_suite 既有页面。
+   配色沿用本应用主色 #2471A3 / 浅灰底 #EDF2F8 / 白卡。
+   ============================================================================= */
+
+/* ---------- 容器与排版 ---------- */
+.pg-wrap { padding: 2px 2px 24px; }
+
+.pg-hint {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #64748B;
+  margin-bottom: 10px;
+}
+
+.pg-h5 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  margin: 4px 0 8px;
+}
+
+/* ---------- 子页签（顶部分段） ---------- */
+/* 做成一条白色圆角工具条：和主应用的卡片头同一套语言，
+   不再是一行裸文字挂在分隔线上 */
+.pg-wrap > .tabbable { margin-bottom: 16px; border-bottom: none; }
+.pg-wrap > .tabbable > .nav,
+.pg-wrap > .nav {
+  border: 1px solid rgba(15, 23, 42, .075);
+  border-radius: 12px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, .045);
+  padding: 5px 6px;
+  gap: 3px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.pg-wrap > .tabbable > .nav .nav-link,
+.pg-wrap > .nav .nav-link {
+  color: #64748B;
+  font-weight: 500;
+  font-size: .85rem;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  padding: .36rem .8rem;
+  transition: background-color .14s ease, color .14s ease;
+}
+.pg-wrap > .tabbable > .nav .nav-link:hover,
+.pg-wrap > .nav .nav-link:hover { color: #17557E; background: rgba(36, 113, 163, .06); }
+.pg-wrap > .tabbable > .nav .nav-link.active,
+.pg-wrap > .nav .nav-link.active {
+  color: #17557E;
+  background: #EAF2FA;
+  border-color: rgba(36, 113, 163, .18);
+}
+.pg-wrap > .tabbable > .nav .nav-link.active::after,
+.pg-wrap > .nav .nav-link.active::after { display: none; }
+
+/* ---------- 左侧控制卡 ---------- */
+.pg-side-card .card-header { font-size: .88rem; }
+.pg-side-body { padding: 12px 14px 10px; }
+.pg-side-body .form-group { margin-bottom: .6rem; }
+.pg-side-body label,
+.pg-side-body .control-label {
+  font-size: 12.5px;
+  color: #475569;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+.pg-side-body .shiny-input-container { width: 100% !important; }
+.pg-side-body hr { margin: 12px 0; border-color: rgba(15, 23, 42, .08); }
+.pg-side-body .btn { width: 100%; margin-top: 6px; }
+.pg-side-body .shiny-download-link.btn { width: 100%; margin-top: 8px; }
+
+/* 复选框组可滚动，避免长列表把侧栏拉太长 */
+.pg-side-body .shiny-options-group {
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.pg-side-body .checkbox, .pg-side-body .radio { margin-top: 3px; margin-bottom: 3px; }
+.pg-side-body .checkbox label, .pg-side-body .radio label { margin-bottom: 0; }
+
+/* ---------- 按钮行 ---------- */
+.pg-btn-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 4px 0 2px;
+}
+.pg-btn-row .btn { width: auto !important; margin-top: 0 !important; }
+
+/* ---------- 导出行 ---------- */
+.pg-export-inline {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 32px;
+  row-gap: 0;
+}
+.pg-export-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background: #F7FAFD;
+  border: 1px solid rgba(15, 23, 42, .075);
+  border-radius: 11px;
+  box-shadow: none;
+}
+.pg-export-row .pg-export-label {
+  font-size: 12.5px;
+  color: #64748B;
+  padding-bottom: 7px;
+}
+.pg-export-row .form-group { margin-bottom: 0; }
+.pg-export-row label {
+  font-size: 11px;
+  color: #94A3B8;
+  margin-bottom: 1px;
+}
+.pg-export-row input[type="number"] {
+  padding: 3px 6px;
+  height: 30px;
+  font-size: 12px;
+}
+/* 尺寸读数：跟着输入框实时更新，用来判断这个尺寸导出来够不够用 */
+.pg-export-row .pg-export-info {
+  font-size: 11.5px;
+  color: #64748B;
+  padding-bottom: 8px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pg-export-row .pg-export-info:empty { display: none; }
+
+/* ---------- 图表上方的行内控件 ---------- */
+.pg-ctrl-inline {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 6px 12px 0;
+  border-bottom: 1px dashed rgba(15, 23, 42, .08);
+  margin-bottom: 8px;
+}
+.pg-ctrl-inline .form-group { margin-bottom: 8px; }
+.pg-ctrl-inline label { font-size: 12px; color: #64748B; }
+
+/* ---------- 数据校验提示 ---------- */
+.pg-wrap .note-ok {
+  background: #F0F9F4;
+  border: 1px solid #CDE8DA;
+  color: #1E6B47;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.pg-wrap .note-warn {
+  background: #FFF9EC;
+  border: 1px solid #F4E2B8;
+  color: #8A5B00;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.pg-wrap .note-warn p, .pg-wrap .note-ok p { margin: 4px 0 0; }
+
+/* ---------- 卡片头的右侧小字 ---------- */
+.pg-card-note { font-size: 12px; font-weight: 400; color: #94A3B8; }
+
+/* ---------- 说明页 ---------- */
+.pg-help {
+  max-width: 900px;
+  line-height: 1.85;
+  font-size: 14px;
+  color: #1F2937;
+}
+.pg-help h3 {
+  font-size: 19px;
+  font-weight: 700;
+  border-bottom: 2px solid rgba(15, 23, 42, .08);
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+.pg-help h5 { font-weight: 600; color: #1E293B; margin-top: 20px; }
+.pg-help ul { margin-top: 6px; }
+.pg-help hr { margin: 20px 0 10px; border-color: rgba(15, 23, 42, .08); }
+
+/* ---------- DT 表格：列过滤框不要撑破表头 ---------- */
+.pg-wrap .dataTables_wrapper table.dataTable thead tr.filters th input {
+  width: 100% !important;
+  box-sizing: border-box;
+  font-size: 11px;
+  padding: 2px 4px;
+  height: 24px;
+  min-width: 40px;
+}
+.pg-wrap .dataTables_wrapper .dataTables_filter input { width: 160px; font-size: 12px; }
+
+/* ---------- 页面侧栏在泛基因组页签下隐藏 ---------- */
+body.pg-mode .bslib-sidebar-layout { display: block !important; }
+body.pg-mode .bslib-sidebar-layout > .sidebar { display: none !important; }
+body.pg-mode .bslib-sidebar-layout > .main { width: 100%; max-width: 100%; }
+body.pg-mode .bslib-sidebar-layout > .collapse-toggle { display: none !important; }
+
+/* ============================================================
+   ⑧ OrthoFinder 在线计算（R/og_module.R）
+   与主站保持一致：白底卡片、#2471A3 主色、浅灰分隔线
+   ============================================================ */
+
+/* 物种名编辑行：左边文件名（截断），右边可改的物种名 */
+.og-sp-head {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: #6B7A8F;
+  margin: 6px 0 4px;
+}
+.og-sp-head span:first-child { flex: 0 0 42%; }
+.og-sp-head span:last-child  { flex: 1; }
+
+.og-sp-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+.og-sp-file {
+  flex: 0 0 42%;
+  font-size: 12px;
+  color: #6B7A8F;
+  padding-top: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.og-sp-row .form-group { flex: 1; margin-bottom: 0; }
+.og-sp-row .form-control { height: 32px; font-size: 13px; }
+
+/* 任务进度条 */
+.og-progress {
+  height: 6px;
+  margin-top: 8px;
+  background: #E7EDF4;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.og-progress-bar {
+  height: 100%;
+  background: #2471A3;
+  border-radius: 3px;
+  transition: width .35s ease;
+}
+
+.og-jobid {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #6B7A8F;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 页面内的提示列表紧凑一些 */
+.pg-wrap .syri-note ul { margin: 6px 0 0 18px; padding: 0; }
+.pg-wrap .syri-note li { margin-bottom: 2px; line-height: 1.5; }

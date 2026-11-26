@@ -1,0 +1,17 @@
+tests/test_external_tools.R                  12s  pass=71   fail=0  
+tests/test_hmmer_module.R                    48s  pass=134  fail=0  
+tests/test_i18n.R                             1s  pass=61   fail=0  
+tests/test_index.R                            2s  pass=16   fail=0  
+tests/test_merged.R                          40s  pass=44   fail=0  
+tests/test_og_adapter.R                       2s  pass=78   fail=0  
+tests/test_og_family.R                        3s  pass=101  fail=0  
+tests/test_og_local.R                        19s  pass=64   fail=0  
+tests/test_og_task.R                         39s  pass=36   fail=0  
+tests/test_og_validate.R                      2s  pass=67   fail=0  
+tests/test_pg.R                               2s  pass=68   fail=0  
+tests/test_query.R                            3s  pass=63   fail=0  
+tests/test_real.R                             2s  pass=31   fail=0  
+tests/test_stageD_acceptance.R               11s  pass=19   fail=0  
+tests/testthat/test_hmmer_family.R           63s  pass=136  fail=0  
+---------------------------------------------
+TOTAL pass=989 fail=0 files_with_problem=0

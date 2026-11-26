@@ -1,0 +1,10 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+P_overlap - 100 ModelX - 100 1e-300 320.5 0.1 1 2 1e-300 1e-300 160.0 0.1 30 70 20 60 18 62 0.95 overlap domain 1
+P_overlap - 100 ModelX - 100 1e-300 320.5 0.1 2 2 1e-290 1e-289 150.0 0.1 50 90 55 95 53 97 0.93 overlap domain 2
+P_full - 200 ModelX - 100 0 410.0 0.2 1 2 0 0 200.0 0.1 1 50 10 59 8 61 0.99 nonoverlap 1
+P_full - 200 ModelX - 100 0 410.0 0.2 2 2 0 0 205.0 0.1 51 100 110 159 108 161 0.99 nonoverlap 2
+P_shortModel - 80 ModelY - 40 2.3e-45 95.0 0.0 1 1 1e-44 2e-43 95.0 0.0 1 20 5 24 4 25 0.90 partial model
+P_weak - 60 ModelX - 100 9.9e+03 2.1 0.0 1 1 1.2e+04 1.5e+04 2.1 0.0 10 15 10 15 9 16 0.55 weak hit
+# [ok]

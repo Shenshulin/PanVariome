@@ -1,0 +1,48 @@
+=== Stage E demo run: 2026-11-07 11:32:05 === 
+tools: HMMER 3.4 / MAFFT 7.526 / all_ok=TRUE 
+root: D:/syri/syri_suite 
+work root report: List of 1  $ :List of 3   ..$ dir            : chr "D:/syri/syri_suite/.pv_work"   ..$ native_writable: logi TRUE   ..$ msys_can_create: logi TRUE 
+ 
+--- Mode A: 2 HMM models x 2 proteomes --- 
+  [  5%] validate_inputs        校验输入文件 
+  [  5%] validate_inputs_done   2 个物种 / 2 个 HMM 文件 
+  [ 10%] stage_inputs           复制输入到任务独立目录（纯文件名） 
+  [ 10%] stage_inputs_done      输入已按纯文件名 stage 
+  [ 62%] validate_models        hmmstat 校验 HMM 模型 
+  [ 62%] validate_models_done   2 个模型通过 hmmstat 
+  [ 70%] hmmsearch              hmmsearch 搜索各物种蛋白组 
+  [ 70%] hmmsearch_done         4 次 hmmsearch；7 序列级 / 10 domain 行 
+  [ 92%] export                 导出结果 / METHODS / run_report 
+  [ 92%] export_done            导出完成：9 个必需文件 
+modeA ok=TRUE error=- elapsed=7.8s 
+counts: seq=7 dom=10 high=6 partial=1 low=0 
+ 
+--- Mode B: reference family -> MAFFT -> Stockholm -> hmmbuild -> hmmsearch --- 
+  [  5%] validate_inputs        校验输入文件 
+  [  5%] validate_inputs_done   2 个物种 / 参考 FASTA 
+  [ 10%] stage_inputs           复制输入到任务独立目录（纯文件名） 
+  [ 10%] stage_inputs_done      输入已按纯文件名 stage 
+  [ 20%] mafft                  MAFFT 多序列比对 
+  [ 20%] mafft_done             MAFFT 完成 7.4s 
+  [ 35%] validate_alignment     校验比对结果 
+  [ 35%] validate_alignment_done 5 条序列 / 宽度 85 
+  [ 45%] stockholm              转换合法 Stockholm 1.0 
+  [ 45%] stockholm_done         5 条 / 85 列 Stockholm 
+  [ 55%] hmmbuild               hmmbuild 构建 profile HMM 
+  [ 55%] hmmbuild_done          hmmbuild 完成 0.2s 
+  [ 62%] validate_models        hmmstat 校验 HMM 模型 
+  [ 62%] validate_models_done   1 个模型通过 hmmstat 
+  [ 70%] hmmsearch              hmmsearch 搜索各物种蛋白组 
+  [ 70%] hmmsearch_done         2 次 hmmsearch；5 序列级 / 7 domain 行 
+  [ 92%] export                 导出结果 / METHODS / run_report 
+  [ 92%] export_done            导出完成：9 个必需文件 
+modeB ok=TRUE error=- elapsed=12.9s 
+counts: seq=5 dom=7 high=4 partial=1 low=0 
+ 
+--- Domain / Coverage verification --- 
+coverage_check.csv: 12 行；逐行与 (并集/qlen) 复算一致 = TRUE 
+ 
+artifacts: D:\syri\syri_suite/docs/stageE_artifacts 
+modeA results: D:\syri\syri_suite/docs/stageE_artifacts/modeA 
+modeB results: D:\syri\syri_suite/docs/stageE_artifacts/modeB 
+STAGE_E_DEMO_OK 

@@ -1,0 +1,35 @@
+PanVariome 阶段 F -- 结果 ZIP 下载验证
+生成时间：2026-11-07 16:07:22
+校验方式：系统 unzip 解包 + md5 逐文件比对源目录（不重新计算任何结果）
+
+说明：docs 下的 modeA/modeB 是结果目录的完整快照（stageF_demo.R 整目录拷贝），
+      ZIP 由 hm_zip_task() 直接对同一个结果目录打包，所以「条目集合一致」与
+      「逐字节一致」是两条独立但互为印证的信息：集合一致说明没有漏打或多打，
+      字节一致说明包里就是源文件本身、没有重新计算或改写内容。
+==========================================================================
+
+---- 模式 A（已有 HMM） ----
+ZIP： docs/stageF_artifacts/modeA_results.zip
+源目录：docs/stageF_artifacts/modeA
+  [PASS] unzip 可正常解析，条目数 = 30
+  [PASS] 唯一顶层目录就是任务号：hm_pv_20261107_160626_6215ede7_10768
+  [PASS] 条目集合与源目录完全一致（30 个文件，不多不少）
+  [PASS] 30 个文件与源目录逐字节一致（md5 全等）
+  [PASS] 阶段 E 的 9 个必需结果文件全部在 ZIP 里
+
+---- 模式 B（参考蛋白建 HMM） ----
+ZIP： docs/stageF_artifacts/modeB_results.zip
+源目录：docs/stageF_artifacts/modeB
+  [PASS] unzip 可正常解析，条目数 = 23
+  [PASS] 唯一顶层目录就是任务号：hm_pv_20261107_160633_5ffbc575_10768
+  [PASS] 条目集合与源目录完全一致（23 个文件，不多不少）
+  [PASS] 23 个文件与源目录逐字节一致（md5 全等）
+  [PASS] 阶段 E 的 9 个必需结果文件全部在 ZIP 里
+
+---- 模式 B 额外产物（阶段 F 新增）----
+  [PASS] raw_hmmer/reference.aln.faa 存在（490 字节）
+  [PASS] raw_hmmer/reference.sto 存在（694 字节）
+  [PASS] models/family.hmm 存在（40820 字节）
+
+--------------------------------------------------------------------------
+结论：PASS —— 两个 ZIP 均来自本次任务的真实结果目录，条目集合与字节内容全部一致。

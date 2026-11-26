@@ -1,0 +1,5 @@
+"task_id","species","model_name","model_file","model_length","n_proteins_in_proteome","n_reported","n_high_confidence","n_partial_domain","n_low_confidence","n_domains","min_full_evalue","max_full_score","source_fasta"
+"stageE_demo_modeA","Ath_demo","FamilyA","D:\syri\syri_suite/tests/fixtures/hmmer/modelA.hmm",85,3,1,1,0,0,1,1.4e-61,192.3,"D:\syri\syri_suite/tests/fixtures/hmmer/proteome_B.faa"
+"stageE_demo_modeA","Ath_demo","FamilyB","D:\syri\syri_suite/tests/fixtures/hmmer/modelB.hmm",78,3,1,1,0,0,1,2.5e-58,182.1,"D:\syri\syri_suite/tests/fixtures/hmmer/proteome_B.faa"
+"stageE_demo_modeA","Bna_demo","FamilyA","D:\syri\syri_suite/tests/fixtures/hmmer/modelA.hmm",85,6,4,3,1,0,6,1.8e-120,381.9,"D:\syri\syri_suite/tests/fixtures/hmmer/proteome_A.faa"
+"stageE_demo_modeA","Bna_demo","FamilyB","D:\syri\syri_suite/tests/fixtures/hmmer/modelB.hmm",78,6,1,1,0,0,2,4.5e-59,185.4,"D:\syri\syri_suite/tests/fixtures/hmmer/proteome_A.faa"

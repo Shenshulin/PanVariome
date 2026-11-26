@@ -1,0 +1,6 @@
+{
+  "_说明": "复制本文件为 config/orthofinder.json（或 %APPDATA%/syri_suite/orthofinder.json），填入实际地址与令牌",
+  "base_url": "http://<服务器地址>/ortho",
+  "token": "<在服务器 /home/share/og/api/config.json 里查看 token 字段>",
+  "enabled": true
+}

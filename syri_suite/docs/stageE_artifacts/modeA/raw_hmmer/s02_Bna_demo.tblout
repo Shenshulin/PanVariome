@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+A_both               -          FamilyB              -            4.5e-59  185.4  16.8   4.5e-59  185.4  16.8   1.9   2   0   0   2   2   2   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      model_02.hmm
+# Target file:     proteome_Bna_demo.faa
+# Option settings: D:\syri\syri_suite\tools\windows\hmmer\bin\hmmsearch.exe --tblout s02_Bna_demo.tblout --domtblout s02_Bna_demo.domtblout --notextw -E 10 --domE 10 --cpu 4 model_02.hmm proteome_Bna_demo.faa 
+# Current dir:     [unknown]
+# Date:            Sat Nov  7 11:32:12 2026
+# [ok]

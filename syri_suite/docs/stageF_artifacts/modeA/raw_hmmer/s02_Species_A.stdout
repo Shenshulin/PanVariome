@@ -1,0 +1,60 @@
+# D:\syri\syri_suite\tools\windows\hmmer\bin\hmmsearch.exe :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  model_02.hmm
+# target sequence database:        proteome_Species_A.faa
+# per-seq hits tabular output:     s02_Species_A.tblout
+# per-dom hits tabular output:     s02_Species_A.domtblout
+# max ASCII text line length:      unlimited
+# sequence reporting threshold:    E-value <= 10
+# domain reporting threshold:      E-value <= 10
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       FamilyB  [M=78]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence Description
+    ------- ------ -----    ------- ------ -----   ---- --  -------- -----------
+    4.5e-59  185.4  16.8    4.5e-59  185.4  16.8    1.9  2  A_both    
+
+
+Domain annotation for each sequence (and alignments):
+>> A_both  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 ?   -0.0   0.2     0.055      0.33      41      65 ..      38      65 ..      21      76 .. 0.55
+   2 !  185.4  16.8   7.5e-60   4.5e-59       1      78 []     106     183 .]     106     183 .] 0.99
+
+  Alignments for each domain:
+  == domain 1  score: -0.0 bits;  conditional E-value: 0.055
+             xxxxxxxxxxxxxxx...xxxxxxxxxx RF
+  FamilyB 41 ahtfyvepwrklidl...qdypivhfnm 65
+               tfy    r+  ++    dy i   nm
+   A_both 38 CRTFYFFTDRQYTERyqhFDYSIEAKNM 65
+             4566665555544331114555555555 PP
+
+  == domain 2  score: 185.4 bits;  conditional E-value: 7.5e-60
+              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+  FamilyB   1 eawlmkydkrnhwydahqwmwweltwalmyycqskyycavahtfyvepwrklidlqdypivhfnmsgkthmawaypgl 78 
+              eawlmkyd+rnhwydahqwmwweltwalmyycqskyycavahtfyvepwrklidlqdypivhfnmsgkthmawaypgl
+   A_both 106 EAWLMKYDQRNHWYDAHQWMWWELTWALMYYCQSKYYCAVAHTFYVEPWRKLIDLQDYPIVHFNMSGKTHMAWAYPGL 183
+              79**************************************************************************95 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (78 nodes)
+Target sequences:                          6  (594 residues searched)
+Passed MSV filter:                         1  (0.166667); expected 0.1 (0.02)
+Passed bias filter:                        1  (0.166667); expected 0.1 (0.02)
+Passed Vit filter:                         1  (0.166667); expected 0.0 (0.001)
+Passed Fwd filter:                         1  (0.166667); expected 0.0 (1e-05)
+Initial search space (Z):                  6  [actual number of targets]
+Domain search space  (domZ):               1  [number of targets reported over threshold]
+# CPU time: 0.00u 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: inf
+//
+[ok]

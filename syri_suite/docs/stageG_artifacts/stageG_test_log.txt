@@ -1,0 +1,175 @@
+PanVariome 阶段 G -- 完整功能与交互验收
+生成时间：2026-11-10 17:39:25   R：R version 4.6.0 (2026-04-24 ucrt)
+项目根：D:\syri\syri_suite
+外部工具：就绪（HMMER ? / MAFFT ?）
+==============================================================================
+
+==== G. 阶段 G 验收 ====
+
+---- G1 三种同源推断模式切换 ----
+  [PASS] ① 页默认模式是参考家族检索（全对全已移到 ② 数据页） 
+  [PASS] 默认进入时 OG 状态栏没有报错 (尚未提交任务。 list())
+  [PASS] HMMER 侧保持未提交 (尚未提交 HMMER 分析。左栏填好输入与参数后点「开始分析」。 list())
+  [PASS] 切到 HMMER 后该分支的输入区渲染出来 
+  [PASS] 模式 A 输入检查通过 (输入检查通过：2 个物种，共 9 条序列；2 个 HMM 模型。 proteome_A.faa：Alpha 有 1 条短)
+  [PASS] 切到参考家族检索时 HMMER 没有被触发计算 (尚未提交 HMMER 分析。左栏填好输入与参数后点「开始分析」。 list())
+  [PASS] 切走时 OG 侧状态正常（未报错） (尚未提交任务。 list())
+  [PASS] 切回 HMMER：物种名输入行仍在 
+  [PASS] 切回 HMMER：上次的输入检查结果仍在 
+  [PASS] 子模式切到「参考蛋白建模型」后蛋白组输入未丢 
+  [PASS] 子模式 B 的检查也能通过（提示为 B 的校验） 
+  [PASS] 切回子模式 A 后 HMM 模型文件仍在 
+  [PASS] HMMER 模式下点 OG 的「开始」不触发 OG 计算 (尚未提交任务。 list())
+  [PASS] 整个过程 rv$gc / rv$og 始终为 NULL（HMMER 不写分析页数据） 
+  [PASS] 切换与 HMMER 提交没有改动 .og_work（OG 工作目录） (1793980737.48255 -> 1793980737.48255)
+  [PASS] 三种分析模式都在（全对全在 ②，家族检索 + HMMER 在 ①） 
+
+---- G2 原有两种模式的功能回归 ----
+  [PASS] 原模块回归 test_og_validate.R 全绿 (pass=67 fail=0 FAIL行=0)
+  [PASS] 原模块回归 test_og_adapter.R 全绿 (pass=78 fail=0 FAIL行=0)
+  [PASS] 原模块回归 test_og_task.R 全绿 (pass=36 fail=0 FAIL行=0)
+  [PASS] 原模块回归 test_og_family.R 全绿 (pass=118 fail=0 FAIL行=0)
+  [PASS] 原模块回归 test_og_local.R 全绿 (pass=63 fail=0 FAIL行=0)
+  [PASS] strict / family / forward_only 仍然保留在 OG 页面里 
+
+---- G3 HMMER 模式 A（已有 HMM，2 模型 × 2 物种） ----
+  [PASS] 模式 A 任务完成 (done )
+  [PASS] 耗时合理（< 300 s） (7.1s)
+  [PASS] 序列级命中非空 (7)
+  [PASS] domain 命中非空 (10)
+  [PASS] 两个物种都在结果里 
+  [PASS] 两个模型都在结果里 
+  [PASS] 9 个必需结果文件齐全 
+
+---- G4 HMMER 模式 B（参考蛋白 → MAFFT → hmmbuild → hmmsearch） ----
+  [PASS] 模式 B 任务完成 (done )
+  [PASS] 模式 B 有命中 (5)
+  [PASS] 模式 B 产出了构建的 HMM（models/family.hmm） 
+  [PASS] 模式 B 保留了 MAFFT 比对（reference.aln.faa） 
+  [PASS] 模式 B 保留了 Stockholm（reference.sto） 
+  [PASS] 模式 B 的 8 步进度全部有记录 (9)
+
+---- G5 多 HMM 模型 × 多物种（2 模型 × 3 蛋白组） ----
+  [PASS] 多物种任务完成 (done)
+  [PASS] 三个物种都出现在结果里 (SpA,SpB,SpC)
+  [PASS] 命中按「物种 × 模型」分开统计（>= 3 组） (5 组)
+  [PASS] family_summary.csv 覆盖了每个物种 
+  [PASS] 零命中表与有命中表能合并（0 行补列不再抛 replacement has 1 row） 
+  [PASS] 全零命中也能合并（不会因为空表崩掉） 
+
+---- G6 参数确实传到了 hmmsearch 命令行 ----
+  [PASS] task.json 记录了 cpu = 2 (2)
+  [PASS] 找到了外部工具调用日志 tool_log.jsonl (D:/syri/syri_suite/.pv_work/hm_pv_20261110_174055_d18d167e_38444/work/tool_log.jsonl)
+  [PASS] 日志里有 hmmsearch 的调用记录 (12)
+  [PASS] 命令行含 -E 10（报告阈值，故意放宽） (--tblout s01_SpA.tblout --domtblout s01_SpA.domtblout --notextw -E 10 --domE 10 --cpu 2 model_01.hmm proteome_SpA.faa)
+  [PASS] 命令行含 --domE 10 
+  [PASS] 命令行含 --cpu 2（界面值确实落到了命令里） (--tblout s01_SpA.tblout --domtblout s01_SpA.domtblout --notextw -E 10 --domE 10 --cpu)
+  [PASS] hmmsearch 调用成功 
+  [PASS] 极高的 Bit Score 下限不报错、正常完成 (done)
+  [PASS] 极高阈值下 high_confidence 归零（阈值确实参与了判定） (0)
+  [PASS] 极高阈值下命中行仍保留为 low_confidence（不静默丢行） (low=4 / all=4)
+
+---- G7 正常命中 / 无命中 / 工具失败 三态严格区分 ----
+  [PASS] 正常命中 → state = done 
+  [PASS] 无命中 → state = done（不是 failed） (done)
+  [PASS] 无命中 → report$ok = TRUE 
+  [PASS] 无命中 → 计数全 0 
+  [PASS] 无命中 → 9 个文件仍然齐全（空表也是结果） 
+  [PASS] 损坏模型能骗过 R 侧结构校验（所以必须靠工具报错兜底） 
+  [PASS] 工具失败 → state = failed（绝不伪装成无命中） (failed)
+  [PASS] 工具失败 → 有可读错误信息 ([TOOL_FAILED] [TOOL_FAILED] hmmstat NONZERO_EXIT：[NONZERO_EXIT] 程序异常退出：退出码 1；std)
+  [PASS] 工具失败 → 错误指向 HMMER 这一环（不是笼统的内部错误） 
+  [PASS] 工具失败 → 没有产出 all_hits.csv（不给用户假结果） 
+
+---- G11 多用户会话任务隔离（并发两个任务） ----
+  [PASS] 两个会话都能提交 ( )
+  [PASS] 两个任务号不同 
+  [PASS] 控制目录分别落在各自 token 下 
+  [PASS] 两个并发任务都完成 (done / done)
+  [PASS] 会话 A 的结果目录只含 SessionA 
+  [PASS] 会话 B 的结果目录只含 SessionB 
+  [PASS] 两个任务的计算目录不同 
+  [PASS] 同名上传文件（都叫 proteome_A.faa）没有让物种串味 
+
+---- G12 HMMER 结果与 OG 工作流完全隔离 ----
+  [PASS] 结果目录里没有任何 GeneCount / Orthogroups 文件 
+  [PASS] 结果目录不在 .og_work 下 
+  [PASS] hmmer 模块不写 rv$gc / rv$og / rv$gc_file（只允许 rv$hmmer_last） 
+  [PASS] og_module.R 给 hmmer_server 传 rv（② 页据此取结果指针） 
+  [PASS] hmmer_server 的 rv 只用于挂 rv$hmmer_last，不碰 rv$gc / rv$og 
+  [PASS] HMMER 结果里没有「一键送入 ②–⑧」的按钮 
+
+---- G8 结果表格的筛选 / 排序 / 分页（真实 DT 输出） ----
+  [PASS] 页面上完成的模式 A 任务状态为已完成 (已完成 · 完成 分析完成：7 条序列级命中 1. 输入校验 2. HMM 模型检查 3. hmmsearch 检索 4. 结果解析 5. 结果导出 任务号 hm_pv_20261110_174121_5ad437e2_38444 list())
+  [PASS] 摘要里写明命中数与三档计数 (分析完成：7 条序列级命中，覆盖 2 个物种、2 个 HMM 模型。 任务号 hm_pv_20261110_174121_5ad437e2_38444 · 已有 HMM · 耗时 )
+  [PASS] 序列级表由 DT 渲染（返回合法 JSON） 
+  [PASS] 序列级表开启了列筛选（filter = top） (top)
+  [PASS] 列头筛选控件已生成（filterHTML 里每列一个 input） 
+  [PASS] 序列级表每页 15 行（分页已配置） (15)
+  [PASS] 分页长度菜单可用 
+  [PASS] 序列级表启用了正则/忽略大小写搜索 
+  [PASS] 每物种/模型计数表默认按候选数倒序 ([["2","desc"]])
+  [PASS] Domain 表也带列筛选 
+  [PASS] 蛋白详情展示了模型 / Domain 位置 / E-value / 覆盖率 (蛋白详情 · A_both 物种 UI_A 模型 FamilyA 分级 high_confidence Full E-value 2.2e-63 Bit Sco)
+
+---- G9 CSV 与完整 ZIP 导出（与结果目录逐字节比对） ----
+  [PASS] all_hits.csv 下载入口可用 (D:\syri\_tmptest\RtmpuOMaHK/stageG/dl_hm_dl_all__hm_pv_20261110_174121_5ad437e2_38444_all_hits.csv)
+  [PASS] 下载的 all_hits.csv 是合法 CSV（有表头 + 数据行） 
+  [PASS] 「当前表格视图 CSV」下载可用 
+  [PASS] 当前视图 CSV 用界面上的中文列名 ("物种","Protein_ID","HMM 模型","模型长度","蛋白长度","Full E-value","Bit Score","Domain 数","HMM Coverage","蛋白 Coverage","分级","描述")
+  [PASS] 表格里有全部命中行（与结果目录一致） (7 vs 7)
+  [PASS] Bit Score 是数值列（DT 按数值排序而不是按字符串） 
+  [PASS] Bit Score 有多个不同取值（排序有意义） (7)
+  [PASS] HMM Coverage 是数值列且落在 (0,1] 
+  [PASS] 「分级」列只有三档取值 (high_confidence,partial_domain)
+  [PASS] ZIP 下载入口可用 (D:\syri\_tmptest\RtmpuOMaHK/stageG/dl_hm_dl_zip__hm_pv_20261110_174121_5ad437e2_38444_hmmer_results.zip)
+  [PASS] ZIP 只有一个顶层目录（任务号） (hm_pv_20261110_174121_5ad437e2_38444)
+  [PASS] ZIP 含 9 个必需文件 
+  [PASS] ZIP 里保留了原始 HMMER 输出 
+  [PASS] ZIP 里的 all_hits.csv 与结果目录中的一致 
+
+---- G10 自定义 HMM 中间文件导出（MAFFT 比对 / Stockholm / 构建的 HMM） ----
+  [PASS] 页面上完成的模式 B 任务状态为已完成 (已完成 · 完成 分析完成：5 条序列级命中 1. 输入校验 2. MAFFT 比对 3. Stockholm 文件生成 4. hmmbuild 模型构建 5. HMM 模型检查 6. hmmsearch 检索 7. 结果解析 8. 结果导出 任务号 hm_pv_20261110_174133_2cb7a299_38444 list())
+  [PASS] 模式 B 的 mafft 下载可用且有内容 (D:\syri\_tmptest\RtmpuOMaHK/stageG/dl_hm_dl_mafft__hm_pv_20261110_174133_2cb7a299_38444_reference.aln.faa (490 bytes))
+  [PASS] 模式 B 的 sto 下载可用且有内容 (D:\syri\_tmptest\RtmpuOMaHK/stageG/dl_hm_dl_sto__hm_pv_20261110_174133_2cb7a299_38444_reference.sto (694 bytes))
+  [PASS] 模式 B 的 hmm 下载可用且有内容 (D:\syri\_tmptest\RtmpuOMaHK/stageG/dl_hm_dl_hmm__hm_pv_20261110_174133_2cb7a299_38444_family.hmm (40820 bytes))
+  [PASS] MAFFT 比对是 FASTA 且为多序列比对（>2 条、等长） 
+  [PASS] Stockholm 文件以 # STOCKHOLM 开头或含 // 结束标记 
+  [PASS] 构建的 HMM 是 HMMER3/f 文本模型 
+  [PASS] 模式 A 的结果目录里没有模式 B 才有的中间文件（不串味） 
+
+---- G13 中文路径与空格路径 ----
+  [PASS] 整包复制到「中文 路径/」成功 
+  [PASS] 复制后的工具目录可读 
+    便携运行日志：
+      | root=D:/syri/_pvtest/中文 路径/PanVariome 副本
+      | tools.root=D:/syri/_pvtest/中文 路径/PanVariome 副本
+      | hmmsearch=D:/syri/_pvtest/中文 路径/PanVariome 副本/tools/windows/hmmer/bin/hmmsearch.exe
+      | submit.ok=TRUE err=
+      | state=done msg=
+      | report.ok=TRUE err=
+      | results_dir=D:/syri/_pvtest/中文 路径/PanVariome 副本/.pv_work/hm_pv_20261110_174155_57186719_33252/results
+      | hits=2
+      | species=甲物种,乙物种
+      | files=19
+  [PASS] 中文+空格路径下项目根定位正确 
+  [PASS] 中文+空格路径下任务完成 (state=done)
+  [PASS] 中文+空格路径下有命中 (hits=2)
+  [PASS] 中文物种名原样保留在结果里 
+  [PASS] 结果目录落在中文路径下（没有回落到 C 盘根） 
+
+---- G14 上传文件格式 / 空文件 / 损坏文件 / 重复 ----
+  [PASS] 非 FASTA 扩展名被拒绝 (not_fasta.txt 不是 FASTA 文件（.fa/.faa/.fasta/.fas/.pep）。)
+  [PASS] 空蛋白组文件被拒绝 
+  [PASS] 无 FASTA 头的文件被拒绝 (no_header.faa：S1 没有以 > 开头的序列头，不是 FASTA)
+  [PASS] 含非法字符的蛋白 FASTA 被拒绝 (bad_chars.faa：S1 第 1 条序列含非法字符（不是蛋白 FASTA）)
+  [PASS] 损坏的 .hmm 被拒绝 (invalid_hmm.hmm：invalid_hmm.hmm 不是 HMMER3/f 文本模型（首行：this is definitely not a HMMER model）；二进制或旧版 HMM 请先转换；invalid_hmm.hmm 缺少 '//' 模型结束标记；invalid_hmm.hmm 存在无 NAME 的模型；invalid_hmm.hmm 存在非法 LENG（模型长度）)
+  [PASS] 重复的物种名被拒绝 
+  [PASS] 同名上传文件仍然允许分析 
+  [PASS] 同名上传文件给出「用独立 ID 区分」的警告 (有 1 个文件同名（proteome.faa）。本次已用独立 ID 区分，不依赖文件名识别物种。 | proteome.faa：S1 有 1 条短于 10 aa 的序列)
+  [PASS] 落盘文件名带独立 ID 前缀，两个同名文件不互相覆盖 (sp01__proteome.faa / sp02__proteome.faa)
+  [PASS] 超过 30 个物种时给出明确错误 (一次最多 30 个物种蛋白组（当前 31 个）。)
+  [PASS] 什么都没上传时给出可读提示 (请至少上传一个物种的蛋白质 FASTA 文件。 | 模式 A 需要至少一个 .hmm 模型文件。)
+
+==== 通过 126 / 失败 0 / 跳过 0 ====
+日志：D:/syri/syri_suite/docs/stageG_artifacts/stageG_test_log.txt

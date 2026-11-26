@@ -1,0 +1,19 @@
+# 发布目录冒烟自检（阶段 J）
+# 生成时间：2026-11-08 02:38:17
+# 目录：dist/PanVariome_release_20261108
+
+== 1. 文件数与哈希清单 ==
+files=255  hashes=254
+sha256sum -c: 254 OK / 0 非OK行
+
+== 2. 工具健康自检（deep=TRUE）==
+root=D:/syri/syri_suite/dist/PanVariome_release_20261108
+all_ok=TRUE
+platform=Windows/x64 hmmer=3.4 mafft=7.526 
+missing=0
+tools=platform,hmmer,mafft
+
+== 3. db 目录内容 ==
+gene_browser.len_by_file.rds
+
+== 结论：PASS ==

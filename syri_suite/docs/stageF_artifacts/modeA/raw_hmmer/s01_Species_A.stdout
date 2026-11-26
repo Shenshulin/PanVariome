@@ -1,0 +1,110 @@
+# D:\syri\syri_suite\tools\windows\hmmer\bin\hmmsearch.exe :: search profile(s) against a sequence database
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query HMM file:                  model_01.hmm
+# target sequence database:        proteome_Species_A.faa
+# per-seq hits tabular output:     s01_Species_A.tblout
+# per-dom hits tabular output:     s01_Species_A.domtblout
+# max ASCII text line length:      unlimited
+# sequence reporting threshold:    E-value <= 10
+# domain reporting threshold:      E-value <= 10
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       FamilyA  [M=85]
+Scores for complete sequences (score includes all domains):
+   --- full sequence ---   --- best 1 domain ---    -#dom-
+    E-value  score  bias    E-value  score  bias    exp  N  Sequence  Description
+    ------- ------ -----    ------- ------ -----   ---- --  --------  -----------
+   1.8e-120  381.9  14.4    2.5e-63  198.8   3.3    2.0  2  A_dual     
+    2.2e-63  199.0   3.3    2.2e-63  199.0   3.3    1.7  2  A_both     
+      3e-63  198.6   1.7    3.3e-63  198.5   1.7    1.0  1  A_full     
+    6.6e-26   78.9   0.8    7.1e-26   78.8   0.8    1.0  1  A_partial  
+
+
+Domain annotation for each sequence (and alignments):
+>> A_dual  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  198.8   3.3   1.7e-63   2.5e-63       1      85 []       1      85 [.       1      85 [. 1.00
+   2 !  189.1   3.4   1.8e-60   2.7e-60       1      85 []     111     195 .]     111     195 .] 1.00
+
+  Alignments for each domain:
+  == domain 1  score: 198.8 bits;  conditional E-value: 1.7e-63
+             xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+  FamilyA  1 wprcfylihdvldfhpdlglgvilgqyadttiicyqtcrtfyfftdrqyteryqhfdyskeaknmnwralnlaaihigrqfkira 85
+             wprcfylihdvldfhpdlg+gvilgqyadttiicyqtcrtfyfftdrqyteryqhfdys+eaknmnwralnlaaihigrqfkira
+   A_dual  1 WPRCFYLIHDVLDFHPDLGMGVILGQYADTTIICYQTCRTFYFFTDRQYTERYQHFDYSIEAKNMNWRALNLAAIHIGRQFKIRA 85
+             ************************************************************************************8 PP
+
+  == domain 2  score: 189.1 bits;  conditional E-value: 1.8e-60
+              xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+  FamilyA   1 wprcfylihdvldfhpdlglgvilgqyadttiicyqtcrtfyfftdrqyteryqhfdyskeaknmnwralnlaaihigrqfkira 85 
+              wprcfylihdvldfhpdlg+gvilgqyadttiicyqtcrtfyfftdrqy eryqh dys+eaknmnw alnlaaihigrqfkira
+   A_dual 111 WPRCFYLIHDVLDFHPDLGMGVILGQYADTTIICYQTCRTFYFFTDRQYWERYQHADYSIEAKNMNWIALNLAAIHIGRQFKIRA 195
+              ************************************************************************************8 PP
+
+>> A_both  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  199.0   3.3   1.4e-63   2.2e-63       1      85 []       1      85 [.       1      85 [. 1.00
+   2 ?   -2.1   0.1      0.87       1.3      39      43 ..     147     151 ..     126     179 .. 0.54
+
+  Alignments for each domain:
+  == domain 1  score: 199.0 bits;  conditional E-value: 1.4e-63
+             xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+  FamilyA  1 wprcfylihdvldfhpdlglgvilgqyadttiicyqtcrtfyfftdrqyteryqhfdyskeaknmnwralnlaaihigrqfkira 85
+             wprcfylihdvldfhpdlg+gvilgqyadttiicyqtcrtfyfftdrqyteryqhfdys+eaknmnwralnlaaihigrqfkira
+   A_both  1 WPRCFYLIHDVLDFHPDLGMGVILGQYADTTIICYQTCRTFYFFTDRQYTERYQHFDYSIEAKNMNWRALNLAAIHIGRQFKIRA 85
+             ************************************************************************************8 PP
+
+  == domain 2  score: -2.1 bits;  conditional E-value: 0.87
+              xxxxx RF
+  FamilyA  39 rtfyf 43 
+               tfy 
+   A_both 147 HTFYV 151
+              34443 PP
+
+>> A_full  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !  198.5   1.7   2.2e-63   3.3e-63       1      85 []       1      85 []       1      85 [] 1.00
+
+  Alignments for each domain:
+  == domain 1  score: 198.5 bits;  conditional E-value: 2.2e-63
+             xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+  FamilyA  1 wprcfylihdvldfhpdlglgvilgqyadttiicyqtcrtfyfftdrqyteryqhfdyskeaknmnwralnlaaihigrqfkira 85
+             wprcfylihdvldfhpdlg+gvilgqyadttiicyqtcrtfyfftdrqyteryqhfd s+eaknmnwralnlaaihigrqfkira
+   A_full  1 WPRCFYLIHDVLDFHPDLGMGVILGQYADTTIICYQTCRTFYFFTDRQYTERYQHFDPSSEAKNMNWRALNLAAIHIGRQFKIRA 85
+             ************************************************************************************8 PP
+
+>> A_partial  
+   #    score  bias  c-Evalue  i-Evalue hmmfrom  hmm to    alifrom  ali to    envfrom  env to     acc
+ ---   ------ ----- --------- --------- ------- -------    ------- -------    ------- -------    ----
+   1 !   78.8   0.8   4.7e-26   7.1e-26       1      35 [.       1      35 []       1      35 [] 1.00
+
+  Alignments for each domain:
+  == domain 1  score: 78.8 bits;  conditional E-value: 4.7e-26
+               xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx RF
+    FamilyA  1 wprcfylihdvldfhpdlglgvilgqyadttiicy 35
+               wprcfylihdvldfhpdlg+gvilgqyadttiicy
+  A_partial  1 WPRCFYLIHDVLDFHPDLGMGVILGQYADTTIICY 35
+               **********************************9 PP
+
+
+
+Internal pipeline statistics summary:
+-------------------------------------
+Query model(s):                            1  (85 nodes)
+Target sequences:                          6  (594 residues searched)
+Passed MSV filter:                         4  (0.666667); expected 0.1 (0.02)
+Passed bias filter:                        4  (0.666667); expected 0.1 (0.02)
+Passed Vit filter:                         4  (0.666667); expected 0.0 (0.001)
+Passed Fwd filter:                         4  (0.666667); expected 0.0 (1e-05)
+Initial search space (Z):                  6  [actual number of targets]
+Domain search space  (domZ):               4  [number of targets reported over threshold]
+# CPU time: 0.00u 00:00:00.00 Elapsed: 00:00:00.00
+# Mc/sec: inf
+//
+[ok]

@@ -1,0 +1,13 @@
+"run","species","protein","model","qlen","tlen","n_domains","domain_positions","hmm_span_union","recomputed_hmm_cov","reported_hmm_cov","reported_prot_cov","full_evalue","best_dom_evalue","evidence","consistent"
+"A","Bna_demo","A_both","FamilyA",85,183,2,"1-85;39-43",85,1,1,0.4918,2.2e-63,2.2e-63,"high_confidence",TRUE
+"A","Bna_demo","A_dual","FamilyA",85,195,2,"1-85;1-85",85,1,1,0.8718,1.8e-120,2.5e-63,"high_confidence",TRUE
+"A","Bna_demo","A_full","FamilyA",85,85,1,"1-85",85,1,1,1,3e-63,3.3e-63,"high_confidence",TRUE
+"A","Bna_demo","A_partial","FamilyA",85,35,1,"1-35",35,0.4118,0.4118,1,6.6e-26,7.1e-26,"partial_domain",TRUE
+"A","Ath_demo","B_full","FamilyA",85,85,1,"1-85",85,1,1,1,1.4e-61,1.6e-61,"high_confidence",TRUE
+"A","Bna_demo","A_both","FamilyB",78,183,2,"41-65;1-78",78,1,1,0.5792,4.5e-59,4.5e-59,"high_confidence",TRUE
+"A","Ath_demo","B_onlyB","FamilyB",78,78,1,"1-78",78,1,1,1,2.5e-58,2.7e-58,"high_confidence",TRUE
+"B","Bna_demo","A_both","PanVariomeFamily",85,183,2,"1-85;39-43",85,1,1,0.4918,2.2e-63,2.2e-63,"high_confidence",TRUE
+"B","Bna_demo","A_dual","PanVariomeFamily",85,195,2,"1-85;1-85",85,1,1,0.8718,1.8e-120,2.5e-63,"high_confidence",TRUE
+"B","Bna_demo","A_full","PanVariomeFamily",85,85,1,"1-85",85,1,1,1,3e-63,3.3e-63,"high_confidence",TRUE
+"B","Bna_demo","A_partial","PanVariomeFamily",85,35,1,"1-35",35,0.4118,0.4118,1,6.6e-26,7.1e-26,"partial_domain",TRUE
+"B","Ath_demo","B_full","PanVariomeFamily",85,85,1,"1-85",85,1,1,1,1.4e-61,1.6e-61,"high_confidence",TRUE

@@ -1,0 +1,15 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+A_both               -            183 FamilyB              -             78   4.5e-59  185.4  16.8   1   2     0.055      0.33   -0.0   0.2    41    65    38    65    21    76 0.55 -
+A_both               -            183 FamilyB              -             78   4.5e-59  185.4  16.8   2   2   7.5e-60   4.5e-59  185.4  16.8     1    78   106   183   106   183 0.99 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      model_02.hmm
+# Target file:     proteome_Bna_demo.faa
+# Option settings: D:\syri\syri_suite\tools\windows\hmmer\bin\hmmsearch.exe --tblout s02_Bna_demo.tblout --domtblout s02_Bna_demo.domtblout --notextw -E 10 --domE 10 --cpu 4 model_02.hmm proteome_Bna_demo.faa 
+# Current dir:     [unknown]
+# Date:            Sat Nov  7 11:32:12 2026
+# [ok]

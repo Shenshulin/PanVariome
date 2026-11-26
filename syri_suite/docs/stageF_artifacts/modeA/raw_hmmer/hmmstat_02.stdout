@@ -1,0 +1,9 @@
+# D:\syri\syri_suite\tools\windows\hmmer\bin\hmmstat.exe :: display summary statistics for a profile file
+# HMMER 3.4 (Aug 2023); http://hmmer.org/
+# Copyright (C) 2023 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+#
+# idx  name                 accession        nseq eff_nseq      M relent   info p relE compKL
+# ---- -------------------- ------------ -------- -------- ------ ------ ------ ------ ------
+1      FamilyB              -                   5     0.51     78   0.73   0.57   0.66   0.08

@@ -1,0 +1,61 @@
+PanVariome 阶段 F -- HMMER 模式真实运行记录
+生成时间： 2026-11-07 16:06:24 
+R： R version 4.6.0 (2026-04-24 ucrt) 
+工具：HMMER 3.4 / MAFFT 7.526（阶段 D 统一管理）
+==========================================================
+
+---- modeA（mode=hmm）----
+输入校验： 通过 
+  物种     文件             序列数
+  Species_A  proteome_A.faa     6
+  Species_B  proteome_B.faa     3
+提交： TRUE  job_id= hm_20261107_160626  task_id= hm_pv_20261107_160626_6215ede7_10768 
+  [  0.4s] step=validate    phase=准备             0%  载入 HMMER 引擎
+  [  0.9s] step=validate    phase=输入校验       5%  校验输入文件
+  [  1.3s] step=check_model phase=HMM 模型检查  62%  hmmstat 校验 HMM 模型
+  [  3.1s] step=hmmsearch   phase=hmmsearch 检索  70%  模型 FamilyA × 物种 Species_A（1/4）
+  [  6.6s] step=export      phase=结果导出      92%  导出结果 / METHODS / run_report
+  [  7.0s] step=export      phase=完成           100%  
+结束：state=done ok=TRUE 耗时=7.0s
+计数： sequence_hits=7  domain_hits=10  high_confidence=6  partial_domain=1  low_confidence=0 
+阶段： validate_inputs:OK  stage_inputs:OK  validate_models:OK  hmmsearch:OK  export:OK 
+
+ZIP：ok=TRUE 条目=30 大小=132.1 KB
+ZIP 内文件数： 30 
+ZIP 内 9 个必需文件与源目录逐字节一致： TRUE 
+ZIP 顶层目录： hm_pv_20261107_160626_6215ede7_10768 
+
+---- modeB（mode=family）----
+输入校验： 通过 
+  物种     文件             序列数
+  Species_A  proteome_A.faa     6
+  Species_B  proteome_B.faa     3
+提交： TRUE  job_id= hm_20261107_160633  task_id= hm_pv_20261107_160633_5ffbc575_10768 
+  [  0.4s] step=            phase=排队             0%  准备启动
+  [  0.9s] step=validate    phase=准备             0%  载入 HMMER 引擎
+  [  1.3s] step=mafft       phase=MAFFT 比对      20%  MAFFT 多序列比对
+  [  6.1s] step=hmmbuild    phase=hmmbuild 模型构建  55%  hmmbuild 构建 profile HMM
+  [  7.5s] step=check_model phase=HMM 模型检查  62%  hmmstat 校验 HMM 模型
+  [  7.9s] step=hmmsearch   phase=hmmsearch 检索  70%  hmmsearch 搜索各物种蛋白组
+  [  9.2s] step=parse       phase=结果解析      74%  解析 PanVariomeFamily × Species_A 的 tblout / domtblout
+  [  9.7s] step=hmmsearch   phase=hmmsearch 检索  79%  模型 PanVariomeFamily × 物种 Species_B（2/2）
+  [ 10.1s] step=export      phase=结果导出      92%  导出结果 / METHODS / run_report
+  [ 10.6s] step=export      phase=完成           100%  
+结束：state=done ok=TRUE 耗时=10.6s
+计数： sequence_hits=5  domain_hits=7  high_confidence=4  partial_domain=1  low_confidence=0 
+阶段： validate_inputs:OK  stage_inputs:OK  mafft:OK  validate_alignment:OK  stockholm:OK  hmmbuild:OK  validate_models:OK  hmmsearch:OK  export:OK 
+
+ZIP：ok=TRUE 条目=23 大小=119.2 KB
+ZIP 内文件数： 23 
+ZIP 内 9 个必需文件与源目录逐字节一致： TRUE 
+ZIP 顶层目录： hm_pv_20261107_160633_5ffbc575_10768 
+
+==== 覆盖度复算（验证 HMM Coverage 用模型长度做分母）====
+modeA：10 个 domain 行，复算不一致 0 行
+modeB：7 个 domain 行，复算不一致 0 行
+
+==== 分级汇总 ====
+modeA：7 条序列级命中；high=6 partial=1 low=0；物种=Species_A,Species_B；模型=FamilyA,FamilyB
+modeB：5 条序列级命中；high=4 partial=1 low=0；物种=Species_A,Species_B；模型=PanVariomeFamily
+
+全部产物已写入 docs/stageF_artifacts/

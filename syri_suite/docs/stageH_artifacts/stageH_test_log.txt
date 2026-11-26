@@ -1,0 +1,203 @@
+PanVariome 阶段 H -- 端到端与可移植 / 类干净环境验证
+生成时间：2026-11-10 17:42:15
+正式项目目录：D:\syri\syri_suite
+R：R version 4.6.0 (2026-04-24 ucrt)  平台：x86_64-w64-mingw32
+==============================================================================
+
+---- H1 建立独立测试副本（中文 + 空格路径） ----
+  复制用时 2.7 s
+  [PASS] 副本已创建在含中文与空格的路径下 (D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本)
+  [PASS] 副本里有 global.R / R / tools 
+  [PASS] 副本不含原项目的工作目录（.pv_work / .og_work 未被带过去） 
+  [PASS] 副本不含 db / build / dist（与发布包一致：不带 14 GB 演示库与构建中间目录） 
+  文件数：源（同口径，已剔除排除项）457 / 副本 457
+  [PASS] 副本文件清单与源完全一致（没有搬漏，也没有多带） (缺 0 个（） / 多 0 个)
+
+---- H2 清空 PATH 后调用全部外部程序 ----
+  清空后的 PATH = C:\Windows\System32;C:\Windows
+  ── 子进程（health）输出 ──
+    | PATH=c:/rtools45/x86_64-w64-mingw32.static.posix/bin;c:/rtools45/usr/bin;C:\Windows\System32;C:\Windows
+    | root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本
+    | tools_dir=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows
+    | tool.hmmer.hmmbuild=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmbuild.exe
+    | tool.hmmer.hmmsearch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmsearch.exe
+    | tool.hmmer.hmmpress=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmpress.exe
+    | tool.hmmer.hmmstat=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmstat.exe
+    | tool.hmmer.hmmfetch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmfetch.exe
+    | tool.hmmer.hmmscan=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmscan.exe
+    | tool.hmmer.hmmalign=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmalign.exe
+    | tool.hmmer.hmmconvert=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmconvert.exe
+    | tool.hmmer.hmmemit=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmemit.exe
+    | tool.mafft.mafft=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/mafft.bat
+    | tool.mafft.mafft_bash=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/bash.exe
+    | tool.mafft.mafft_root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft
+    | tool.mafft.mafft_lib=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/lib/mafft
+    | tool.mafft.mafft_wrapper=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/pv_mafft
+    | health.ok=TRUE
+    | health.hmmer=3.4
+    | health.mafft=7.526
+    | health.missing=0 
+    | health.msg.hmmer=PE 可启动，版本符合预期
+    | health.msg.mafft=MSYS 脚本可启动，版本符合预期
+    | health.work_root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/.pv_work msys_ok=TRUE
+    | cand=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/.pv_work native=TRUE msys=TRUE
+  [PASS] 清空 PATH 后项目仍能定位根目录 
+  [PASS] 清空 PATH 后健康检查通过 (health.ok=TRUE)
+  [PASS] 健康检查拿到 HMMER 版本 (health.hmmer=3.4
+health.mafft=7.526
+health.missi)
+  [PASS] 健康检查拿到 MAFFT 版本 (health.mafft=7.526
+health.missi)
+  [PASS] 所有受管工具路径都落在副本目录内 (14 个工具，越界 0 个)
+
+---- H3/H4 中文 + 空格路径下的真实端到端运行（整包复制后） ----
+  ── 子进程（job）输出 ──
+    | PATH=c:/rtools45/x86_64-w64-mingw32.static.posix/bin;c:/rtools45/usr/bin;C:\Windows\System32;C:\Windows
+    | root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本
+    | tools_dir=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows
+    | tool.hmmer.hmmbuild=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmbuild.exe
+    | tool.hmmer.hmmsearch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmsearch.exe
+    | tool.hmmer.hmmpress=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmpress.exe
+    | tool.hmmer.hmmstat=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmstat.exe
+    | tool.hmmer.hmmfetch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmfetch.exe
+    | tool.hmmer.hmmscan=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmscan.exe
+    | tool.hmmer.hmmalign=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmalign.exe
+    | tool.hmmer.hmmconvert=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmconvert.exe
+    | tool.hmmer.hmmemit=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmemit.exe
+    | tool.mafft.mafft=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/mafft.bat
+    | tool.mafft.mafft_bash=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/bash.exe
+    | tool.mafft.mafft_root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft
+    | tool.mafft.mafft_lib=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/lib/mafft
+    | tool.mafft.mafft_wrapper=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/pv_mafft
+    | submit.ok=TRUE err=
+    | state=done msg=
+    | report.ok=TRUE err=
+    | results_dir=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/.pv_work/hm_pv_20261110_174236_9c233954_50960/results
+    | hits=2 domains=2
+    | species=甲物种,乙物种
+    | stages=validate_inputs,stage_inputs,mafft,validate_alignment,stockholm,hmmbuild,validate_models,hmmsearch,export
+    | mafft_dir=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin
+  [PASS] 中文+空格路径下模式 B 任务完成 (state=done)
+  [PASS] 中文+空格路径下有命中 (hits=2)
+  [PASS] 中文物种名（甲物种/乙物种）原样进入结果 
+  [PASS] 8 步链路都真实跑过（MAFFT → hmmbuild → hmmstat → hmmsearch） 
+  [PASS] 结果目录没有回落到系统盘根目录 
+  [PASS] MAFFT 用的也是副本内的工具 (mafft_dir=D:/syri/_pvtest/H_clea)
+
+---- H5 外部工具路径全部为项目相对路径 ----
+  [PASS] R/ 代码里没有写死的盘符路径（注释与 URL 不算） 
+  [PASS] 工具路径由 pv_get_tool_path() 统一解析（R/ 里没有直接拼 tools/windows 的调用） (0 处)
+  [PASS] hmmer_task.R 用 R.home("bin") 定位 Rscript（不依赖 PATH） 
+
+---- H6 不会意外调用系统 HMMER / MAFFT / WSL ----
+  [PASS] R/ 与 scripts/ 里没有 Sys.which("hmm...") 之类的系统查找 
+  [PASS] R/ 与 scripts/ 里没有真的去调 wsl.exe / bash -c 
+  ── 子进程（nofallback）输出 ──
+    | PATH=c:/rtools45/x86_64-w64-mingw32.static.posix/bin;c:/rtools45/usr/bin;C:\Windows\System32;C:\Windows
+    | root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本
+    | tools_dir=D:/syri/_pvtest/H_clean/empty_tools
+    | tool.hmmer.hmmbuild=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmbuild.exe
+    | tool.hmmer.hmmsearch=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmsearch.exe
+    | tool.hmmer.hmmpress=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmpress.exe
+    | tool.hmmer.hmmstat=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmstat.exe
+    | tool.hmmer.hmmfetch=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmfetch.exe
+    | tool.hmmer.hmmscan=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmscan.exe
+    | tool.hmmer.hmmalign=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmalign.exe
+    | tool.hmmer.hmmconvert=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmconvert.exe
+    | tool.hmmer.hmmemit=D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmemit.exe
+    | tool.mafft.mafft=D:/syri/_pvtest/H_clean/empty_tools/mafft/mafft.bat
+    | tool.mafft.mafft_bash=D:/syri/_pvtest/H_clean/empty_tools/mafft/usr/bin/bash.exe
+    | tool.mafft.mafft_root=D:/syri/_pvtest/H_clean/empty_tools/mafft
+    | tool.mafft.mafft_lib=D:/syri/_pvtest/H_clean/empty_tools/mafft/usr/lib/mafft
+    | tool.mafft.mafft_wrapper=D:/syri/_pvtest/H_clean/empty_tools/mafft/usr/bin/pv_mafft
+    | lookup=[TOOL_MISSING] 工具文件缺失：D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmsearch.exe （应为 tools/windows 下的相对路径；当前工具目录 = D:/syri/_pvtest/H_clean/empty_tools）。PanVariome 不会回退到系统 PATH / WSL / 联网下载，请检查 tools/windows/ 是否完整。
+    | health.ok=FALSE
+    | health.hmmer=
+    | health.mafft=
+    | health.missing=21 D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmbuild.exe; D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmsearch.exe; D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmpress.exe; D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmstat.exe; D:/syri/_pvtest/H_clean/empty_tools/hmmer/bin/hmmfetch.exe
+    | health.msg.hmmer=缺失 21 个文件：hmmbuild.exe, hmmsearch.exe, hmmpress.exe, hmmstat.exe
+    | health.msg.mafft=见 HMMER 行的缺失清单
+    | health.work_root=NA msys_ok=NA
+  [PASS] 工具目录为空时查询工具直接报 TOOL_MISSING（绝不回落到 PATH） (lookup=[TOOL_MISSING] 工具文件缺失：D:/syri/_pvtest/H_clea)
+  [PASS] 工具目录为空时健康检查明确失败 
+  [PASS] 失败原因可读（指出工具文件缺失，而不是笼统报错） 
+
+---- H7 没有 Linux ELF 文件 ----
+  tools/ 共 157 个文件：PE 105 / ELF 0 / 其他 40 / 空 12
+  [PASS] tools/ 下没有任何 Linux ELF 文件 
+  [PASS] bin/ 下也没有 ELF（DIAMOND 等） 
+
+---- H8 外部 DLL 依赖 ----
+  使用 objdump：C:/rtools45/x86_64-w64-mingw32.static.posix/bin/objdump.exe
+  [PASS] hmmbuild.exe 只依赖系统 DLL（无 msys/libgcc/libwinpthread） (KERNEL32.dll,api-ms-win-crt-convert-l1-1-0.dll,api-ms-win-crt-environment-l1-1-0.dll,api-ms-win-crt-filesystem-l1-1-0.dll,api-ms-win-crt-heap-l1-1-0.dll,api-ms-win-crt-math-l1-1-0.dll,api-ms-win-crt-private-l1-1-0.dll,api-ms-win-crt-runtime-l1-1-0.dll,api-ms-win-crt-stdio-l1-1-0.dll,api-ms-win-crt-string-l1-1-0.dll,api-ms-win-crt-time-l1-1-0.dll,api-ms-win-crt-utility-l1-1-0.dll)
+  [PASS] hmmsearch.exe 只依赖系统 DLL（无 msys/libgcc/libwinpthread） (KERNEL32.dll,api-ms-win-crt-convert-l1-1-0.dll,api-ms-win-crt-environment-l1-1-0.dll,api-ms-win-crt-filesystem-l1-1-0.dll,api-ms-win-crt-heap-l1-1-0.dll,api-ms-win-crt-math-l1-1-0.dll,api-ms-win-crt-private-l1-1-0.dll,api-ms-win-crt-runtime-l1-1-0.dll,api-ms-win-crt-stdio-l1-1-0.dll,api-ms-win-crt-string-l1-1-0.dll,api-ms-win-crt-time-l1-1-0.dll,api-ms-win-crt-utility-l1-1-0.dll)
+  [PASS] hmmpress.exe 只依赖系统 DLL（无 msys/libgcc/libwinpthread） (KERNEL32.dll,api-ms-win-crt-convert-l1-1-0.dll,api-ms-win-crt-environment-l1-1-0.dll,api-ms-win-crt-filesystem-l1-1-0.dll,api-ms-win-crt-heap-l1-1-0.dll,api-ms-win-crt-math-l1-1-0.dll,api-ms-win-crt-private-l1-1-0.dll,api-ms-win-crt-runtime-l1-1-0.dll,api-ms-win-crt-stdio-l1-1-0.dll,api-ms-win-crt-string-l1-1-0.dll,api-ms-win-crt-time-l1-1-0.dll,api-ms-win-crt-utility-l1-1-0.dll)
+  [PASS] hmmstat.exe 只依赖系统 DLL（无 msys/libgcc/libwinpthread） (KERNEL32.dll,api-ms-win-crt-convert-l1-1-0.dll,api-ms-win-crt-environment-l1-1-0.dll,api-ms-win-crt-filesystem-l1-1-0.dll,api-ms-win-crt-heap-l1-1-0.dll,api-ms-win-crt-math-l1-1-0.dll,api-ms-win-crt-private-l1-1-0.dll,api-ms-win-crt-runtime-l1-1-0.dll,api-ms-win-crt-stdio-l1-1-0.dll,api-ms-win-crt-string-l1-1-0.dll,api-ms-win-crt-time-l1-1-0.dll,api-ms-win-crt-utility-l1-1-0.dll)
+  [PASS] hmmfetch.exe 只依赖系统 DLL（无 msys/libgcc/libwinpthread） (KERNEL32.dll,api-ms-win-crt-convert-l1-1-0.dll,api-ms-win-crt-environment-l1-1-0.dll,api-ms-win-crt-filesystem-l1-1-0.dll,api-ms-win-crt-heap-l1-1-0.dll,api-ms-win-crt-math-l1-1-0.dll,api-ms-win-crt-private-l1-1-0.dll,api-ms-win-crt-runtime-l1-1-0.dll,api-ms-win-crt-stdio-l1-1-0.dll,api-ms-win-crt-string-l1-1-0.dll,api-ms-win-crt-time-l1-1-0.dll,api-ms-win-crt-utility-l1-1-0.dll)
+  [PASS] hmmsearch.exe 是 PE32+ x86-64 ( | D:\syri\syri_suite/tools/windows/hmmer/bin/hmmsearch.exe:     file format pei-x86-64 | architecture: i386:x86-64, flags 0x0000013b:)
+  [PASS] hmmsearch.exe 里没有 msys-2.0.dll 依赖 
+
+---- H9 MSYS 临时目录被拒时健康检查必须显式报告（不静默） ----
+  ── 子进程（msysblock）输出 ──
+    | PATH=c:/rtools45/x86_64-w64-mingw32.static.posix/bin;c:/rtools45/usr/bin;C:\Windows\System32;C:\Windows
+    | root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本
+    | tools_dir=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows
+    | tool.hmmer.hmmbuild=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmbuild.exe
+    | tool.hmmer.hmmsearch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmsearch.exe
+    | tool.hmmer.hmmpress=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmpress.exe
+    | tool.hmmer.hmmstat=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmstat.exe
+    | tool.hmmer.hmmfetch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmfetch.exe
+    | tool.hmmer.hmmscan=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmscan.exe
+    | tool.hmmer.hmmalign=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmalign.exe
+    | tool.hmmer.hmmconvert=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmconvert.exe
+    | tool.hmmer.hmmemit=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmemit.exe
+    | tool.mafft.mafft=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/mafft.bat
+    | tool.mafft.mafft_bash=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/bash.exe
+    | tool.mafft.mafft_root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft
+    | tool.mafft.mafft_lib=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/lib/mafft
+    | tool.mafft.mafft_wrapper=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/pv_mafft
+    | native_writable=FALSE
+    | msys_can_create=FALSE
+  [PASS] 系统盘目录对本机 MSYS 不可用（阶段 D 已知限制，用作真实反例） (msys_can_create=FALSE)
+  [PASS] 同一目录对 R 原生写入也不可用（所以不会被误选） 
+  ── 子进程（health）输出 ──
+    | PATH=c:/rtools45/x86_64-w64-mingw32.static.posix/bin;c:/rtools45/usr/bin;C:\Windows\System32;C:\Windows
+    | root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本
+    | tools_dir=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows
+    | tool.hmmer.hmmbuild=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmbuild.exe
+    | tool.hmmer.hmmsearch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmsearch.exe
+    | tool.hmmer.hmmpress=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmpress.exe
+    | tool.hmmer.hmmstat=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmstat.exe
+    | tool.hmmer.hmmfetch=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmfetch.exe
+    | tool.hmmer.hmmscan=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmscan.exe
+    | tool.hmmer.hmmalign=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmalign.exe
+    | tool.hmmer.hmmconvert=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmconvert.exe
+    | tool.hmmer.hmmemit=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/hmmer/bin/hmmemit.exe
+    | tool.mafft.mafft=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/mafft.bat
+    | tool.mafft.mafft_bash=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/bash.exe
+    | tool.mafft.mafft_root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft
+    | tool.mafft.mafft_lib=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/lib/mafft
+    | tool.mafft.mafft_wrapper=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/tools/windows/mafft/usr/bin/pv_mafft
+    | health.ok=TRUE
+    | health.hmmer=3.4
+    | health.mafft=7.526
+    | health.missing=0 
+    | health.msg.hmmer=PE 可启动，版本符合预期
+    | health.msg.mafft=MSYS 脚本可启动，版本符合预期
+    | health.work_root=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/.pv_work msys_ok=TRUE
+    | cand=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/.pv_work native=TRUE msys=TRUE
+  工作根候选判定：
+    cand=D:/syri/_pvtest/H_clean/中文 目录/PanVariome 副本/.pv_work native=TRUE msys=TRUE
+  [PASS] 工作根挑选过程逐条记录了 native / msys 判定（不是静默选一个） 
+  [PASS] 最终选中的工作根在副本内或其它可用盘（没有落到被拒的系统盘目录） 
+
+---- H10 干净 Windows x64 VM / Sandbox ----
+  [BLOCKED] 在干净 Windows x64 VM 或 Sandbox 中启动 Shiny 并执行真实 HMMER 搜索 (本机没有可用的干净 VM / Sandbox，也没有虚拟化授权；按任务书要求不伪造结果)
+  可复现脚本：scripts/verify_clean_windows.ps1（本阶段新增）
+  步骤文档：docs/PanVariome_HMMER_Troubleshooting.md 第 6 节「干净环境验收」
+  该脚本做的是：把整包复制到干净 VM → 清空 PATH → 跑健康检查 →
+  跑模式 A/B 真实搜索 → 校验 SHA256 / 无 ELF / 无系统 HMMER → 输出结论行。
+
+==== 通过 37 / 失败 0 / 跳过 0 / 阻断 1 ====
+SUMMARY: pass=37 fail=0 skip=0 blocked=1
+日志：D:/syri/syri_suite/docs/stageH_artifacts/stageH_test_log.txt

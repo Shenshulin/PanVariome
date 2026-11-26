@@ -1,0 +1,30 @@
+PanVariome 阶段 F -- ① 同源推断页 三种模式切换运行记录
+生成时间：2026-11-07 16:07:42  R：R version 4.6.0 (2026-04-24 ucrt)
+==========================================================================
+
+[1] 默认进入：og_mode = all_vs_all
+    OG 状态栏：尚未提交任务。 list()
+    HMMER 状态栏：尚未提交 HMMER 分析。左栏填好输入与参数后点「开始分析」。 list()
+    rv 未被写入：TRUE
+
+[2] 切到 HMMER：og_mode = hmmer
+    HMMER 状态栏：尚未提交 HMMER 分析。左栏填好输入与参数后点「开始分析」。 list()
+    OG 状态栏（应保持 idle 文案不变）：尚未提交任务。 list()
+    切模式后 OG 的检查结果被清空（原有行为）：TRUE
+    模式 A 输入 2 个物种 + 2 个 HMM → 检查结果：输入检查通过：2 个物种，共 9 条序列；2 个 HMM 模型。 proteome_A.faa：Alpha 有 1 条短于 10 aa 的序列 list()
+
+[3] 切到 参考家族检索：og_mode = family
+    OG 状态栏：尚未提交任务。 list()
+    HMMER 侧 state 仍为 idle（没有被动触发计算）：TRUE
+    切回 HMMER：蛋白组仍在（物种名输入行仍在）：TRUE
+    切回 HMMER：模式 A 的检查结果仍在：TRUE
+
+[4] HMMER 子模式切到「参考蛋白建模型」→ 重新检查：输入检查通过：2 个物种，共 9 条序列；1 个参考家族。 proteome_A.faa：Alpha 有 1 条短于 10 aa 的序列 list()
+    蛋白组输入未丢失（仍是 2 个物种）：TRUE
+
+[5] 在 HMMER 模式点「开始分析」
+    HMMER 状态栏：分析中 · 排队 准备启动 1. 输入校验 2. HMM 模型检查 3. hmmsearch 检索 4. 结果解析 5. 结果导出 任务号 hm_pv_20261107_160749_7e56e3cf_49288 list()
+    OG 状态栏未被牵连：尚未提交任务。 list()
+    rv$gc / rv$og 仍为 NULL（HMMER 不写分析页数据）：TRUE
+    任务目录：hm_20261107_160749
+    task.json 存在：TRUE

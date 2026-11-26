@@ -1,0 +1,46 @@
+PanVariome HMMER family -- RUN REPORT
+=====================================
+task_id        : hm_pv_20261107_160626_6215ede7_10768
+mode           : hmm
+status         : SUCCESS
+error          : NULL
+message        : 
+started        : 2026-11-07 16:06:26
+finished       : 2026-11-07 16:06:32
+elapsed_sec    : 6.32
+task_dir       : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160626_6215ede7_10768
+work_dir       : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160626_6215ede7_10768/work
+results_dir    : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160626_6215ede7_10768/results
+cancelled      : FALSE
+process_level_cancel : TRUE
+cancel_poll_ms : 300
+
+STAGES
+------
+  [validate_inputs       ] OK       2 个物种 / 2 个 HMM 文件
+  [stage_inputs          ] OK       输入已按纯文件名 stage
+  [validate_models       ] OK       2 个模型通过 hmmstat
+  [hmmsearch             ] OK       4 次 hmmsearch；7 序列级 / 10 domain 行
+  [export                ] OK       导出完成：9 个必需文件
+
+COUNTS
+------
+  sequence_hits = 7
+  domain_hits   = 10
+  high_confidence = 6
+  partial_domain  = 1
+  low_confidence  = 0
+
+WARNINGS
+--------
+  - [Species_A] Species_A 有 1 条短于 10 aa 的序列
+  - [Species_B] (无警告)
+  - [m01__modelA.hmm] (无警告)
+  - [m02__modelB.hmm] (无警告)
+
+DIAGNOSTICS
+-----------
+  tool_log.jsonl : D:/syri/syri_suite/.pv_work/hm_pv_20261107_160626_6215ede7_10768/work/tool_log.jsonl
+  On failure all stdout/stderr, raw HMMER output and intermediate
+  files are retained (no cleanup performed).
+

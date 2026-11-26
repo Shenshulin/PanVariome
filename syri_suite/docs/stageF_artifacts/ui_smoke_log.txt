@@ -1,0 +1,35 @@
+PanVariome 阶段 F -- ① 同源推断页整页渲染冒烟检查
+生成时间：2026-11-07 16:16:36  R：R version 4.6.0 (2026-04-24 ucrt)
+==========================================================================
+方式：source(global.R) 后直接渲染 og_ui()（与应用真实加载路径一致），检查 HTML。
+
+og_ui() 渲染成功：shiny.tag，HTML 长度 37133 字符
+
+---- 三个模式标签 ----
+  [PASS] 「全对全同源群」
+  [PASS] 「参考基因家族检索」
+  [PASS] 「HMMER 基因家族鉴定」
+
+---- 原有两模式的输入控件仍在（没有被 HMMER 挤掉）----
+  [PASS] og_files
+  [PASS] og_ref
+  [PASS] og_min_identity
+  [PASS] og_scope
+  [PASS] og_submit
+
+---- HMMER 模式的控件已就位 ----
+  [PASS] hm_submode
+  [PASS] hm_models
+  [PASS] hm_proteomes
+  [PASS] hm_ref
+  [PASS] hm_full_evalue
+  [PASS] hm_dom_evalue
+  [PASS] hm_min_cov
+  [PASS] hm_bit_score
+  [PASS] hm_cpu
+  [PASS] hm_check
+  [PASS] hm_start
+
+---- 分流方式 ----
+  以 conditionalPanel 按 og_mode 分流（HTML 里 data-display-if 出现 3 次）
+  [PASS] HMMER 结果区是独立全宽区块：TRUE
