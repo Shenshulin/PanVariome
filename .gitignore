@@ -1,0 +1,48 @@
+# =============================================================================
+#  仓库根：D:\syri
+#  只跟踪 PanVariome 的两个 R Shiny 版本：syri_suite/（本地版）、syri_online/（在线版）
+#  其余目录（PanVariome_Python / tools / demo_data / syri_out …）一律不入库。
+#
+#  采用「先全忽略、再逐项放行」的白名单写法：这样以后在 D:\syri 下新建任何
+#  目录都不会被意外提交，也不会让 git status 去遍历 14GB 的数据目录。
+# =============================================================================
+/*
+!/.gitignore
+!/README.md
+!/syri_suite/
+!/syri_online/
+
+# ---- 大目录：数据库、构建产物、第三方二进制、运行日志 ----
+# db/ 里是建好的 SQLite 索引（139MB ~ 9GB），远超 GitHub 单文件 100MB 上限
+**/db/
+**/dist/
+**/build/
+**/logs/
+**/tools/
+**/.pv_work/
+**/.tmp_img/
+**/.og_work/
+**/.workbuddy/
+
+# ---- 第三方可执行文件：不入库，按 DEPENDENCIES.md 自行安装 ----
+**/*.exe
+**/*.dll
+**/*.jar
+**/*.so
+**/*.dylib
+
+# ---- 密钥 / 本地配置：模板（*.example.json）入库，实际配置不入库 ----
+**/config/orthofinder.json
+**/deploy/og_api/config.json
+
+# ---- 运行期产物与临时文件 ----
+**/*.log
+**/*.Rhistory
+**/*.RData
+**/*.Ruserdata
+**/.Rproj.user/
+**/__pycache__/
+**/*.pyc
+**/.DS_Store
+**/Thumbs.db
+**/~$*
