@@ -419,7 +419,8 @@ python tests/cdp_smoke.py http://127.0.0.1:7802/ --shots logs/shots
 
 ## 九、部署
 
-线上地址 **`https://bpmdb.info/online/`**（账号 `lab1003`，与 `/syri/` 共用密码文件）。
+线上地址 **`https://bpmdb.info/PanVariome/`**（旧地址 `/online/` 301 跳到这里）。
+2026-11-17 起 `auth_basic` 被临时注释，站点目前公开访问；要恢复登录见 `deploy/README_online.md`。
 
 完整的打包 / 上传 / 落地 / 验证 / 回滚流程、以及**环境版本要求**（其中
 `patchwork >= 1.3.2` 是硬性条件，1.3.0 会让 ④ 拷贝数热图在线上报错而本地正常），

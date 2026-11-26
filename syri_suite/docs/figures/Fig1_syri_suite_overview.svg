@@ -269,7 +269,7 @@
 <text x="9.50" y="142.50" font-size="2.681" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Two editions of the same code base</text>
 <rect x="4.00" y="147.50" width="175.00" height="4.60" rx="0.6" fill="#ECEEF3" stroke="none"/>
 <text x="6.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Feature</text>
-<text x="68.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Online edition (bpmdb.info/online)</text>
+<text x="68.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Online edition (bpmdb.info/PanVariome)</text>
 <text x="124.00" y="149.80" font-size="2.276" font-weight="bold" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Standalone edition (local package)</text>
 <text x="6.00" y="154.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">Access</text>
 <text x="68.00" y="154.00" font-size="2.223" font-weight="normal" font-style="normal" fill="#1B1B1B" text-anchor="start" dominant-baseline="central">web browser, no installation</text>

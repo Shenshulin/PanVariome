@@ -1,23 +1,25 @@
-# 在线版部署（`https://bpmdb.info/online/`）
+# 在线版部署（`https://bpmdb.info/PanVariome/`）
 
 与 `syri_suite`（`/syri/`）**同一台机器、同一套 nginx、同一份密码文件**，但跑独立进程与独立端口，
 互不影响：停掉任何一个，另一个照常服务。
 
 | | 在线版 | 本地版（syri_suite） |
 |---|---|---|
-| 访问地址 | `https://bpmdb.info/online/` | `https://bpmdb.info/syri/` |
+| 访问地址 | **`https://bpmdb.info/PanVariome/`**（旧地址 `/online/` 301 跳过来） | `https://bpmdb.info/syri/`（已下线，410） |
 | 登录 | `lab1003` / 见密码文件 | 同左（共用 `/etc/nginx/.htpasswd_syri`） |
 | 目录 | `/home/share/syri_online` | `/home/share/syri_suite` |
 | systemd | `syri-online` | `syri-suite` |
 | 端口 | `127.0.0.1:3840` | `127.0.0.1:3839` |
 | 内存上限 | 800 MB | 1500 MB |
 
-> 两个 location 用**同一个 `realm`（`PanVariome`）**。浏览器按 realm+host 缓存凭据，
-> 所以登录过 `/syri/` 的人打开 `/online/` 不会再弹一次密码框。
+> **2026-11-26 路径更名**：对外地址由 `/online/` 改为 `/PanVariome/`。旧的两条
+> `location`（`= /online` 与 `/online/`）保留为 **301** 跳到新地址，别人引用过的旧链接不会断；
+> 页面里的资源路径是相对的（Shiny 1.10 + `proxy_pass` 末尾带 `/` 剥前缀），
+> 所以**应用代码一行都不用改**。
 >
-> **2026-11-03 品牌更名**：realm 由 `SYRI Suite` 改为 `PanVariome`，老访客升级后
-> 会被要求重输一次密码（浏览器按 realm 缓存，改了就失效）。`/syri/` 早已下线为 410，
-> 不再需要与它共用 realm。
+> **认证现状**：`auth_basic` 两行于 2026-11-17 被注释（`TEMP-DISABLED`），站点当前公开访问；
+> 要恢复鉴权，把 `deploy_nginx_online.py` 里对应两行取消注释再跑一次即可，
+> realm 仍用 `PanVariome`（浏览器按 realm+host 缓存凭据，改名会让老访客重输一次密码）。
 
 ---
 
@@ -52,6 +54,14 @@ ssh root@47.108.196.132 'python3 /tmp/deploy_nginx_online.py'
 （这行注释头里的 `SYRI Suite` 是**线上配置既有的历史锚点**，改名时不要跟着改，
 否则脚本匹配不到、会把 location 块插到文件末尾。）
 
+**老机器升级（配置里已有 `/online/`）**：上面那个脚本会直接报错退出，改用迁移脚本——
+它把旧的两条 location 原地改写成 301，并插入 `/PanVariome/` 反代段：
+
+```bash
+python3 migrate_online_to_panvariome.py            # 预演，只打印要改的行
+python3 migrate_online_to_panvariome.py --apply    # 落地 + nginx -t + reload（失败自动回滚）
+```
+
 ---
 
 ## 二、环境要求（踩过的坑）
@@ -69,10 +79,15 @@ ssh root@47.108.196.132 'python3 /tmp/deploy_nginx_online.py'
 ## 三、验证清单
 
 ```bash
-# 认证与跳转
-curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/online/              # 401
-curl -o /dev/null -w '%{http_code}\n' -u USER:PASS https://bpmdb.info/online/  # 200
-curl -o /dev/null -w '%{http_code}\n' http://bpmdb.info/online/                # 301
+# 新地址与旧地址跳转（当前未开 basic auth）
+curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/PanVariome/                              # 200
+curl -o /dev/null -w '%{http_code}\n' http://bpmdb.info/PanVariome/                               # 301 -> https
+curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/online/                                  # 301 -> /PanVariome/
+curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/PanVariome/jquery-3.6.0/jquery.min.js    # 200
+
+# 恢复 basic auth 后改成这两条：
+# curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/PanVariome/                 # 401
+# curl -o /dev/null -w '%{http_code}\n' -u USER:PASS https://bpmdb.info/PanVariome/    # 200
 
 # 服务端断言（在服务器上跑，直接针对部署后的库）
 cd /home/share/syri_online
@@ -81,7 +96,7 @@ Rscript tests/test_ui_build.R      # 41 项：界面与裁剪口径一致
 ```
 
 `tests/cdp_smoke.py` 是端到端的（本地跑，指向线上地址时需加 `--no-proxy-server`，
-用 `https://用户:密码@bpmdb.info/online/` 这种 URL 传凭据）。
+用 `https://bpmdb.info/PanVariome/` 这种 URL 传凭据）。
 
 ---
 

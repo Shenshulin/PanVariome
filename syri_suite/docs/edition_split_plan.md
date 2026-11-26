@@ -501,6 +501,7 @@ SELECT SUM(n_total) FROM agg_sample;    -- 必须 = sv 的 COUNT(*)
 | 项 | 结果 |
 |---|---|
 | `https://bpmdb.info/online/` 无认证 | **401** |
+| （2026-11-26 追加）路径更名为 `/PanVariome/`，旧 `/online/` 301 跳转；下表为当时验收记录，保留原样 | — |
 | 带认证 | **200**，171 KB |
 | `http://…/online/` 与 `/online`（无尾斜杠） | 均 **301** → `https://bpmdb.info/online/` |
 | 静态资源（28 个，jquery/bootstrap/bslib/DT/selectize…） | **28/28 = 200** |

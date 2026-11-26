@@ -38,6 +38,9 @@
 | 界面语言 | English | 中文 / English 可切换 |
 | 计算位置 | 服务器 | 全部在本机 |
 
+在线版已经部署好，可以直接打开：**<https://bpmdb.info/PanVariome/>**
+（2026-11-26 起由 `/online/` 更名，旧地址会自动 301 跳转过去；当前未开登录验证。）
+
 ![本地版界面](docs/screenshots/local-landing.png)
 
 <sub>本地版首页：左边筛变异类型与长度，右边「载入示例数据 / 上传自有数据 / 分析索引」三张卡片。</sub>

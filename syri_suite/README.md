@@ -40,7 +40,8 @@ Rscript run_app.R
 
 > **服务器版已下线（2026-10-30）**：`https://bpmdb.info/syri/` 永久下线，nginx 里
 > `/syri`、`/syri/` 两条 location 已改成 `return 410`，`syri-suite.service` 已停用。
-> 线上只保留 `https://bpmdb.info/online/`（另一套独立实现，英文界面）。
+> 线上只保留 `https://bpmdb.info/PanVariome/`（另一套独立实现，英文界面；
+> 2026-11-26 由 `/online/` 更名而来，旧地址 301 跳转）。
 > 本目录继续作为**单机版**维护；`deploy/` 下的文件仅作历史参考，见 `deploy/README_web.md`。
 
 **依赖**（都在本目录内，分发包共约 289 MB，zip 后约 86 MB）：

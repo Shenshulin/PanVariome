@@ -482,7 +482,7 @@ panel_head(142.5, "c", "Two editions of the same code base")
 
 COLS = [(4.0, 62.0), (66.0, 56.0), (122.0, 57.0)]
 HEAD_TOP, HEAD_H2, ROW_H = 147.5, 4.6, 3.80
-HEADERS = ["Feature", "Online edition (bpmdb.info/online)",
+HEADERS = ["Feature", "Online edition (bpmdb.info/PanVariome)",
            "Standalone edition (local package)"]
 ROWS = [
     ("Access", "web browser, no installation",

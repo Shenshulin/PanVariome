@@ -1,6 +1,6 @@
 # syri_suite Web 部署（服务器 47.108.196.132）
 
-> **⚠️ 2026-10-30：`https://bpmdb.info/syri/` 已永久下线，线上只保留 `https://bpmdb.info/online/`。**
+> **⚠️ 2026-10-30：`https://bpmdb.info/syri/` 已永久下线，线上只保留 `https://bpmdb.info/PanVariome/`**（2026-11-26 前叫 `/online/`，现 301 跳转）。
 > nginx 里 `/syri`、`/syri/` 两条 location 改成了 `return 410`，`syri-suite.service`
 > 已 `disable --now`（unit 文件仍保留），`/home/share/syri_suite` 目录也还在（572 K）。
 > 下文关于 `/syri/` 的端口、重启、部署步骤**仅作为恢复备份时的参考**，默认已不再适用。
