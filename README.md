@@ -1,57 +1,100 @@
 # PanVariome
 
-*Pan*（泛基因组）+ *Variome*（变异组）——一个 R Shiny 平台，做两件事：
+**泛基因组 × 结构变异的一体化分析平台**
 
-- **结构变异分析**：SYRI 基因组比对结果 → INS / DEL / INV / DUP / TRANS，配套数据总看板、类型统计、基因查询、结构对比；
-- **泛基因组分析**：OrthoFinder 的 OG 矩阵 → Core-Pan 曲线、拷贝数热图、OG × 性状关联、单 OG 检索。
+![R](https://img.shields.io/badge/R-4.x-276DC3?logo=r&logoColor=white)
+![Shiny](https://img.shields.io/badge/Shiny-bslib-447099?logo=rstudio&logoColor=white)
+![SQLite](https://img.shields.io/badge/index-SQLite-003B57?logo=sqlite&logoColor=white)
+![i18n](https://img.shields.io/badge/UI-%E4%B8%AD%E6%96%87%20%7C%20English-2ea44f)
 
-本仓库收录该平台的两个发行版本，**源码级一致、用途不同**：
+*Pan*（泛基因组）+ *Variome*（变异组）——同一个平台回答两个问题：
 
-| 目录 | 版本 | 定位 | 界面语言 | 上传自有数据 |
-|---|---|---|---|---|
-| [`syri_suite/`](syri_suite/) | 本地版 | 单机运行，面向自己的数据 | 中文 / English 可切换 | 支持 |
-| [`syri_online/`](syri_online/) | 在线版 | 公网部署，浏览器直接访问 | English | 不支持（只读索引） |
+- **基因组之间哪里不一样？** SYRI 比对结果 → INS / DEL / INV / DUP / TRANS，配套看板、类型统计、基因查询、结构对比；
+- **基因内容哪里不一样？** OrthoFinder 的 OG 矩阵 → Core-Pan 曲线、拷贝数热图、OG × 性状关联、单 OG 检索。
 
-两版目录**互不引用**；公共逻辑（`pg_*` / `og_*` / `gb_*` 三个前缀的 R 文件）改动需要两边同步。
+原名 SYRI Suite，2026-11 更名；目录名与环境变量仍沿用 `syri_*`。
 
-## 快速开始（本地版）
+![总览](syri_suite/docs/figures/Fig1_syri_suite_overview.png)
 
-需要 R 4.x（开发与测试环境为 R 4.6.0），并装好下列包：
+## 两个模块
+
+| 模块 | 输入 | 产出 | 交互视图 |
+|---|---|---|---|
+| **结构变异** | SYRI 的 `.out`（+ 可选 GFF3 注释） | SQLite 索引库 → 类型统计、长度分布、共有 SV、基因窗口计数 | 7 个（文件与扫描 / 总看板 / 类型统计 / 可视化 / 基因查询 / 变异明细 / 基因注释） |
+| **泛基因组** | OrthoFinder 的 GeneCount + `trait.txt`（+ 可选蛋白 FASTA） | OG 矩阵 → 占据率分类、累积曲线、拷贝数、关联检验 | 8 个（同源推断 / 数据 / 组成 / Core-Pan / 拷贝数 / 多状态关联 / 双状态关联 / 单 OG 检索） |
+
+所有图都能导出 PNG / PDF / SVG / CSV。
+
+## 两个版本
+
+两版**同一套业务代码、用途不同**，目录互不引用：
+
+| | [`syri_online/`](syri_online/) 在线版 | [`syri_suite/`](syri_suite/) 本地版 |
+|---|---|---|
+| 访问方式 | 浏览器，无需安装 | 本机，可离线 |
+| 数据 | 自带 15 个油菜基因组的预建索引 | 相同数据，随包分发 |
+| 用户自己的 SV 数据 | ✗（4 个只读视图） | ✓ 上传 `.out` 即建临时索引（7 个视图，含基因组间基因模型对比） |
+| 同源推断 | 远程 OrthoFinder 服务 | 本机 orthologr + DIAMOND2 |
+| 界面语言 | English | 中文 / English 可切换 |
+| 计算位置 | 服务器 | 全部在本机 |
+
+![本地版界面](docs/screenshots/local-landing.png)
+
+<sub>本地版首页：左边筛变异类型与长度，右边「载入示例数据 / 上传自有数据 / 分析索引」三张卡片。</sub>
+
+## 快速开始
 
 ```r
 install.packages(c("shiny", "bslib", "DT", "ggplot2", "ggiraph", "patchwork",
                    "scales", "data.table", "DBI", "RSQLite", "shinyFiles"))
 ```
 
-然后：
-
 ```bat
-:: Windows
-双击 syri_suite\start.bat
+:: Windows：双击即可，脚本会自己找 Rscript
+syri_suite\start.bat
 ```
 
 ```bash
-# 或用命令行
-cd syri_suite && Rscript run_app.R     # 默认 http://127.0.0.1:7800
+# 或命令行（两版相同，默认 7800 端口）
+cd syri_suite && Rscript run_app.R        # 本地版
+cd syri_online && Rscript run_app.R       # 在线版（依赖少一个 shinyFiles）
 ```
 
-在线版同理，只是依赖少一个 `shinyFiles`，且没有上传入口：
+打开 <http://127.0.0.1:7800>，点「载入示例数据（油菜 15 个基因组）」，约 1 秒后所有页签可用。
+
+> 首次运行若报 `invalid input found on input connection`，是 R 的 locale 不是 UTF-8：源码里的中文注释需要 UTF-8 读取。设置 `LANG=en_US.UTF-8`（Linux/macOS）或直接用 `start.bat`（走 cmd，locale 正常）即可。
+
+## 数据口径
+
+索引库是**裁剪版**，页面上也会如实交代：
+
+```
+保留 type IN (DEL, INS, DUP, INV, TRANS) 且 len >= 10
+```
+
+| 表 | 行数 |
+|---|---|
+| `sv` | 902,841（全量 32,471,912，剔除约 31,569,071） |
+| `sv_detail` | 1,578,598（全量保留，结构对比要用） |
+| `gene` / `cds` / `utr5` / `utr3` | 100,919 / 526,075 / 29,204 / 26,304 |
+
+因为剔掉了 96% 的小变异，示例数据的 SV 密度只有全量约 1/36，所以载入示例时基因查询的侧翼窗口会**自动放宽到 20 kb**。要全量口径就用自己建的库。
+
+## ⚠️ 数据库不入库
+
+`db/` 没有随仓库分发——索引库远超 GitHub 单文件 100MB 上限（本地裁剪库 268 MB，全量 3.8 GB；在线版 139 MB）。缺了它页面能开，但「已有数据」相关视图是空的。
+
+两种补法：
 
 ```bash
-cd syri_online && Rscript run_app.R
+# 1) 用自己的数据建库：把 SYRI 的 .out 与 GFF3 放到 syri_out/，然后
+Rscript syri_suite/scripts/index_build.R
+
+# 2) 重建示例库（口径与在线版一致）
+python syri_suite/scripts/build_demo_db.py
 ```
 
-## ⚠️ 数据库不随仓库分发
-
-`db/` 目录**没有**入库，因为索引库远超 GitHub 单文件 100MB 上限（本地版全量 268MB，含备份共 14GB；在线版裁剪库 139MB）。缺了它页面能打开，但「已有数据」相关的看板会是空的。
-
-两条路补上：
-
-1. **自己构建**（推荐）：把 SYRI 的 `.out` 与 GFF3 放到 `syri_out/`，执行
-   `Rscript scripts/index_build.R`；示例库可用 `python scripts/build_demo_db.py` 生成。
-2. **只跑泛基因组分析**：`data/pangenome/` 里的示例 GeneCount 与 `trait.txt` 已随仓库提供，两个页签中的泛基因组部分开箱可用。
-
-`syri_suite/data/demo/Bna_ZS11.gff3.gz`（12MB，参考注释）随仓库提供，本地版的示例模式靠它。
+只做泛基因组分析的话不用管：`data/pangenome/` 里的示例 GeneCount 与性状表已随仓库提供，开箱可用。
 
 ## 仓库结构
 
@@ -60,22 +103,54 @@ cd syri_online && Rscript run_app.R
 ├── syri_suite/                 本地版
 │   ├── global.R                配置与路径解析（GB_* 环境变量）
 │   ├── ui.R / server.R         界面与服务端
-│   ├── R/                      公共逻辑：gb_*（结构变异）、pg_*（泛基因组）、og_*（OG）
-│   ├── data/                   示例数据（泛基因组矩阵 + 参考注释）
-│   ├── docs/                   设计文档、用户手册、外部工具清单
-│   ├── scripts/                索引构建、测试、打包
+│   ├── R/
+│   │   ├── syri_io.R, syri_gff.R, syri_plot.R     解析与绘图
+│   │   ├── gb_util.R, query.R, gb_plot.R, gb_shared.R   结构变异视图
+│   │   ├── pg_utils.R, pg_plots.R, pg_module.R    泛基因组
+│   │   └── og_local.R, og_family.R, og_adapter.R  同源推断
+│   ├── data/                   示例数据（基因矩阵、性状表、参考注释）
+│   ├── docs/                   设计文档、用户手册、外部工具清单、总览图
+│   ├── scripts/                建库、测试、打包
 │   └── tests/                  testthat + 端到端脚本
-└── syri_online/                在线版（结构相同，无 upload_index.R）
+├── syri_online/                在线版（同构，无 upload_index.R）
+└── docs/screenshots/           README 用图
 ```
+
+## 环境变量
+
+| 变量 | 默认 | 说明 |
+|---|---|---|
+| `GB_PORT` / `GB_HOST` | `7800` / `127.0.0.1` | 监听地址 |
+| `GB_NO_BROWSER` | 空 | 置 1 则不自动开浏览器 |
+| `GB_DB_PATH` | `db/gene_browser.db` | 索引库位置 |
+| `GB_DATA_DIR` | `../syri_out` | 上传数据时的默认浏览目录 |
+| `PG_DATA_DIR` | `data/pangenome` | 泛基因组示例数据目录 |
 
 ## 外部工具
 
-SYRI、OrthoFinder、DIAMOND、HMMER、TBtools 等第三方程序**不随仓库分发**（可执行文件已在 `.gitignore` 中排除）。版本要求与校验值见 [`syri_suite/docs/external_tools.md`](syri_suite/docs/external_tools.md) 与 [`PanVariome_External_Tools_SHA256.md`](syri_suite/docs/PanVariome_External_Tools_SHA256.md)。
+SYRI、OrthoFinder、DIAMOND、HMMER、MAFFT 等**不随仓库分发**（可执行文件已在 `.gitignore` 里排除）。前两者需要单独安装；HMMER 3.4 与 MAFFT 7.526 的 Windows 打包方案见 `docs/`。版本要求与 SHA256 见
+[`docs/external_tools.md`](syri_suite/docs/external_tools.md) 与
+[`docs/PanVariome_External_Tools_SHA256.md`](syri_suite/docs/PanVariome_External_Tools_SHA256.md)。
+
+R 侧唯一的额外依赖是 `orthologr`（CRAN 上没有）：
+
+```bash
+Rscript syri_suite/scripts/install_orthologr.R
+```
+
+## 开发与测试
+
+```bash
+Rscript syri_suite/scripts/run_all_tests.R              # 单元 + 端到端
+python syri_online/tests/cdp_smoke.py http://127.0.0.1:7800/ --shots shots/   # 无头浏览器逐页取证
+```
+
+`cdp_smoke.py` 只依赖标准库（自己实现了极简 WebSocket 客户端），会对每个页签检查表格行数、SVG 数量、图片是否解码成功，并汇总 console error。
 
 ## 配置与密钥
 
-`config/orthofinder.json`、`deploy/og_api/config.json` 含服务器地址与访问令牌，**不入库**；仓库里只保留 `*.example.json` 模板，使用时复制改名再填值。
+`config/orthofinder.json`、`deploy/og_api/config.json` 含服务器地址与访问令牌，**不入库**。仓库只保留 `*.example.json` 模板，使用时复制改名再填值。
 
 ## 许可
 
-仓库尚未附许可证文件。在补充之前，默认保留所有权利；如需以开源方式分发，请先确定许可条款（如 MIT / Apache-2.0 / GPL-3.0）。
+尚未附许可证文件，默认保留所有权利。要开源分发需先确定条款（MIT / Apache-2.0 / GPL-3.0 差异较大）。
