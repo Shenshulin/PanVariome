@@ -82,7 +82,8 @@ python3 migrate_online_to_panvariome.py --apply    # 落地 + nginx -t + reload�
 # 新地址与旧地址跳转（当前未开 basic auth）
 curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/PanVariome/                              # 200
 curl -o /dev/null -w '%{http_code}\n' http://bpmdb.info/PanVariome/                               # 301 -> https
-curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/online/                                  # 301 -> /PanVariome/
+curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/online/                                  # 410（2026-11-27 起旧地址彻底作废）
+curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/online/session/xxx                      # 410（子路径同样作废）
 curl -o /dev/null -w '%{http_code}\n' https://bpmdb.info/PanVariome/jquery-3.6.0/jquery.min.js    # 200
 
 # 恢复 basic auth 后改成这两条：
