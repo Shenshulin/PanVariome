@@ -1,0 +1,6 @@
+chr	start	end	gene	strand
+chr1	5000	9000	G1	+
+chr1	20000	25000	G2	-
+chr1	1	3000	G3	+
+chr2	10000	12000	G4	.
+chr1	30000	32000	G5	+

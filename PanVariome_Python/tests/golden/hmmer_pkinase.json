@@ -1,0 +1,56 @@
+{
+  "source": {
+    "domtblout": "../PanVariome_Python/tests/golden/hmmer_fixtures/pkinase_ga.domtblout",
+    "tblout": "../PanVariome_Python/tests/golden/hmmer_fixtures/pkinase_ga.tblout",
+    "model_name": "Pkinase",
+    "model_length": 262,
+    "r_version": "R version 4.6.0 (2026-04-24 ucrt)",
+    "n_seq": 5,
+    "n_dom": 5
+  },
+  "params": {
+    "full_evalue": 1e-05,
+    "dom_evalue": 1e-05,
+    "partial_dom_evalue": 1e-05,
+    "min_hmm_coverage": 0.7,
+    "min_protein_coverage": 0
+  },
+  "seq": {
+    "protein_id": ["sp|P00519|ABL1_HUMAN", "sp|P00533|EGFR_HUMAN", "sp|P12931|SRC_HUMAN", "sp|P31749|AKT1_HUMAN", "sp|Q9Y243|AKT3_HUMAN"],
+    "model_name": ["Pkinase", "Pkinase", "Pkinase", "Pkinase", "Pkinase"],
+    "model_length": [262, 262, 262, 262, 262],
+    "protein_length": [1130, 1210, 536, 480, 479],
+    "full_evalue": [3.5e-51, 5.3e-42, 2.2e-48, 3.9e-83, 4.9e-83],
+    "full_score": [163.1, 133, 153.9, 267.9, 267.5],
+    "full_bias": [0, 0, 0, 0, 0],
+    "best_dom_evalue": [5.8e-51, 8.2e-42, 3.6e-48, 5.2e-83, 8.1e-83],
+    "best_dom_score": ["NA", "NA", "NA", "NA", "NA"],
+    "n_domains": [1, 1, 1, 1, 1],
+    "hmm_coverage": [0.977099236641221, 0.977099236641221, 0.965648854961832, 1, 0.99236641221374],
+    "protein_coverage": [0.219469026548673, 0.209090909090909, 0.453358208955224, 0.539583333333333, 0.534446764091858],
+    "hmm_coverage_max_domain": [0.977099236641221, 0.977099236641221, 0.965648854961832, 1, 0.99236641221374],
+    "protein_coverage_max_domain": [0.219469026548673, 0.209090909090909, 0.453358208955224, 0.539583333333333, 0.534446764091858],
+    "max_domain_bit_score": [162.4, 132.4, 153.3, 267.5, 266.8],
+    "min_dom_i_evalue": [5.8e-51, 8.2e-42, 3.6e-48, 5.2e-83, 8.1e-83],
+    "significant": ["TRUE", "TRUE", "TRUE", "TRUE", "TRUE"],
+    "evidence_level": ["high_confidence", "high_confidence", "high_confidence", "high_confidence", "high_confidence"]
+  },
+  "dom": {
+    "target_name": ["sp|P31749|AKT1_HUMAN", "sp|Q9Y243|AKT3_HUMAN", "sp|P00519|ABL1_HUMAN", "sp|P12931|SRC_HUMAN", "sp|P00533|EGFR_HUMAN"],
+    "query_name": ["Pkinase", "Pkinase", "Pkinase", "Pkinase", "Pkinase"],
+    "domain_index": [1, 1, 1, 1, 1],
+    "domain_of": [1, 1, 1, 1, 1],
+    "hmm_start": [1, 3, 3, 4, 1],
+    "hmm_end": [262, 262, 258, 256, 256],
+    "ali_start": [150, 150, 244, 273, 712],
+    "ali_end": [408, 405, 491, 515, 964],
+    "full_evalue": [3.9e-83, 4.9e-83, 3.5e-51, 2.2e-48, 5.3e-42],
+    "dom_c_evalue": [3.2e-83, 5.1e-83, 3.6e-51, 2.2e-48, 5.1e-42],
+    "dom_i_evalue": [5.2e-83, 8.1e-83, 5.8e-51, 3.6e-48, 8.2e-42],
+    "dom_score": [267.5, 266.8, 162.4, 153.3, 132.4],
+    "hmm_span": [262, 260, 256, 253, 256],
+    "protein_span": [259, 256, 248, 243, 253],
+    "hmm_coverage": [1, 0.99236641221374, 0.977099236641221, 0.965648854961832, 0.977099236641221],
+    "protein_coverage": [0.539583333333333, 0.534446764091858, 0.219469026548673, 0.453358208955224, 0.209090909090909]
+  }
+}

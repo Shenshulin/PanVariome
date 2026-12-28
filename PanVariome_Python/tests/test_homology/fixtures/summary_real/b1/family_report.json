@@ -1,0 +1,202 @@
+{
+  "module": "homology.family.sequence",
+  "version": "0.6.0a2",
+  "mode": "family-sequence",
+  "method": "blastp_family",
+  "family_name": "DemoFamily",
+  "elapsed_seconds": 2.525,
+  "inputs": {
+    "reference": {
+      "path": ".tmp_demo\\fam1\\ref3.fa",
+      "n_sequences": 3,
+      "ids": [
+        "Bnascaffold0024T0000200ZS",
+        "Bnascaffold0024T0000200ZS.1",
+        "Bnascaffold0025T0003200ZS"
+      ]
+    },
+    "targets": [
+      {
+        "species": "SpA",
+        "path": ".tmp_demo\\fam1\\spA.fa",
+        "mapping": ""
+      },
+      {
+        "species": "SpB",
+        "path": ".tmp_demo\\fam1\\spB.fa",
+        "mapping": ""
+      }
+    ]
+  },
+  "params": {
+    "family_name": "DemoFamily",
+    "evalue": 1e-05,
+    "max_target_seqs": 5000,
+    "max_hsps": 1,
+    "threads": 2,
+    "seg": "yes",
+    "timeout": null,
+    "min_identity": 0.0,
+    "min_qcov": 0.0,
+    "min_scov": 0.0,
+    "min_ref_seqs": 1
+  },
+  "thresholds": {
+    "evalue": {
+      "value": 1e-05,
+      "enabled": true,
+      "kind": "blast -evalue"
+    },
+    "min_identity": {
+      "value": 0.0,
+      "enabled": false,
+      "kind": "pident >= x (%)"
+    },
+    "min_qcov": {
+      "value": 0.0,
+      "enabled": false,
+      "kind": "qcovs >= x (%)"
+    },
+    "min_scov": {
+      "value": 0.0,
+      "enabled": false,
+      "kind": "length/slen*100 >= x (%)"
+    }
+  },
+  "tools": {
+    "blastp": "blastp: 2.12.0+",
+    "makeblastdb": "makeblastdb: 2.12.0+",
+    "blast_columns": [
+      "qseqid",
+      "sseqid",
+      "pident",
+      "length",
+      "qlen",
+      "slen",
+      "qcovs",
+      "qcovhsp",
+      "evalue",
+      "bitscore"
+    ]
+  },
+  "per_species": [
+    {
+      "species": "SpA",
+      "proteome": ".tmp_demo\\fam1\\spA.fa",
+      "mapping": "",
+      "n_target_records": 24,
+      "n_raw_hits": 72,
+      "n_deduped": 0,
+      "n_filtered_by_threshold": 0,
+      "n_kept_hits": 72,
+      "n_members": 72,
+      "n_unique_proteins": 24,
+      "n_reference_hit": 3,
+      "seconds": 1.301,
+      "db": {
+        "prefix": ".tmp_demo\\fam1\\out\\work\\db\\t_SpA",
+        "dbtype": "prot",
+        "title": "spA",
+        "n_seq": 24,
+        "seconds": 0.613,
+        "reused": false,
+        "log": ".tmp_demo\\fam1\\out\\work\\logs\\makeblastdb_SpA.log"
+      },
+      "blast": {
+        "out": ".tmp_demo\\fam1\\out\\work\\blast\\SpA.tsv",
+        "n_hits": 72,
+        "seconds": 0.621,
+        "returncode": 0,
+        "log": ".tmp_demo\\fam1\\out\\work\\logs\\blastp_SpA.log",
+        "params": {
+          "program": "blastp",
+          "outfmt": "6 qseqid sseqid pident length qlen slen qcovs qcovhsp evalue bitscore",
+          "evalue": 1e-05,
+          "max_target_seqs": 5000,
+          "max_hsps": 1,
+          "num_threads": 2,
+          "seg": "yes",
+          "compress_based_on_query": false
+        }
+      }
+    },
+    {
+      "species": "SpB",
+      "proteome": ".tmp_demo\\fam1\\spB.fa",
+      "mapping": "",
+      "n_target_records": 10,
+      "n_raw_hits": 30,
+      "n_deduped": 0,
+      "n_filtered_by_threshold": 0,
+      "n_kept_hits": 30,
+      "n_members": 30,
+      "n_unique_proteins": 10,
+      "n_reference_hit": 3,
+      "seconds": 1.173,
+      "db": {
+        "prefix": ".tmp_demo\\fam1\\out\\work\\db\\t_SpB",
+        "dbtype": "prot",
+        "title": "spB",
+        "n_seq": 10,
+        "seconds": 0.575,
+        "reused": false,
+        "log": ".tmp_demo\\fam1\\out\\work\\logs\\makeblastdb_SpB.log"
+      },
+      "blast": {
+        "out": ".tmp_demo\\fam1\\out\\work\\blast\\SpB.tsv",
+        "n_hits": 30,
+        "seconds": 0.527,
+        "returncode": 0,
+        "log": ".tmp_demo\\fam1\\out\\work\\logs\\blastp_SpB.log",
+        "params": {
+          "program": "blastp",
+          "outfmt": "6 qseqid sseqid pident length qlen slen qcovs qcovhsp evalue bitscore",
+          "evalue": 1e-05,
+          "max_target_seqs": 5000,
+          "max_hsps": 1,
+          "num_threads": 2,
+          "seg": "yes",
+          "compress_based_on_query": false
+        }
+      }
+    }
+  ],
+  "totals": {
+    "n_species": 2,
+    "n_reference": 3,
+    "n_raw_hits": 102,
+    "n_deduped": 0,
+    "n_filtered_by_threshold": 0,
+    "n_members": 102,
+    "n_unique_proteins": 24
+  },
+  "summary": [
+    {
+      "Species": "SpA",
+      "Family": "DemoFamily",
+      "N_Members": 72,
+      "N_Unique_Proteins": 24,
+      "N_Reference_Hit": 3,
+      "N_Reference_Total": 3,
+      "Mean_Identity": 100.0,
+      "Mean_Query_Coverage": 78.54
+    },
+    {
+      "Species": "SpB",
+      "Family": "DemoFamily",
+      "N_Members": 30,
+      "N_Unique_Proteins": 10,
+      "N_Reference_Hit": 3,
+      "N_Reference_Total": 3,
+      "Mean_Identity": 100.0,
+      "Mean_Query_Coverage": 76.13
+    }
+  ],
+  "warnings": [
+    "合并 FASTA 中有 10 个 ID 在多个物种里重复出现，合并文件里会出现同名记录（前几个：Bnascaffold0024T0000200ZS、Bnascaffold0024T0000200ZS.1、Bnascaffold0025T0003200ZS、Bnascaffold0025T0003200ZS.1、Bnascaffold0025T0006100ZS）。按物种取序列请用 by_species/ 下的文件。"
+  ],
+  "notes": [
+    "未启用任何附加阈值（min_identity / min_qcov / min_scov 均为 0），结果只受 BLAST 的 E-value 限制，可能包含远缘或片段命中。家族成员较多时建议显式设定 Identity / Coverage。",
+    "本模式不做反向比对与 RBH 判定：结果中全部成员都是候选（Homology_Class = candidate），旁系同源按任务书要求保留。Reference_Rank 是该参考蛋白命中的正向排名，不是 RBH。"
+  ]
+}

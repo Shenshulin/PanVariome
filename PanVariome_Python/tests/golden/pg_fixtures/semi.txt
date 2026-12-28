@@ -1,0 +1,3 @@
+Orthogroup;gA;gB
+OG1;1;2
+OG2;3;4

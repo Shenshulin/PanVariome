@@ -1,0 +1,67 @@
+{
+  "provider": "SMART",
+  "connectivity": "FAIL",
+  "api_response": "WSDL_UNAVAILABLE",
+  "raw_sequence_submission": "WSDL_UNAVAILABLE",
+  "job_status": "NOT_TESTED",
+  "result_download": "NOT_TESTED",
+  "domain_annotation": "NOT_TESTED",
+  "error": "两个历史 WSDL 地址均未返回有效 WSDL/XML 定义；不尝试网页隐藏接口或未公开接口",
+  "details": {
+    "wsdl_checks": [
+      {
+        "requested_url": "http://smart.embl.de/webservice",
+        "http_status": 404,
+        "redirected": false,
+        "final_url": "http://smart.embl.de/webservice",
+        "content_type": "text/html; charset=iso-8859-1",
+        "elapsed_seconds": 1.224,
+        "body_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL /webservice was not found on this server.</p>\n<hr>\n<address>Apache/2.4.29 (Ubuntu) Server at smart.embl.de Port 443</address>\n</body></html>\n",
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+        "ssl_verify_retry": {
+          "requested_url": "http://smart.embl.de/webservice",
+          "http_status": 404,
+          "redirected": false,
+          "final_url": "http://smart.embl.de/webservice",
+          "content_type": "text/html; charset=iso-8859-1",
+          "elapsed_seconds": 1.945,
+          "body_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL /webservice was not found on this server.</p>\n<hr>\n<address>Apache/2.4.29 (Ubuntu) Server at smart.embl.de Port 443</address>\n</body></html>\n",
+          "error": "HTTPError 404"
+        },
+        "body_length": 0,
+        "certificate_note": "首次请求因本机缺少 CA 证书失败；忽略本地证书校验后取得响应",
+        "looks_like_wsdl_xml": false,
+        "has_soap_service": false,
+        "has_port": true,
+        "has_operation": false
+      },
+      {
+        "requested_url": "https://smart.embl.de/webservice",
+        "http_status": 404,
+        "redirected": false,
+        "final_url": "https://smart.embl.de/webservice",
+        "content_type": "text/html; charset=iso-8859-1",
+        "elapsed_seconds": 1.023,
+        "body_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL /webservice was not found on this server.</p>\n<hr>\n<address>Apache/2.4.29 (Ubuntu) Server at smart.embl.de Port 443</address>\n</body></html>\n",
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+        "ssl_verify_retry": {
+          "requested_url": "https://smart.embl.de/webservice",
+          "http_status": 404,
+          "redirected": false,
+          "final_url": "https://smart.embl.de/webservice",
+          "content_type": "text/html; charset=iso-8859-1",
+          "elapsed_seconds": 1.227,
+          "body_prefix": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>404 Not Found</title>\n</head><body>\n<h1>Not Found</h1>\n<p>The requested URL /webservice was not found on this server.</p>\n<hr>\n<address>Apache/2.4.29 (Ubuntu) Server at smart.embl.de Port 443</address>\n</body></html>\n",
+          "error": "HTTPError 404"
+        },
+        "body_length": 0,
+        "certificate_note": "首次请求因本机缺少 CA 证书失败；忽略本地证书校验后取得响应",
+        "looks_like_wsdl_xml": false,
+        "has_soap_service": false,
+        "has_port": true,
+        "has_operation": false
+      }
+    ]
+  },
+  "checked_at": "2026-11-29T08:48:15+00:00"
+}

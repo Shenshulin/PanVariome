@@ -1,0 +1,1035 @@
+{
+  "generator": "tests/golden/make_golden_struct.R",
+  "generated_at": "2026-11-18 21:16:56",
+  "r_version": "R version 4.6.0 (2026-04-24 ucrt)",
+  "db": "gene_browser.db",
+  "args": {
+    "genes": ["BnaC03G0029800ZS", "BnaC03G0009600ZS", "BnaC03G0001300ZS", "BnaA06G0202400ZS", "BnaA06G0067100ZS", "BnaA06G0187500ZS", "Bnascaffold0025G0017100ZS", "NOPE_GENE"],
+    "flank": 2000
+  },
+  "genes": {
+    "BnaC03G0029800ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "2b991b91f25ee2c45581c2ed8522201a",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "7fa60fd606fab7f368dd7cec45390850",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 32,
+        "md5": "233db0d975d3f1fa4ddf7938e17aabae",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 307,
+        "md5": "e981b027b0c587878e35dbec0972dfcc",
+        "cols": ["sample", "exon_id", "ref_start", "ref_end", "q_start", "q_end", "block", "chrB", "reversed", "on_primary"]
+      },
+      "absent": {
+        "n": 178,
+        "md5": "236cdfa377549097f76ba44825ecd931",
+        "cols": ["sample", "exon_id"]
+      },
+      "stats": {
+        "n": 15,
+        "md5": "ee65da800cbdceaac57787a014a3fbf2",
+        "cols": ["sample", "primary_chr", "anchor", "span_ref", "span_qry", "cov_pct", "chrB", "blocks", "n_block", "reason", "status"]
+      },
+      "stats_order": ["EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"],
+      "pick3": ["NY", "darmor", "quinta"],
+      "pick_all": ["NY", "darmor", "quinta", "EXpress617", "ZS9", "westar", "HTR001", "ZY821"],
+      "pick_sel": ["NY", "EXpress617", "HTR001"],
+      "samples_used": ["EXpress617", "HTR001", "NY", "Tapi"],
+      "n_rows_auto": 4,
+      "n_rows_sel": 5,
+      "layers_auto": {
+        "GeomPolygon#1": {
+          "n": 336,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "8ef1d7825b31b43d81cb1fa7f60546f7"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "c172603b58d11c0763bc31c7a84d31e3"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 32,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "d7a1d6d802a11b90ce9d1ce7ca75b848"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 90,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "ffc26c78e4e85c54442f9b10a45b54cf"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 11,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "0d0e8da3f2c11d37b78f8287b18f2359"
+        },
+        "GeomLabel#1": {
+          "n": 3,
+          "cols": ["xm", "y", "txt"],
+          "md5": "babf50104889644efd4dde47a8396b1d"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "bc8b97c67e40a5f7f555d1fd732248b3"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "389accb66296fb63e0316d67e998f00c"
+        }
+      },
+      "layers_sel": {
+        "GeomPolygon#1": {
+          "n": 344,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "5de95344b41d4bfc902149569b61af53"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "905004a4f8d1ece2c2bd8b5e757953ec"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 32,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "d7a1d6d802a11b90ce9d1ce7ca75b848"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 96,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "179eac4275f167c5f3c3b86d749989e8"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 37,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "9f8fbfe6b6e89f296d5f563ea8108287"
+        },
+        "GeomLabel#1": {
+          "n": 3,
+          "cols": ["xm", "y", "txt"],
+          "md5": "fc089afbfae981600c4b0a9772467ae3"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "c3ef19c028d345e6a1bad17d592d289d"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "a5e10b6083f1d0820f13bb84ae6361f3"
+        }
+      }
+    },
+    "BnaC03G0009600ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "ac59b07e81f2136ee23beb5a2bd62577",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "5138fa109a9ef6a7e3134b37694ff919",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 11,
+        "md5": "b42348693fccf9ee19571c8ca3ea20db",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 111,
+        "md5": "4b68f7889e5cce70f678d6940426d42b",
+        "cols": ["sample", "exon_id", "ref_start", "ref_end", "q_start", "q_end", "block", "chrB", "reversed", "on_primary"]
+      },
+      "absent": {
+        "n": 55,
+        "md5": "334a3b5c063f92817a3d56c613471be3",
+        "cols": ["sample", "exon_id"]
+      },
+      "stats": {
+        "n": 15,
+        "md5": "c3062e1594108e5b18888f7010977f4a",
+        "cols": ["sample", "primary_chr", "anchor", "span_ref", "span_qry", "cov_pct", "chrB", "blocks", "n_block", "reason", "status"]
+      },
+      "stats_order": ["EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"],
+      "pick3": ["NY", "ZS9", "westar"],
+      "pick_all": ["NY", "ZS9", "westar", "darmor", "EXpress617", "quinta", "HTR001", "ZY821"],
+      "pick_sel": ["NY", "EXpress617", "HTR001"],
+      "samples_used": ["EXpress617", "HTR001", "NY", "Tapi"],
+      "n_rows_auto": 4,
+      "n_rows_sel": 5,
+      "layers_auto": {
+        "GeomPolygon#1": {
+          "n": 132,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "919bc5d2a53ac5e5def98e40186f4467"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "83cefce2870b6cb26e658fca6114f8e5"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 11,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "5fd310cd4a714e1ab29c8ebb5e4f2d83"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 34,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "65b0f2016db1878f4528a4d0a6de1ba0"
+        },
+        "GeomLabel#1": {
+          "n": 1,
+          "cols": ["xm", "y", "txt"],
+          "md5": "d367df0b2b0fbc5bdcc806f01aa4666e"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "eb47d448bf7c5eb4e400547ad61e23cb"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "3edf684d6095f42d0c2894780905324b"
+        }
+      },
+      "layers_sel": {
+        "GeomPolygon#1": {
+          "n": 132,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "084e8111a8ef12b1f8787b6bac0dc5f9"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "e2f32212d291967b7f7d3f411c1a4cb7"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 11,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "5fd310cd4a714e1ab29c8ebb5e4f2d83"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 34,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "0bb69ca2e514a1bb8690fdad0a85f98b"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 11,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "689562832a2f7a05202cc77536dd1edb"
+        },
+        "GeomLabel#1": {
+          "n": 1,
+          "cols": ["xm", "y", "txt"],
+          "md5": "4334728c917bf1401216a6bdbc7ac0c5"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "73091545c6ca2e6e43bef3829231e8a9"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "d2b63298ed78215f160d24965f981342"
+        }
+      }
+    },
+    "BnaC03G0001300ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "3c6f49015604c70f39693fc15526c501",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "db04fed8b9561b0a0a82e3f9a25935b5",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 8,
+        "md5": "3792f91a0260a8469e04c86da5f38a50",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 64,
+        "md5": "f4168339819c6eed8d0fea6a7edd55a0",
+        "cols": ["sample", "exon_id", "ref_start", "ref_end", "q_start", "q_end", "block", "chrB", "reversed", "on_primary"]
+      },
+      "absent": {
+        "n": 56,
+        "md5": "8bbf35efa45e4be734976b0264a0408a",
+        "cols": ["sample", "exon_id"]
+      },
+      "stats": {
+        "n": 15,
+        "md5": "68d91cfaee96df426c00d47218e66de1",
+        "cols": ["sample", "primary_chr", "anchor", "span_ref", "span_qry", "cov_pct", "chrB", "blocks", "n_block", "reason", "status"]
+      },
+      "stats_order": ["EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"],
+      "pick3": ["ZS9", "darmor", "westar"],
+      "pick_all": ["ZS9", "darmor", "westar", "EXpress617", "HTR001", "ZY821", "NY", "ganganF73"],
+      "pick_sel": ["EXpress617", "HTR001", "NY"],
+      "samples_used": ["EXpress617", "HTR001", "NY", "Tapi"],
+      "n_rows_auto": 4,
+      "n_rows_sel": 5,
+      "layers_auto": {
+        "GeomPolygon#1": {
+          "n": 96,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "8a1f4ffedde7b38a83ac738cee3a8022"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "4dc8b661f4886f8ff9b3c56483d04ca1"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 8,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "d75329d83f3442554dcbdd8635225b76"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 24,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "e21c6eaefa425ebffb5bba741d0bea45"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "995ef8075bde51fc37485e0916a947c2"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "11817ae65a706c68a4bf550bc8192dc0"
+        }
+      },
+      "layers_sel": {
+        "GeomPolygon#1": {
+          "n": 96,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "c598965039c2904ed07b4d98e437dc45"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "11c4a947c8419376c8871b2ff2f18ac6"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 8,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "d75329d83f3442554dcbdd8635225b76"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 24,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "96c0e057b20c3c4de44c818f04c76474"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 8,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "fd2419bf28cf3812414a345f939c3672"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "6e205be81a76aa4ef92a35cf3f2f1798"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "ea99b1fe0601ccb099f49d75f4a20778"
+        }
+      }
+    },
+    "BnaA06G0202400ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "d944e78bb6a86ad0b9f32e0261f3f626",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "ceca792927ea35f9ec60fdd9689a77c1",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 2,
+        "md5": "3789e55b15399ac32bef2fc8aa38e6e1",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 22,
+        "md5": "efc3b3adc907682932f93305adfddb6b",
+        "cols": ["sample", "exon_id", "ref_start", "ref_end", "q_start", "q_end", "block", "chrB", "reversed", "on_primary"]
+      },
+      "absent": {
+        "n": 9,
+        "md5": "7a94bbcfa1a08b8432c432a72d27f4b8",
+        "cols": ["sample", "exon_id"]
+      },
+      "stats": {
+        "n": 15,
+        "md5": "f45ac2181ac92085c0ebccf9bfcda5af",
+        "cols": ["sample", "primary_chr", "anchor", "span_ref", "span_qry", "cov_pct", "chrB", "blocks", "n_block", "reason", "status"]
+      },
+      "stats_order": ["EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"],
+      "pick3": ["ZS9", "westar", "HTR001"],
+      "pick_all": ["ZS9", "westar", "HTR001", "ZY821", "shengli"],
+      "pick_sel": "HTR001",
+      "samples_used": ["EXpress617", "HTR001", "NY", "Tapi"],
+      "n_rows_auto": 4,
+      "n_rows_sel": 5,
+      "layers_auto": {
+        "GeomPolygon#2": {
+          "n": 12,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "1337cbb584c7a4c505feab0b0df59b68"
+        },
+        "GeomText#1": {
+          "n": 3,
+          "cols": ["x", "y", "lab"],
+          "md5": "6614f32967612eece4b3e01dbe6d8f0c"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "79cff9c718ef5001e596ed71967c796b"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 2,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "429e6f907ab7e64d5fb89ab122e27086"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 3,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "dc7ce4235332cfc71f98dc6bd6a8c018"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 2,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "e1ac5d42923a2c3040788d31de28f855"
+        },
+        "GeomInteractiveRect#4": {
+          "n": 1,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "4a5c8f5d9cfc95e3de9dedd1bd625692"
+        },
+        "GeomLabel#1": {
+          "n": 1,
+          "cols": ["x", "y", "chr"],
+          "md5": "7cbc3d1c90b87b15e85e78e7fe489c43"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "4ec07d204168dc8007a902bb6c32f848"
+        },
+        "GeomText#2": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "8b383229e2d94be4fcb96f84c313c398"
+        }
+      },
+      "layers_sel": {
+        "GeomPolygon#1": {
+          "n": 4,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "b9be8a5fd26c7f12de799452f7b6771d"
+        },
+        "GeomPolygon#2": {
+          "n": 4,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "29afa89372af26a49ee267987481d0f0"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y", "lab"],
+          "md5": "f3cbbf50133bd1ed8ac5f503a15a4a28"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "f0b5d25f795ab1cb17c73cb6241c18e4"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 2,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "429e6f907ab7e64d5fb89ab122e27086"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 4,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "8b1368989807bb7afdb2b2cb6e3cdd31"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 3,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "a2176f4c72885e304b3503f28bf275fd"
+        },
+        "GeomInteractiveRect#4": {
+          "n": 1,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "7ba549ce2f4bec4aa75f6a299ca9cd13"
+        },
+        "GeomLabel#1": {
+          "n": 1,
+          "cols": ["x", "y", "chr"],
+          "md5": "4a5b764e568cdc59b81e5b8364eb4664"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "c0ec3c9aff4b6cbdf9b5649bcc097a8f"
+        },
+        "GeomText#2": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "eb7ce5fed77bc27398e2f0f06e7a7be9"
+        }
+      }
+    },
+    "BnaA06G0067100ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "0f8734b22e4e20db7203224ab4170308",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "d28c9dd214ba96896cd409a0a6515a67",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 6,
+        "md5": "78cab1b450a3b07cc878fd03317d7c62",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 60,
+        "md5": "e4c8053bef015c676d790ccf284fa267",
+        "cols": ["sample", "exon_id", "ref_start", "ref_end", "q_start", "q_end", "block", "chrB", "reversed", "on_primary"]
+      },
+      "absent": {
+        "n": 30,
+        "md5": "d0b68c8151d9e6bb136b0d6e01b785b3",
+        "cols": ["sample", "exon_id"]
+      },
+      "stats": {
+        "n": 15,
+        "md5": "2c9b157ed057f65aadcabd7d9c91b85a",
+        "cols": ["sample", "primary_chr", "anchor", "span_ref", "span_qry", "cov_pct", "chrB", "blocks", "n_block", "reason", "status"]
+      },
+      "stats_order": ["EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"],
+      "pick3": ["ZS9", "westar"],
+      "pick_all": ["ZS9", "westar"],
+      "pick_sel": "NY",
+      "samples_used": ["EXpress617", "HTR001", "NY", "Tapi"],
+      "n_rows_auto": 3,
+      "n_rows_sel": 5,
+      "layers_auto": {
+        "GeomPolygon#2": {
+          "n": 24,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "206fc8e1c1b384f95411d05bd4b38748"
+        },
+        "GeomText#1": {
+          "n": 2,
+          "cols": ["x", "y", "lab"],
+          "md5": "451ed5ce41842994b970b359aa5bb6f2"
+        },
+        "GeomSegment#1": {
+          "n": 3,
+          "cols": ["y", "x1", "x2"],
+          "md5": "a92ce5a92398db53572219ec0b659a27"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 6,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "d33d8c26c36c33266a9c528b1f30363b"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 9,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "8ba2d6bf07365bafc63e24c3ef554177"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 3,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "72c24a36b262da767d63554da9b7371e"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "35e0347ea62228b9a8feeab79475ef35"
+        },
+        "GeomText#2": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "66f4787aca379bc3e42ded463223d72d"
+        }
+      },
+      "layers_sel": {
+        "GeomSegment#1": {
+          "n": 2,
+          "cols": ["y", "x1", "x2"],
+          "md5": "b1e61922db8a5c1d705ee4065a1b3517"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 6,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "d33d8c26c36c33266a9c528b1f30363b"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 4,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "80c505197ff2565dee81742c41986775"
+        },
+        "GeomInteractiveRect#3": {
+          "n": 8,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "563270d02a98211798d258e28eeb46a5"
+        },
+        "GeomInteractiveRect#4": {
+          "n": 12,
+          "cols": ["mark_kind", "sample", "exon_id", "x1", "x2", "y", "w"],
+          "md5": "5a5c36cbc8f96f9626ad4f36013404ff"
+        },
+        "GeomLabel#1": {
+          "n": 3,
+          "cols": ["x", "y", "chr"],
+          "md5": "dc220262480dce5348ca570e9abb568f"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "b870c200a2019d46a00d40cf09c36a5b"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "46791deb1a60a053238c03bcc71eac4d"
+        }
+      }
+    },
+    "BnaA06G0187500ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "e4438015e822f7e1baf30ef2533e6639",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "501b75832d8fb49017dc8e42822efdd8",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 3,
+        "md5": "8cb7b975670875344a43d67344c5193b",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 45,
+        "md5": "261966f1c1d18aeaf966113423a81c9e",
+        "cols": ["sample", "exon_id", "ref_start", "ref_end", "q_start", "q_end", "block", "chrB", "reversed", "on_primary"]
+      },
+      "absent": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "stats": {
+        "n": 15,
+        "md5": "8b35017c989a616dc40112f485ccc4f4",
+        "cols": ["sample", "primary_chr", "anchor", "span_ref", "span_qry", "cov_pct", "chrB", "blocks", "n_block", "reason", "status"]
+      },
+      "stats_order": ["EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"],
+      "pick3": ["ZS9", "zs4", "shengli"],
+      "pick_all": ["ZS9", "zs4", "shengli", "westar", "EXpress617", "darmor", "laurentian", "no2127"],
+      "pick_sel": ["EXpress617", "NY", "Tapi"],
+      "samples_used": ["EXpress617", "HTR001", "NY", "Tapi"],
+      "n_rows_auto": 4,
+      "n_rows_sel": 5,
+      "layers_auto": {
+        "GeomPolygon#2": {
+          "n": 36,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "b6dd7ff8718ffbd197b092464e4eb56e"
+        },
+        "GeomText#1": {
+          "n": 3,
+          "cols": ["x", "y", "lab"],
+          "md5": "8624dd055d80b63285a48e9a666227d4"
+        },
+        "GeomSegment#1": {
+          "n": 4,
+          "cols": ["y", "x1", "x2"],
+          "md5": "6afeffa77101da8779e84e3d8ea31774"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 3,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "ff659da84d74ad211781adb40694a62e"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 9,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "c838b368ae9247600d560df8a136330d"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "71c7efc8f1d37ac0c418eba853968fb2"
+        },
+        "GeomText#2": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "0b97a4506f2d6f84b5afbb9ed0e83eb7"
+        }
+      },
+      "layers_sel": {
+        "GeomPolygon#2": {
+          "n": 48,
+          "cols": ["id", "x", "y", "o", "rev"],
+          "md5": "ef4971a0d2479d57cf26d59461453443"
+        },
+        "GeomText#1": {
+          "n": 4,
+          "cols": ["x", "y", "lab"],
+          "md5": "0d3adec25bc57526d3138e47bf1b691d"
+        },
+        "GeomSegment#1": {
+          "n": 5,
+          "cols": ["y", "x1", "x2"],
+          "md5": "6557b857f75521889b3bbe737810643f"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 3,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "ff659da84d74ad211781adb40694a62e"
+        },
+        "GeomInteractiveRect#2": {
+          "n": 12,
+          "cols": ["sample", "exon_id", "x1", "x2", "y", "w", "kind", "reversed", "chrB", "q_start", "q_end", "q_len", "dlen", "block"],
+          "md5": "74cd5090651148fb9016d70f0160b0a3"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "00758dca87401049c955a47d29528b61"
+        },
+        "GeomText#2": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "3aae26c0216688a218c668313e58396e"
+        }
+      }
+    },
+    "Bnascaffold0025G0017100ZS": {
+      "ok": true,
+      "info": {
+        "n": 1,
+        "md5": "3f476c4bb6bf80dc72e7a8f556793bf8",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "3fe2a8b48369834e97787e2a1d5cda26",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "exons": {
+        "n": 5,
+        "md5": "b1066d2129790c93c1f730fbbd49d844",
+        "cols": ["Gene", "exon_id", "start", "end", "len", "kind"]
+      },
+      "pieces": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "absent": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "stats": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "stats_order": [],
+      "pick3": [],
+      "pick_all": [],
+      "pick_sel": [],
+      "samples_used": [],
+      "n_rows_auto": 1,
+      "n_rows_sel": 1,
+      "layers_auto": {
+        "GeomSegment#1": {
+          "n": 1,
+          "cols": ["y", "x1", "x2"],
+          "md5": "63d28d626d77b719e678fc0885872782"
+        },
+        "GeomInteractiveRect#1": {
+          "n": 5,
+          "cols": ["exon_id", "start", "end", "len", "kind", "x1", "x2", "y", "w", "rev"],
+          "md5": "f2ce6906de14e4fd696d1a268d3fdc2a"
+        },
+        "GeomSegment#2": {
+          "n": 1,
+          "cols": ["x", "xend", "y", "yend"],
+          "md5": "e86dd976c52c88fdfcea28e0b884d65d"
+        },
+        "GeomText#1": {
+          "n": 1,
+          "cols": ["x", "y"],
+          "md5": "ef8da3891b812ca9fcb4b9980485f67e"
+        }
+      },
+      "layers_sel": []
+    },
+    "NOPE_GENE": {
+      "ok": false
+    }
+  },
+  "units": {
+    "union_len": [
+      {
+        "args": {
+          "s": [10, 20, 30],
+          "e": [25, 45, 40],
+          "lo": 0,
+          "hi": 100
+        },
+        "value": "35.000000"
+      },
+      {
+        "args": {
+          "s": [10, 12, 14],
+          "e": [11, 13, 15],
+          "lo": 0,
+          "hi": 100
+        },
+        "value": "3.000000"
+      },
+      {
+        "args": {
+          "s": [10, 10],
+          "e": [20, 20],
+          "lo": 5,
+          "hi": 15
+        },
+        "value": "5.000000"
+      },
+      {
+        "args": {
+          "s": [],
+          "e": [],
+          "lo": 0,
+          "hi": 10
+        },
+        "value": "0.000000"
+      },
+      {
+        "args": {
+          "s": [0, 5],
+          "e": [0, 5],
+          "lo": 0,
+          "hi": 10
+        },
+        "value": "0.000000"
+      },
+      {
+        "args": {
+          "s": [-10, 200],
+          "e": [10, 300],
+          "lo": 0,
+          "hi": 100
+        },
+        "value": "10.000000"
+      }
+    ],
+    "map_q": [
+      {
+        "p": [10, 20, 30],
+        "al": {
+          "StartA": [5, 25],
+          "EndA": [15, 35],
+          "StartB": [105, 225],
+          "slope": [1, 1]
+        },
+        "value": ["110.000000", "NA", "230.000000"]
+      },
+      {
+        "p": [10, 20, 30],
+        "al": {
+          "StartA": 5,
+          "EndA": 35,
+          "StartB": 105,
+          "slope": 2
+        },
+        "value": ["115.000000", "135.000000", "155.000000"]
+      },
+      {
+        "p": 10,
+        "al": {
+          "StartA": 5,
+          "EndA": 15,
+          "StartB": 500,
+          "slope": -1
+        },
+        "value": "495.000000"
+      },
+      {
+        "p": [10, 20],
+        "al": null,
+        "value": ["NA", "NA"]
+      },
+      {
+        "p": [10, 20],
+        "al": {
+          "StartA": [5, 5],
+          "EndA": [25, 25],
+          "StartB": [1000, 2000],
+          "slope": [1, 1]
+        },
+        "value": ["1005.000000", "1015.000000"]
+      }
+    ],
+    "absent_reason": [
+      {
+        "Type": "NOTAL",
+        "StartA": 100,
+        "EndA": 200,
+        "gs": 150,
+        "ge": 160,
+        "n_block": 1,
+        "value": "NOTAL"
+      },
+      {
+        "Type": ["SYNAL", "INVDP"],
+        "StartA": [100, 300],
+        "EndA": [220, 400],
+        "gs": 150,
+        "ge": 350,
+        "n_block": 2,
+        "value": "INVDP"
+      },
+      {
+        "Type": ["NOTAL", "INVDP"],
+        "StartA": [100, 300],
+        "EndA": [220, 400],
+        "gs": 150,
+        "ge": 350,
+        "n_block": 2,
+        "value": "NOTAL + INVDP"
+      },
+      {
+        "Type": "SYNAL",
+        "StartA": 100,
+        "EndA": 220,
+        "gs": 150,
+        "ge": 160,
+        "n_block": 1,
+        "value": "no aligned block"
+      },
+      {
+        "Type": [],
+        "StartA": [],
+        "EndA": [],
+        "gs": 150,
+        "ge": 160,
+        "n_block": 0,
+        "value": "no record"
+      },
+      {
+        "Type": "SYNAL",
+        "StartA": 1000,
+        "EndA": 2000,
+        "gs": 150,
+        "ge": 160,
+        "n_block": 1,
+        "value": "no record"
+      }
+    ],
+    "exon_merge": [
+      {
+        "input": {
+          "start": [100, 106, 120],
+          "end": [105, 110, 130],
+          "kind": ["CDS", "CDS", "CDS"]
+        },
+        "n": 2,
+        "start": [100, 120],
+        "end": [110, 130],
+        "kind": ["CDS", "CDS"]
+      },
+      {
+        "input": {
+          "start": [100, 105],
+          "end": [105, 110],
+          "kind": ["5' UTR", "CDS"]
+        },
+        "n": 1,
+        "start": 100,
+        "end": 110,
+        "kind": "CDS"
+      },
+      {
+        "input": {
+          "start": [100, 120],
+          "end": [110, 130],
+          "kind": ["5' UTR", "3' UTR"]
+        },
+        "n": 2,
+        "start": [100, 120],
+        "end": [110, 130],
+        "kind": ["5' UTR", "3' UTR"]
+      },
+      {
+        "input": {
+          "start": [100, 200],
+          "end": [110, 210],
+          "kind": ["3' UTR", "3' UTR"]
+        },
+        "n": 2,
+        "start": [100, 200],
+        "end": [110, 210],
+        "kind": ["3' UTR", "3' UTR"]
+      },
+      {
+        "input": {
+          "start": [100, 105, 110],
+          "end": [200, 205, 210],
+          "kind": ["CDS", "5' UTR", "3' UTR"]
+        },
+        "n": 1,
+        "start": 100,
+        "end": 210,
+        "kind": "CDS"
+      }
+    ]
+  }
+}

@@ -1,0 +1,934 @@
+{
+  "generator": "tests/golden/make_golden_og.R",
+  "generated_at": "2026-11-18 22:04:23",
+  "r_version": "R version 4.6.0 (2026-04-24 ucrt)",
+  "fixtures": "og_fixtures",
+  "limits": {
+    "og": {
+      "max_seqs_per_file": "5000",
+      "max_total_seqs": "30000",
+      "max_bytes_file": "67108864",
+      "min_species": "2",
+      "max_species": "50",
+      "min_seqs_per_file": "1",
+      "max_name_len": "40"
+    },
+    "family": {
+      "max_seqs_per_file": "Inf",
+      "max_total_seqs": "Inf",
+      "max_bytes_file": "Inf",
+      "min_species": "1",
+      "max_species": "50",
+      "min_seqs_per_file": "1",
+      "max_name_len": "40"
+    },
+    "allowed_aa": ["A", "C", "D", "E", "F", "G", "H", "I", "K", "L", "M", "N", "P", "Q", "R", "S", "T", "V", "W", "Y", "B", "X", "Z", "U", "O", "*", "-"],
+    "ambiguous": ["X", "B", "Z", "U", "O", "J"],
+    "structural": [">", "|", "<", ">", "\"", "'", "\\", " ", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", ",", ";", ":", "\t"],
+    "reserved": ["total", "orthogroup", "id"],
+    "ext": [".fa", ".faa", ".fasta", ".fas", ".pep", ".fna"]
+  },
+  "fasta_read": {
+    "ok": {
+      "path": "ok.faa",
+      "ids": ["r1", "r2", "r3"],
+      "seqs": ["MKAVLQRTEDKRFYWHMQPSLVIBZX", "GGHHIICCDDEEFFKKLLMMNN", "ACDEFGHIKLMNPQRSTVWY"],
+      "n": 3,
+      "ids_only": ["r1", "r2", "r3"]
+    },
+    "glued": {
+      "path": "glued.faa",
+      "ids": "s1",
+      "seqs": "MKAVLQRT>s2GGHHIICCDDEEFF",
+      "n": 1,
+      "ids_only": "s1"
+    },
+    "dup": {
+      "path": "dup.faa",
+      "ids": ["a|1", "a|2", "a|1"],
+      "seqs": ["MKAVLQRTEDKR", "GGHHIICCDDEE", "ACDEFGHIKLMN"],
+      "n": 3,
+      "ids_only": ["a|1", "a|2", "a|1"]
+    },
+    "missing": {
+      "path": "nope.faa",
+      "ids": [],
+      "seqs": [],
+      "n": 0,
+      "ids_only": []
+    }
+  },
+  "subset": {
+    "res": {
+      "ok": true,
+      "n_written": 2,
+      "n_missing": 1
+    },
+    "file": "subset_expected.faa"
+  },
+  "protein": {
+    "ok": {
+      "ok": true,
+      "nucleic": false,
+      "checked": 68,
+      "frac": "0.1911764706"
+    },
+    "ok2": {
+      "ok": true,
+      "nucleic": false,
+      "checked": 46,
+      "frac": "0.1739130435"
+    },
+    "nucleic": {
+      "ok": true,
+      "nucleic": true,
+      "checked": 40,
+      "frac": "1"
+    },
+    "badchar": {
+      "ok": true,
+      "nucleic": false,
+      "checked": 30,
+      "frac": "0.2"
+    },
+    "amb": {
+      "ok": true,
+      "nucleic": false,
+      "checked": 26,
+      "frac": "0.07692307692"
+    },
+    "glued": {
+      "ok": true,
+      "nucleic": false,
+      "checked": 25,
+      "frac": "0.24"
+    },
+    "tiny": {
+      "ok": true,
+      "nucleic": false,
+      "checked": 18,
+      "frac": "0.2222222222"
+    }
+  },
+  "ref": {
+    "ok": {
+      "ok": true,
+      "errors": [],
+      "warnings": "参考蛋白文件：3 条参考蛋白序列，ID 唯一。",
+      "n_seq": 3,
+      "ids": ["r1", "r2", "r3"],
+      "nucleic": false,
+      "path_is_empty": false
+    },
+    "nucleic": {
+      "ok": false,
+      "errors": "参考蛋白文件看起来是核酸序列（A/C/G/T/N/U 占比 100%）。本功能只接受预测蛋白 FASTA；请先做基因预测并翻译成蛋白。",
+      "warnings": [],
+      "n_seq": 2,
+      "ids": ["n1", "n2"],
+      "nucleic": true,
+      "path_is_empty": false
+    },
+    "dup": {
+      "ok": false,
+      "errors": "参考蛋白文件里有重复的序列 ID：a|1",
+      "warnings": [],
+      "n_seq": 3,
+      "ids": ["a|1", "a|2", "a|1"],
+      "nucleic": false,
+      "path_is_empty": false
+    },
+    "missing": {
+      "ok": false,
+      "errors": "请先选择参考基因家族的蛋白 FASTA 文件（单选）",
+      "warnings": [],
+      "n_seq": 0,
+      "ids": [],
+      "nucleic": false,
+      "path_is_empty": true
+    },
+    "noheader": {
+      "ok": false,
+      "errors": "参考蛋白文件里没有读到任何以 '>' 开头的序列；请确认是 FASTA 格式",
+      "warnings": [],
+      "n_seq": 0,
+      "ids": [],
+      "nucleic": false,
+      "path_is_empty": false
+    }
+  },
+  "scan": {
+    "ok": {
+      "file": "ok.faa",
+      "ok": true,
+      "n_seq": 3,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 20,
+      "len_max": 26,
+      "len_mean": "22.66666667",
+      "bytes": "121",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [1, 1, 1],
+      "errors": [],
+      "warnings": ["序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。", "有 3 条序列短于 30 aa，很难产生有意义的比对。"],
+      "amb_names": ["B", "X", "Z"]
+    },
+    "ok2": {
+      "file": "ok2.faa",
+      "ok": true,
+      "n_seq": 2,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 22,
+      "len_max": 24,
+      "len_mean": "23",
+      "bytes": "86",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": 1,
+      "errors": [],
+      "warnings": ["序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"],
+      "amb_names": "B"
+    },
+    "glued": {
+      "file": "glued.faa",
+      "ok": false,
+      "n_seq": 1,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 25,
+      "len_max": 25,
+      "len_mean": "25",
+      "bytes": "31",
+      "glued": true,
+      "glued_at": 2,
+      "n_bad": 2,
+      "bad_chars": [1, 1],
+      "amb_chars": [],
+      "errors": ["FASTA 格式错误：第 2 行出现未独占一行的 \">\"（共 1 处）。通常是用 cat 拼接多个文件时上游文件末尾缺换行符，header 粘到了上一条序列尾部。diamond 建库会因此静默卡死，必须先修复。", "序列区出现非法字符：>×1 2×1。这说明 header 或注释混进了序列行。"],
+      "warnings": "有 1 条序列短于 30 aa，很难产生有意义的比对。",
+      "bad_names": [">", "2"]
+    },
+    "dup": {
+      "file": "dup.faa",
+      "ok": false,
+      "n_seq": 3,
+      "n_dup": 1,
+      "n_empty_seq": 0,
+      "len_min": 12,
+      "len_max": 12,
+      "len_mean": "12",
+      "bytes": "54",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [],
+      "errors": "文件内序列 ID 重复：1 个（如 a|1）。OrthoFinder 会把它当成不同基因，导致拷贝数虚高。",
+      "warnings": "有 3 条序列短于 30 aa，很难产生有意义的比对。"
+    },
+    "nucleic": {
+      "file": "nucleic.faa",
+      "ok": true,
+      "n_seq": 2,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 20,
+      "len_max": 20,
+      "len_mean": "20",
+      "bytes": "50",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [],
+      "errors": [],
+      "warnings": "有 2 条序列短于 30 aa，很难产生有意义的比对。"
+    },
+    "empty": {
+      "file": "empty.faa",
+      "ok": false,
+      "n_seq": 0,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": null,
+      "len_max": null,
+      "len_mean": null,
+      "bytes": "0",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [],
+      "errors": "空文件：empty.faa",
+      "warnings": []
+    },
+    "badchar": {
+      "file": "badchar.faa",
+      "ok": false,
+      "n_seq": 2,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 15,
+      "len_max": 15,
+      "len_mean": "15",
+      "bytes": "40",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 4,
+      "bad_chars": [1, 1, 1, 1],
+      "amb_chars": 2,
+      "errors": "序列区出现非法字符：|×1 1×1 2×1 3×1。这说明 header 或注释混进了序列行。",
+      "warnings": ["序列含模糊残基：X×2（共 2 个，占 6.67%），会降低比对特异性。占比偏高，建议确认序列来源。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"],
+      "bad_names": ["|", "1", "2", "3"],
+      "amb_names": "X"
+    },
+    "amb": {
+      "file": "amb.faa",
+      "ok": true,
+      "n_seq": 2,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 12,
+      "len_max": 14,
+      "len_mean": "13",
+      "bytes": "36",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [2, 10, 2],
+      "errors": [],
+      "warnings": ["序列含模糊残基：B×2 X×10 Z×2（共 14 个，占 53.85%），会降低比对特异性。占比偏高，建议确认序列来源。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"],
+      "amb_names": ["B", "X", "Z"]
+    },
+    "tiny": {
+      "file": "tiny.faa",
+      "ok": true,
+      "n_seq": 3,
+      "n_dup": 0,
+      "n_empty_seq": 1,
+      "len_min": 0,
+      "len_max": 12,
+      "len_mean": "6",
+      "bytes": "32",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [],
+      "errors": [],
+      "warnings": ["有 1 条序列长度为空（只有 header 没有残基），将被忽略。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"]
+    },
+    "noheader": {
+      "file": "noheader.txt",
+      "ok": false,
+      "n_seq": 0,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": null,
+      "len_max": null,
+      "len_mean": null,
+      "bytes": "26",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [],
+      "errors": ["扩展名 .txt 不被识别（接受 .fa / .faa / .fasta / .fas / .pep / .fna）", "不是 FASTA：没有任何以 \">\" 开头的行"],
+      "warnings": []
+    },
+    "firstline": {
+      "file": "firstline.faa",
+      "ok": false,
+      "n_seq": 1,
+      "n_dup": 0,
+      "n_empty_seq": 0,
+      "len_min": 12,
+      "len_max": 12,
+      "len_mean": "12",
+      "bytes": "30",
+      "glued": false,
+      "glued_at": [],
+      "n_bad": 0,
+      "bad_chars": [],
+      "amb_chars": [],
+      "errors": "不是合法的 FASTA：第 1 行不是以 \">\" 开头的序列名（实际为 \"MKAVLQRTEDKR\"）",
+      "warnings": "有 1 条序列短于 30 aa，很难产生有意义的比对。"
+    }
+  },
+  "names": [
+    {
+      "input": "",
+      "ok": false,
+      "name": "",
+      "errors": "物种名为空"
+    },
+    {
+      "input": "  ",
+      "ok": false,
+      "name": "",
+      "errors": "物种名为空"
+    },
+    {
+      "input": "BnaC03",
+      "ok": true,
+      "name": "BnaC03",
+      "errors": []
+    },
+    {
+      "input": "a b",
+      "ok": false,
+      "name": "a b",
+      "errors": "物种名只能包含字母、数字、点、下划线、连字符（不能有空格或中文）"
+    },
+    {
+      "input": "有中文",
+      "ok": false,
+      "name": "有中文",
+      "errors": "物种名只能包含字母、数字、点、下划线、连字符（不能有空格或中文）"
+    },
+    {
+      "input": "Total",
+      "ok": false,
+      "name": "Total",
+      "errors": "\"Total\" 是系统保留列名，不能用作物种名"
+    },
+    {
+      "input": "orthogroup",
+      "ok": false,
+      "name": "orthogroup",
+      "errors": "\"orthogroup\" 是系统保留列名，不能用作物种名"
+    },
+    {
+      "input": "sci.name_1-x",
+      "ok": true,
+      "name": "sci.name_1-x",
+      "errors": []
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "ok": false,
+      "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "errors": "物种名过长（41 字符，上限 40）"
+    },
+    {
+      "input": "ok_name-1.2",
+      "ok": true,
+      "name": "ok_name-1.2",
+      "errors": []
+    }
+  ],
+  "filenames": [
+    {
+      "input": "A.faa",
+      "out": "A"
+    },
+    {
+      "input": "B.pep.gz",
+      "out": "B"
+    },
+    {
+      "input": "C.tar.xz",
+      "out": "C"
+    },
+    {
+      "input": "noext",
+      "out": "noext"
+    },
+    {
+      "input": "D.tar.gz.tar.gz",
+      "out": "D.tar.gz"
+    },
+    {
+      "input": "E.v1.2.fasta",
+      "out": "E.v1.2"
+    },
+    {
+      "input": "dir/F.fas",
+      "out": "F"
+    }
+  ],
+  "batch": {
+    "ok": {
+      "ok": true,
+      "errors": [],
+      "warnings": ["序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。", "有 3 条序列短于 30 aa，很难产生有意义的比对。", "序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。", "有 2 条序列短于 30 aa，很难产生有意义的比对。", "预计计算耗时约 5 秒（按 894 条 / 32 秒实测线性外推，仅供参考）"],
+      "species": ["SpA", "SpB"],
+      "totals": {
+        "n_files": 2,
+        "n_seq": 5,
+        "bytes": "207",
+        "len_min": 20,
+        "len_max": 26
+      },
+      "report": "【提示】\n  · 序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。\n  · 有 3 条序列短于 30 aa，很难产生有意义的比对。\n  · 序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。\n  · 有 2 条序列短于 30 aa，很难产生有意义的比对。\n  · 预计计算耗时约 5 秒（按 894 条 / 32 秒实测线性外推，仅供参考）\n\n输入检查通过（有 5 条提示，不影响计算）。",
+      "manifest": "42a853b5451a015f898e31a3fa76dd9e",
+      "manifest_cols": ["species", "file", "bytes", "n_seq", "len_min", "len_mean", "len_max"]
+    },
+    "dup": {
+      "ok": false,
+      "errors": "物种名重复：\"spa\"（ok.faa 与 ok2.faa）。每个物种只能有一个 FASTA。",
+      "warnings": ["序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。", "有 3 条序列短于 30 aa，很难产生有意义的比对。", "序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"],
+      "species": ["SpA", "spa"],
+      "totals": {
+        "n_files": 2,
+        "n_seq": 5,
+        "bytes": "207",
+        "len_min": 20,
+        "len_max": 26
+      },
+      "report": "【阻断问题】\n  · 物种名重复：\"spa\"（ok.faa 与 ok2.faa）。每个物种只能有一个 FASTA。\n\n【提示】\n  · 序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。\n  · 有 3 条序列短于 30 aa，很难产生有意义的比对。\n  · 序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。\n  · 有 2 条序列短于 30 aa，很难产生有意义的比对。",
+      "manifest": "fd832dd8d938b31b4218cf54a689e6ea",
+      "manifest_cols": ["species", "file", "bytes", "n_seq", "len_min", "len_mean", "len_max"]
+    },
+    "infer": {
+      "ok": true,
+      "errors": [],
+      "warnings": ["序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。", "有 3 条序列短于 30 aa，很难产生有意义的比对。", "序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"],
+      "species": ["ok", "ok2"],
+      "totals": {
+        "n_files": 2,
+        "n_seq": 5,
+        "bytes": "207",
+        "len_min": 20,
+        "len_max": 26
+      },
+      "report": "【提示】\n  · 序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。\n  · 有 3 条序列短于 30 aa，很难产生有意义的比对。\n  · 序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。\n  · 有 2 条序列短于 30 aa，很难产生有意义的比对。\n\n输入检查通过（有 4 条提示，不影响计算）。",
+      "manifest": "1251639ec9eb1f92717932d79d67ecaa",
+      "manifest_cols": ["species", "file", "bytes", "n_seq", "len_min", "len_mean", "len_max"]
+    },
+    "one": {
+      "ok": false,
+      "errors": "至少需要 2 个物种的 FASTA（当前 1 个）。单物种无法做泛基因组比较。",
+      "warnings": ["序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。", "有 3 条序列短于 30 aa，很难产生有意义的比对。"],
+      "species": "SpA",
+      "totals": {
+        "n_files": 1,
+        "n_seq": 3,
+        "bytes": "121",
+        "len_min": 20,
+        "len_max": 26
+      },
+      "report": "【阻断问题】\n  · 至少需要 2 个物种的 FASTA（当前 1 个）。单物种无法做泛基因组比较。\n\n【提示】\n  · 序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。\n  · 有 3 条序列短于 30 aa，很难产生有意义的比对。",
+      "manifest": "90945a80749b45f068292226f251942f",
+      "manifest_cols": ["species", "file", "bytes", "n_seq", "len_min", "len_mean", "len_max"]
+    },
+    "none": {
+      "ok": false,
+      "errors": "没有选择任何 FASTA 文件",
+      "warnings": [],
+      "species": [],
+      "totals": null,
+      "report": "【阻断问题】\n  · 没有选择任何 FASTA 文件",
+      "manifest": null,
+      "manifest_cols": ["species", "file", "bytes", "n_seq", "len_min", "len_mean", "len_max"]
+    },
+    "thr": {
+      "ok": false,
+      "errors": "线程数超过服务器核数（8）",
+      "warnings": ["序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。", "有 3 条序列短于 30 aa，很难产生有意义的比对。", "序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。", "有 2 条序列短于 30 aa，很难产生有意义的比对。"],
+      "species": ["SpA", "SpB"],
+      "totals": {
+        "n_files": 2,
+        "n_seq": 5,
+        "bytes": "207",
+        "len_min": 20,
+        "len_max": 26
+      },
+      "report": "【阻断问题】\n  · 线程数超过服务器核数（8）\n\n【提示】\n  · 序列含模糊残基：B×1 X×1 Z×1（共 3 个，占 4.41%），会降低比对特异性。\n  · 有 3 条序列短于 30 aa，很难产生有意义的比对。\n  · 序列含模糊残基：B×1（共 1 个，占 2.17%），会降低比对特异性。\n  · 有 2 条序列短于 30 aa，很难产生有意义的比对。",
+      "manifest": "42a853b5451a015f898e31a3fa76dd9e",
+      "manifest_cols": ["species", "file", "bytes", "n_seq", "len_min", "len_mean", "len_max"]
+    }
+  },
+  "estimate": [
+    {
+      "n": 894,
+      "sp": 3,
+      "text": "32 秒"
+    },
+    {
+      "n": 100,
+      "sp": 3,
+      "text": "5 秒"
+    },
+    {
+      "n": 5000,
+      "sp": 5,
+      "text": "4.2 分钟"
+    },
+    {
+      "n": 30,
+      "sp": 2,
+      "text": "5 秒"
+    },
+    {
+      "n": 30000,
+      "sp": 20,
+      "text": "55.1 分钟"
+    },
+    {
+      "n": 0,
+      "sp": 3,
+      "text": null
+    }
+  ],
+  "pairs": {
+    "n5": [
+      {
+        "i": 1,
+        "j": 2
+      },
+      {
+        "i": 1,
+        "j": 3
+      },
+      {
+        "i": 1,
+        "j": 4
+      },
+      {
+        "i": 1,
+        "j": 5
+      },
+      {
+        "i": 2,
+        "j": 3
+      },
+      {
+        "i": 2,
+        "j": 4
+      },
+      {
+        "i": 2,
+        "j": 5
+      },
+      {
+        "i": 3,
+        "j": 4
+      },
+      {
+        "i": 3,
+        "j": 5
+      },
+      {
+        "i": 4,
+        "j": 5
+      }
+    ],
+    "n0": 0,
+    "n1": 0
+  },
+  "rbh": {
+    "nodes": ["SpB", "SpB", "SpA", "SpA", "SpA", "SpC", "SpC"],
+    "node_names": ["SpB|b1", "SpB|b2", "SpA|a1", "SpA|a2", "SpA|a3", "SpC|c1", "SpC|c2"],
+    "case1": {
+      "clusters": [
+        ["SpB|b1", "SpA|a1", "SpC|c1"],
+        ["SpB|b2", "SpA|a2"]
+      ],
+      "sizes": [3, 2],
+      "unassigned": ["SpA|a3", "SpC|c2"]
+    },
+    "case2": {
+      "clusters": [
+        ["SpA|a1", "SpA|a2", "SpA|a3", "SpC|c1", "SpC|c2"]
+      ],
+      "sizes": 5,
+      "unassigned": ["SpB|b1", "SpB|b2"]
+    },
+    "case3": {
+      "clusters": [],
+      "sizes": [],
+      "unassigned": ["SpB|b1", "SpB|b2", "SpA|a1", "SpA|a2", "SpA|a3", "SpC|c1", "SpC|c2"]
+    },
+    "case4": {
+      "clusters": [],
+      "sizes": [],
+      "unassigned": ["SpB|b1", "SpB|b2", "SpA|a1", "SpA|a2", "SpA|a3", "SpC|c1", "SpC|c2"]
+    },
+    "empty_nodes": {
+      "clusters": [],
+      "sizes": [],
+      "unassigned": []
+    },
+    "single": {
+      "clusters": [],
+      "sizes": [],
+      "unassigned": "SpA|a1"
+    }
+  },
+  "write": {
+    "main": {
+      "ok": true,
+      "gene_count": "Orthogroups.GeneCount.tsv",
+      "orthogroups": "Orthogroups.tsv"
+    },
+    "dirs": ["expected_orthofinder", "expected_orthofinder_empty", "expected_orthofinder_one"],
+    "species": ["SpA", "SpB", "SpC"],
+    "species_empty": ["SpA", "SpB"],
+    "species_one": ["SpA", "SpB", "SpC"]
+  },
+  "loc": {
+    "self": {
+      "ok": true,
+      "dir": "expected_orthofinder",
+      "all": "expected_orthofinder",
+      "message": ""
+    },
+    "sub": {
+      "ok": false,
+      "dir": null,
+      "all": [],
+      "message": "在 Orthogroups 下找不到 Orthogroups/Orthogroups.tsv；请确认这是 OrthoFinder 的结果目录。"
+    },
+    "missing": {
+      "ok": false,
+      "dir": null,
+      "all": [],
+      "message": "目录不存在：tests/golden/og_fixtures/nope_dir"
+    },
+    "parent": {
+      "ok": true,
+      "dir": "Results_2",
+      "all": ["Results_1", "Results_2"],
+      "message": ""
+    }
+  },
+  "read": {
+    "orthogroups": {
+      "ok": true,
+      "og": ["OG0000000", "OG0000001"],
+      "species": ["SpA", "SpB", "SpC"],
+      "members": "529f0354e6063812309b9748b10e93ec"
+    },
+    "gene_count": {
+      "has_total": true,
+      "species": ["SpA", "SpB", "SpC"],
+      "mat": "78cbbb38edb2bc1dab1b7dcb66c14d56",
+      "total": [3, 2]
+    },
+    "unassigned": {
+      "n": 2,
+      "by_species": {
+        "SpA": 1,
+        "SpB": 0,
+        "SpC": 1
+      },
+      "og": ["a3", "c2"]
+    }
+  },
+  "hog": {
+    "rooted": {
+      "ok": true,
+      "file": "N0.tsv",
+      "level": "N0",
+      "reason": "按物种树根节点 N0 选中"
+    },
+    "noroot": {
+      "ok": true,
+      "file": "N2.tsv",
+      "level": "N2",
+      "reason": "未匹配到根节点标签，选覆盖物种最多的层级文件"
+    },
+    "nohog": {
+      "ok": false,
+      "file": null,
+      "level": null,
+      "reason": "没有 Phylogenetic_Hierarchical_Orthogroups 目录"
+    }
+  },
+  "cross": {
+    "count": "e9b762aa487649c590714faa2da7ee98",
+    "count_cols": ["Orthogroup", "SpA", "SpB", "SpC"],
+    "ok": {
+      "ok": true,
+      "available": true,
+      "n_mismatch": 0,
+      "n_cells": 6,
+      "message": "交叉校验通过：6 个单元格与官方 GeneCount 完全一致",
+      "missing_og": [],
+      "extra_og": [],
+      "details": null
+    },
+    "bad": {
+      "ok": false,
+      "available": true,
+      "n_mismatch": 1,
+      "n_cells": 6,
+      "message": "交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致",
+      "missing_og": [],
+      "extra_og": [],
+      "details": "17c2db07f50aa29e2d645a1ba7fa00b6"
+    },
+    "far": {
+      "ok": false,
+      "available": true,
+      "n_mismatch": null,
+      "n_cells": null,
+      "message": "自算结果与官方 GeneCount 没有共同的 OG 或物种",
+      "missing_og": [],
+      "extra_og": [],
+      "details": null
+    },
+    "none": {
+      "ok": true,
+      "available": false,
+      "n_mismatch": 0,
+      "n_cells": null,
+      "message": "官方 GeneCount 不可用，跳过交叉校验",
+      "missing_og": [],
+      "extra_og": [],
+      "details": null
+    }
+  },
+  "convert": {
+    "main": {
+      "ok": true,
+      "errors": [],
+      "warnings": "有 2 条基因未分配到任何 OG（SpA=1, SpB=0, SpC=1）；已原样保留在 Orthogroups_UnassignedGenes.tsv，不参与三张表。",
+      "n_og": 2,
+      "n_species": 3,
+      "species": ["SpA", "SpB", "SpC"],
+      "n_genes_assigned": 5,
+      "n_genes_unassigned": 2,
+      "per_species_genes": {
+        "SpA": 2,
+        "SpB": 2,
+        "SpC": 1
+      },
+      "hog": {
+        "file": null,
+        "level": null,
+        "reason": "没有 Phylogenetic_Hierarchical_Orthogroups 目录",
+        "used_for_tables": false
+      },
+      "cross_check": {
+        "available": true,
+        "ok": true,
+        "n_cells": 6,
+        "n_mismatch": 0,
+        "missing_og": [],
+        "message": "交叉校验通过：6 个单元格与官方 GeneCount 完全一致"
+      }
+    },
+    "bad": {
+      "ok": false,
+      "errors": ["交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致", "前几个差异：OG0000000/SpA 自算1 vs 官方3"],
+      "warnings": [],
+      "n_og": 2,
+      "n_species": 3,
+      "species": ["SpA", "SpB", "SpC"],
+      "n_genes_assigned": 5,
+      "n_genes_unassigned": 0,
+      "per_species_genes": {
+        "SpA": 2,
+        "SpB": 2,
+        "SpC": 1
+      },
+      "hog": {
+        "file": null,
+        "level": null,
+        "reason": "没有 Phylogenetic_Hierarchical_Orthogroups 目录",
+        "used_for_tables": false
+      },
+      "cross_check": {
+        "available": true,
+        "ok": false,
+        "n_cells": 6,
+        "n_mismatch": 1,
+        "missing_og": [],
+        "message": "交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致"
+      }
+    },
+    "warn": {
+      "ok": true,
+      "errors": [],
+      "warnings": "交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致",
+      "n_og": 2,
+      "n_species": 3,
+      "species": ["SpA", "SpB", "SpC"],
+      "n_genes_assigned": 5,
+      "n_genes_unassigned": 0,
+      "per_species_genes": {
+        "SpA": 2,
+        "SpB": 2,
+        "SpC": 1
+      },
+      "hog": {
+        "file": null,
+        "level": null,
+        "reason": "没有 Phylogenetic_Hierarchical_Orthogroups 目录",
+        "used_for_tables": false
+      },
+      "cross_check": {
+        "available": true,
+        "ok": false,
+        "n_cells": 6,
+        "n_mismatch": 1,
+        "missing_og": [],
+        "message": "交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致"
+      }
+    },
+    "dirs": ["expected_convert", "expected_convert_warn"],
+    "files": ["Orthogroups.GeneCount.tsv", "trait_template.txt", "orthogroup_members.tsv", "Orthogroups_UnassignedGenes.tsv"]
+  },
+  "family": {
+    "classify": {
+      "family": {
+        "n_filtered": 0,
+        "table": "75d972b43794054e6343ea80fd20c5d1",
+        "cols": ["gene_id", "ref_id", "best_ref_id", "rbh_class", "in_set", "pident", "evalue", "bitscore", "qcov", "qcovhsp", "alig_length", "n_ref_hits"]
+      },
+      "strict": {
+        "n_filtered": 0,
+        "table": "bb4b9ee418b15d71bd39d1234227c121",
+        "cols": ["gene_id", "ref_id", "best_ref_id", "rbh_class", "in_set", "pident", "evalue", "bitscore", "qcov", "qcovhsp", "alig_length", "n_ref_hits"]
+      },
+      "one2one": {
+        "n_filtered": 0,
+        "table": "87c9bc517f1d65363e47e489da882a7a",
+        "cols": ["gene_id", "ref_id", "best_ref_id", "rbh_class", "in_set", "pident", "evalue", "bitscore", "qcov", "qcovhsp", "alig_length", "n_ref_hits"]
+      },
+      "filtered": {
+        "n_filtered": 2,
+        "table": "1359c9c66ec7538d0ce0d63f40591f47",
+        "cols": ["gene_id", "ref_id", "best_ref_id", "rbh_class", "in_set", "pident", "evalue", "bitscore", "qcov", "qcovhsp", "alig_length", "n_ref_hits"]
+      },
+      "filtered_all": {
+        "n_filtered": 5,
+        "table": null,
+        "cols": ["gene_id", "ref_id", "best_ref_id", "rbh_class", "in_set", "pident", "evalue", "bitscore", "qcov", "qcovhsp", "alig_length", "n_ref_hits"]
+      }
+    },
+    "hits": "035e6080951412958f1629668a6e2a27",
+    "hits_cols": ["genome", "gene_id", "ref_id", "best_ref_id", "rbh_class", "in_set", "pident", "evalue", "bitscore", "qcov", "qcovhsp", "alig_length", "n_ref_hits"],
+    "summary": "96f8915850cb2979e4d97547db0c5164",
+    "summary_cols": ["genome", "n_gene_total", "n_forward_bh", "n_reverse_bh", "n_filtered", "n_hit", "n_pair", "n_strict", "n_family", "n_forward_only", "best_bitscore", "family_present", "seconds", "ok", "error"],
+    "matrix": "52ecac098bc0de2f68556adc5138a5a9",
+    "matrix_cols": ["genome", "r1", "r2", "r3"],
+    "matrix_collide": {
+      "cols": ["genome", "genome.1", "r2"],
+      "md5": "c329fc9bcc233f9f059457e6cadbdacc"
+    },
+    "methods": "同源基因鉴定方法（可直接用于论文 Methods）\n\n参考基因家族：3 条已知蛋白序列（multi-FASTA）。\n每个输入基因组提供一份预测蛋白 FASTA（.faa / .pep），以 header 第一个字段为基因 ID。\n工具：orthologr 0.99.0 调用 DIAMOND2 2.1.9（blastp）。\n\n流程：对每个基因组 G 独立执行「正向全命中 + 反向唯一最佳命中」两步。\n  正向：参考蛋白集 R 为 query，G 的全蛋白集为 subject（E ≤ 1E-3，max-target-seqs = 10000，sensitivity = fast）。\n         保留 DIAMOND 报告的全部显著命中，不按 query 只取最佳；\n         因此一个参考成员可以对应 G 里任意多个基因（旁系同源、基因家族扩增、多拷贝）。\n  反向：仅以正向命中的候选基因为 query、R 为 subject，用 DIAMOND_BH 按候选基因取唯一最佳参考蛋白 r'。\n        「最佳」沿用 orthologr::filter_best_hits：e-value 最小；并列时比对长度最大；仍并列取第一条。\n  特异性由反向唯一最佳命中保证：正向宽松只扩大候选集，不会放宽最终的归属判定。\n  附加过滤：identity / query HSP coverage 下限默认 0（不启用），由用户按需设置。\n  本次设置：identity ≥ 30%，query HSP coverage ≥ 0%（0% = 不启用）。\n\n判定（一行 = 一个「基因 × 参考成员」关系）：\n  strict      ：反向最佳命中恰好是同一个参考蛋白（标准 reciprocal best hit, RBH）。\n  family      ：反向最佳命中落在参考家族内任一成员（允许家族内旁系同源互换）。\n  forward_only：反向没有显著命中，仅列作人工复核，不计入同源基因集。\n  本次计入命中集的口径：family（strict + family，默认）\n  注意：参考家族含多个旁系同源成员时，标准 RBH 会因「最佳命中落在另一成员」而漏检，\n        故默认采用家族级口径，并保留 strict 列供需要保守判定者使用。\n\n关系口径：允许同一基因归入多个参考成员（多对多）。仅对重复的 (基因, 参考成员) 对去重。\n  同一基因相对其反向最佳参考是 strict，相对家族内其它成员是 family，二者可同时出现在 hits.tsv。\n  因此 hits.tsv 行数 ≥ 唯一基因数；summary.tsv 的 n_hit 是唯一基因数、n_pair 是关系数；\n  matrix.tsv 各列可能重叠，各列之和 ≥ 该基因组实际鉴定出的基因数。\n输出：hits.tsv（逐关系证据）、summary.tsv（每基因组汇总）、matrix.tsv（参考成员 × 基因组计数）、\n      forward_only.tsv（单向命中）、hits/<genome>.faa 与 hits_all.faa（命中序列，按基因去重）、run_report.json。\n\n局限：输入必须是预测蛋白集；未做基因预测、未做多序列比对或系统树；\n      qcov / qcovhsp 是正向比对（参考蛋白为 query）的覆盖度。\n      正向放宽会纳入更多弱同源命中；需要保守集合时请改用「仅标准 RBH（strict）」判定口径，\n      或对 hits.tsv 按 identity / bit score 二次筛选后再进入下游分析。",
+    "methods_params": {
+      "eval": "1E-3",
+      "threads": 4,
+      "min_identity": 30,
+      "min_qcov": 0,
+      "max_targets": 10000,
+      "sensitivity": "fast",
+      "rbh_mode": "family",
+      "many_to_many": true
+    },
+    "write_dir": "expected_family",
+    "write_files": ["hits.tsv", "summary.tsv", "matrix.tsv", "forward_only.tsv", "hits_all.faa", "METHODS.txt"]
+  }
+}

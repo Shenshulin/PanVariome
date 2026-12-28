@@ -1,0 +1,92 @@
+{
+  "generator": "R/upload_index.R::gb_build_index",
+  "generated_at": "2026-11-18 16:12:10",
+  "r_version": "4.6.0",
+  "gff_file": "Bna_ZS11.gff3",
+  "gff_size": 125560165,
+  "gff_mtime": 1578126994,
+  "sources": [
+    {
+      "file": "zs_HTR001syri.out",
+      "size": 280579409,
+      "mtime": 1784531013.23382
+    },
+    {
+      "file": "zs_EXpress617syri.out",
+      "size": 303450661,
+      "mtime": 1784512975.74723
+    }
+  ],
+  "samples": ["HTR001", "EXpress617"],
+  "drop_snp": true,
+  "r_elapsed": 23.84,
+  "build": {
+    "n_total": 2131514,
+    "n_genes": 100919,
+    "n_shared": 290795,
+    "n_distinct": 1824987,
+    "n_coord": 2115782,
+    "n_snp": 4337995
+  },
+  "tables": {
+    "sv": {
+      "n": 2131514,
+      "md5": "b8de283e1fdd9f3160a8c752dbc78566"
+    },
+    "sv_detail": {
+      "n": 170660,
+      "md5": "910ed9bf97f973aa6a538db30ee91959"
+    },
+    "gene": {
+      "n": 100919,
+      "md5": "1b904f7934cbf6abcbf4db60a03430ee"
+    },
+    "cds": {
+      "n": 526075,
+      "md5": "8e38c8f80ed5cdf01276823e6427893c"
+    },
+    "utr5": {
+      "n": 29204,
+      "md5": "59425433af1269fa52c32f70c3f7a9ad"
+    },
+    "utr3": {
+      "n": 26304,
+      "md5": "0fcbc05400380b2e549e4074bea150a6"
+    },
+    "agg_sample": {
+      "n": 2,
+      "md5": "58d830975aa7d22ccd401d28c9f412f7"
+    },
+    "agg_sample_type_chr": {
+      "n": 722,
+      "md5": "4864cb8cb14fe197480394a25423e9cd"
+    },
+    "agg_sample_type_len": {
+      "n": 38,
+      "md5": "4a1e7d3e237f05a50db55673aa86dfc8"
+    },
+    "agg_sample_len": {
+      "n": 2,
+      "md5": "5334be5172afc76fd68e65b177e4db00"
+    },
+    "sv_shared": {
+      "n": 290795,
+      "md5": "c20607630e618e1273264d05a4561911"
+    },
+    "sharing_hist": {
+      "n": 2,
+      "md5": "7d456fd9abafa4f6d1b2c4727f1b801e"
+    }
+  },
+  "meta": {
+    "n_samples": "2",
+    "n_total_sv": "2131514",
+    "n_genes": "100919",
+    "n_shared_sv": "290795",
+    "n_distinct_sv": "1824987",
+    "chr_list": "scaffold0020,scaffold0021,scaffold0022,scaffold0024,scaffold0025,scaffold0026,scaffold0027,scaffold0028,scaffold0030,scaffold0031,scaffold0032,scaffold0034,scaffold0035,scaffold0036,scaffold0037,scaffold0038,scaffold0039,scaffold0040,scaffold0041,scaffold0042,scaffold0043,scaffold0044,scaffold0046,scaffold0047,scaffold0049,scaffold0050,scaffold0051,scaffold0053,scaffold0054,scaffold0055,scaffold0056,scaffold0057,scaffold0058,scaffold0059,scaffold0060,scaffold0062,scaffold0063,scaffold0065,scaffold0066,scaffold0067,scaffold0068,scaffold0070,scaffold0071,scaffold0072,scaffold0074,scaffold0075,scaffold0076,scaffold0077,scaffold0083,scaffold0084,scaffold0087,scaffold0089,scaffold0090,scaffold0091,scaffold0093,scaffold0094,scaffold0095,scaffold0096,scaffold0097,scaffold0099,scaffold0102,scaffold0103,scaffold0105,scaffold0106,scaffold0107,scaffold0108,scaffold0109,scaffold0110,scaffold0111,scaffold0113,scaffold0115,scaffold0116,scaffold0118,scaffold0120,scaffold0121,scaffold0122,scaffold0123,scaffold0124,scaffold0126,scaffold0127,scaffold0128,scaffold0129,scaffold0130,scaffold0132,scaffold0135,scaffold0136,scaffold0137,scaffold0138,scaffold0139,scaffold0140,scaffold0141,scaffold0143,scaffold0144,scaffold0145,scaffold0147,scaffold0148,scaffold0149,scaffold0150,scaffold0152,scaffold0155,scaffold0156,scaffold0157,scaffold0159,scaffold0160,scaffold0162,scaffold0163,scaffold0164,scaffold0165,scaffold0166,scaffold0167,scaffold0170,scaffold0171,scaffold0172,scaffold0173,scaffold0174,scaffold0175,scaffold0176,scaffold0177,scaffold0179,scaffold0184,scaffold0185,scaffold0186,scaffold0187,scaffold0189,scaffold0191,scaffold0192,scaffold0193,scaffold0196,scaffold0197,scaffold0198,scaffold0199,scaffold0203,scaffold0204,scaffold0205,scaffold0206,scaffold0209,scaffold0210,scaffold0211,scaffold0214,scaffold0215,scaffold0216,scaffold0218,scaffold0219,scaffold0220,scaffold0224,scaffold0226,scaffold0227,scaffold0228,scaffold0230,scaffold0232,scaffold0235,scaffold0237,scaffold0238,scaffold0239,scaffold0240,scaffold0244,scaffold0245,scaffold0249,scaffold0256,scaffold0257,scaffold0261,scaffold0263,scaffold0264,scaffold0266,scaffold0267,scaffold0269,scaffold0271,scaffold0272,scaffold0273,scaffold0274,scaffold0275,scaffold0276,scaffold0277,scaffold0278,scaffold0279,scaffold0282,scaffold0283,scaffold0284,scaffold0285,scaffold0286,scaffold0287,scaffold0288,scaffold0290,scaffold0291,scaffold0292,scaffold0294,scaffold0295,scaffold0296,scaffold0297,scaffold0298,scaffold0300,scaffold0301,scaffold0305,scaffold0306,scaffold0308,scaffold0309,scaffold0313,scaffold0314,scaffold0315,scaffold0316,scaffold0318,scaffold0319,scaffold0320,scaffold0321,scaffold0322,scaffold0324,scaffold0326,scaffold0327,scaffold0328,scaffold0330,scaffold0331,scaffold0332,scaffold0335,scaffold0337,scaffold0338,scaffold0340,scaffold0341,scaffold0343,scaffold0346,scaffold0347,scaffold0349,scaffold0353,scaffold0354,scaffold0355,scaffold0358,scaffold0360,scaffold0364,scaffold0366,scaffold0369,scaffold0370,scaffold0371,scaffold0372,scaffold0373,scaffold0374,scaffold0377,scaffold0380,scaffold0382,scaffold0383,scaffold0385,scaffold0386,scaffold0387,scaffold0388,scaffold0391,scaffold0392,scaffold0394,scaffold0397,scaffold0398,scaffold0400,scaffold0402,scaffold0404,scaffold0405,scaffold0406,scaffold0407,scaffold0408,scaffold0409,scaffold0411,scaffold0412,scaffold0413,scaffold0414,scaffold0415,scaffold0417,scaffold0418,scaffold0421,scaffold0424,scaffold0425,scaffold0426,scaffold0427,scaffold0430,scaffold0431,scaffold0432,scaffold0433,scaffold0434,scaffold0436,scaffold0437,scaffold0438,scaffold0439,scaffold0441,scaffold0443,scaffold0444,scaffold0445,scaffold0446,scaffold0448,scaffold0450,scaffold0451,scaffold0452,scaffold0453,scaffold0458,scaffold0460,scaffold0462,scaffold0463,scaffold0465,scaffold0466,scaffold0469,scaffold0470,scaffold0471,scaffold0472,scaffold0473,scaffold0476,scaffold0477,scaffold0478,scaffold0479,scaffold0481,scaffold0483,scaffold0484,scaffold0485,scaffold0489,scaffold0491,scaffold0493,scaffold0495,scaffold0497,scaffold0498,scaffold0499,scaffold0500,scaffold0501,scaffold0504,scaffold0506,scaffold0507,scaffold0509,scaffold0510,scaffold0511,scaffold0513,scaffold0514,scaffold0516,scaffold0517,scaffold0519,scaffold0521,scaffold0522,scaffold0523,scaffold0525,scaffold0527,scaffold0530,scaffold0532,scaffold0535,scaffold0536,scaffold0537,scaffold0540,scaffold0544,scaffold0547,scaffold0549,scaffold0551,scaffold0552,scaffold0553,scaffold0554,scaffold0555,scaffold0556,scaffold0557,scaffold0559,scaffold0563,scaffold0564,scaffold0567,scaffold0570,scaffold0571,scaffold0573,scaffold0574,scaffold0577,scaffold0581,scaffold0586,scaffold0588,scaffold0590,scaffold0596,scaffold0597,scaffold0600,scaffold0601,scaffold0602,scaffold0603,scaffold0612,scaffold0623,scaffold0624,scaffold0630,scaffold0636,scaffold0638,scaffold0646,scaffold0666,scaffold0674,scaffold0684,scaffold0686,scaffold0690,scaffold0695,scaffold0696,scaffold0698,scaffold0701,scaffold0708,scaffold0709,scaffold0713,scaffold0716,scaffold0717,scaffold0736,scaffold0747,scaffold0748,scaffold0749,scaffold0750,scaffold0765,scaffold0812,scaffold0814,scaffold0844,scaffold0853,scaffold0880,scaffold0890,scaffold0899,scaffold0919,scaffold0934,scaffold0936,scaffold0940,scaffold0951,scaffold0964,scaffold0965,scaffold0981,scaffold0985,scaffold0987,scaffold0988,scaffold0989,scaffold0990,scaffold0991,scaffold0997,scaffold1047,scaffold1063,scaffold1069,scaffold1071,scaffold1073,scaffold1088,scaffold1089,scaffold1091,scaffold1092,scaffold1093,scaffold1095,scaffold1137,scaffold1138,scaffold1143,scaffold1144,scaffold1146,scaffold1147,scaffold1152,scaffold1160,scaffold1161,scaffold1176,scaffold1185,scaffold1186,scaffold1202,scaffold1207,scaffold1211,scaffold1216,scaffold1220,scaffold1303,scaffold1327,scaffold1333,scaffold1340,scaffold1366,scaffold1376,scaffold1388,scaffold1420,scaffold1423,scaffold1424,scaffold1436,scaffold1437,scaffold1478,scaffold1479,scaffold1480,scaffold1482,scaffold1488,scaffold1516,scaffold1519,scaffold1531,scaffold1532,scaffold1533,scaffold1538,scaffold1543,scaffold1553,scaffold1557,scaffold1558,scaffold1580,scaffold1583,scaffold1590,scaffold1598,scaffold1603,scaffold1610,scaffold1613,scaffold1626,scaffold1633,scaffold1635,scaffold1644,scaffold1655,scaffold1656,scaffold1666,scaffold1670,scaffold1705,scaffold1706,scaffold1712,scaffold1725,scaffold1727,scaffold1728,scaffold1731,scaffold1732,scaffold1751,scaffold1753,scaffold1754,scaffold1757,scaffold1759,scaffold1763,scaffold1792,scaffold1793,scaffold1819,scaffold1820,scaffold1821,scaffold1842,scaffold1851,scaffold1852,scaffold1862,scaffold1867,scaffold1871,scaffold1873,scaffold1882,scaffold1886,scaffold1898,scaffold1899,scaffold1903,scaffold1906,scaffold1914,scaffold1919,scaffold1923,scaffold1924,scaffold1925,scaffold1927,scaffold1929,scaffold1936,scaffold1940,scaffold1944,scaffold1951,scaffold1957,scaffold1969,scaffold1972,scaffold1974,scaffold1977,scaffold1978,scaffold1985,scaffold1986,scaffold1990,scaffold1994,scaffold1995,scaffold1998,scaffold2004,scaffold2005,scaffold2009,scaffold2018,scaffold2019,scaffold2023,scaffold2024,scaffold2025,scaffold2028,scaffold2030,scaffold2033,scaffold2039,scaffold2042,scaffold2044,scaffold2048,scaffold2049,scaffold2061,scaffold2068,scaffold2069,scaffold2078,scaffold2084,scaffold2085,scaffold2086,scaffold2093,scaffold2096,scaffold2097,scaffold2098,scaffold2101,scaffold2105,scaffold2115,scaffold2123,scaffold2124,scaffold2132,scaffold2137,scaffold2150,scaffold2157,scaffold2159,scaffold2162,scaffold2166,scaffold2167,scaffold2170,scaffold2179,scaffold2191,scaffold2194,scaffold2202,scaffold2203,scaffold2206,scaffold2207,scaffold2217,scaffold2224,scaffold2227,scaffold2231,scaffold2238,scaffold2239,scaffold2241,scaffold2250,scaffold2252,scaffold2254,scaffold2255,scaffold2256,scaffold2257,scaffold2259,scaffold2269,scaffold2276,scaffold2279,scaffold2288,scaffold2291,scaffold2292,scaffold2301,scaffold2307,scaffold2310,scaffold2316,scaffold2317,scaffold2318,scaffold2319,scaffold2320,scaffold2323,scaffold2325,scaffold2328,scaffold2330,scaffold2333,scaffold2334,scaffold2340,scaffold2347,scaffold2348,scaffold2351,scaffold2358,scaffold2363,scaffold2365,scaffold2366,scaffold2377,scaffold2383,scaffold2393,scaffold2408,scaffold2410,scaffold2411,scaffold2413,scaffold2415,scaffold2416,scaffold2424,scaffold2426,scaffold2430,scaffold2439,scaffold2440,scaffold2441,scaffold2443,scaffold2448,scaffold2449,scaffold2461,scaffold2463,scaffold2467,scaffold2468,scaffold2470,scaffold2471,scaffold2474,scaffold2496,scaffold2498,scaffold2501,scaffold2502,scaffold2503,scaffold2505,scaffold2506,scaffold2507,scaffold2509,scaffold2513,scaffold2516,scaffold2517,scaffold2518,scaffold2526,scaffold2541,scaffold2542,scaffold2543,scaffold2544,scaffold2546,scaffold2549,scaffold2555,scaffold2556,scaffold2565,scaffold2567,scaffold2569,scaffold2576,scaffold2578,scaffold2585,scaffold2586,scaffold2588,scaffold2589,scaffold2594,scaffold2597,scaffold2598,scaffold2599,scaffold2600,scaffold2601,scaffold2602,scaffold2609,scaffold2618,scaffold2619,scaffold2635,scaffold2636,scaffold2645,scaffold2646,scaffold2649,scaffold2660,scaffold2664,scaffold2678,scaffold2684,scaffold2687,scaffold2688,scaffold2693,scaffold2694,scaffold2696,scaffold2698,scaffold2702,scaffold2704,scaffold2712,scaffold2715,scaffold2716,scaffold2727,scaffold2728,scaffold2731,scaffold2734,scaffold2738,scaffold2740,scaffold2742,scaffold2744,scaffold2752,scaffold2754,scaffold2756,scaffold2761,scaffold2763,scaffold2764,scaffold2766,scaffold2769,scaffold2771,scaffold2773,scaffold2776,scaffold2779,scaffold2784,scaffold2786,scaffold2792,scaffold2794,scaffold2797,scaffold2798,scaffold2803,scaffold2805,scaffold2812,scaffold2813,scaffold2814,scaffold2817,scaffold2818,scaffold2820,scaffold2827,scaffold2831,scaffold2836,scaffold2837,scaffold2838,scaffold2843,scaffold2844,scaffold2845,scaffold2847,scaffold2851,scaffold2852,scaffold2855,scaffold2856,scaffold2857,scaffold2858,scaffold2862,scaffold2866,scaffold2868,scaffold2873,scaffold2875,scaffold2876,scaffold2877,scaffold2889,scaffold2893,scaffold2895,scaffold2898,scaffold2899,scaffold2900,scaffold2902,scaffold2912,scaffold2914,scaffold2915,scaffold2919,scaffold2920,scaffold2922,scaffold2925,scaffold2932,scaffold2936,scaffold2937,scaffold2942,scaffold2948,scaffold2949,scaffold2951,scaffold2955,scaffold2956,scaffold2965,scaffold2971,scaffold2978,scaffold2981,scaffold2987,scaffold2988,scaffold2992,scaffold2995,scaffold2997,scaffold2999,scaffold3000,scaffold3002,scaffold3007,scaffold3008,scaffold3011,scaffold3015,scaffold3018,scaffold3021,scaffold3033,scaffold3035,scaffold3036,scaffold3038,scaffold3043,scaffold3050,scaffold3055,scaffold3059,scaffold3061,scaffold3062,scaffold3064,scaffold3067,scaffold3071,scaffold3073,scaffold3075,scaffold3076,scaffold3077,scaffold3091,scaffold3092,scaffold3094,scaffold3097,scaffold3098,scaffold3099,scaffold3106,scaffold3108,scaffold3138,scaffold3141,scaffold3150,scaffold3160,scaffold3161,scaffold3162,scaffold3171,scaffold3174,scaffold3175,scaffold3179,scaffold3185,scaffold3191,scaffold3194,scaffold3195,scaffold3201,scaffold3218,scaffold3241,scaffold3246,scaffold3250,scaffold3257,scaffold3269,scaffold3278,scaffold3280,scaffold3285,scaffold3295,scaffold3318,scaffold3341,scaffold3381,scaffoldA01,scaffoldA02,scaffoldA03,scaffoldA04,scaffoldA05,scaffoldA06,scaffoldA07,scaffoldA08,scaffoldA09,scaffoldA10,scaffoldC01,scaffoldC02,scaffoldC03,scaffoldC04,scaffoldC05,scaffoldC06,scaffoldC07,scaffoldC08,scaffoldC09",
+    "n_snp": "4337995",
+    "drop_snp": "1",
+    "gff_path": "uploaded:Bna_ZS11.gff3"
+  }
+}

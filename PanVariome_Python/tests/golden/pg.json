@@ -1,0 +1,561 @@
+{
+  "generator": "tests/golden/make_golden_pg.R",
+  "generated_at": "2026-11-18 21:27:23",
+  "r_version": "R version 4.6.0 (2026-04-24 ucrt)",
+  "fixtures": "pg_fixtures",
+  "tdist": {
+    "df=1": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 1,
+      "two_sided": ["0.0791668483211", "0.177171065566", "0.282926056243", "0.5", "0.814452841845", "1", "0.814452841845", "0.5", "0.282926056243", "0.177171065566", "0.0791668483211", "0.0508213473322"],
+      "cdf": ["0.0395834241606", "0.0885855327829", "0.141463028122", "0.25", "0.407226420922", "0.5", "0.592773579078", "0.75", "0.858536971878", "0.911414467217", "0.960416575839", "0.974589326334"]
+    },
+    "df=2": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 2,
+      "two_sided": ["0.0152680721653", "0.0728273500545", "0.17054986919", "0.42264973081", "0.79248566084", "1", "0.79248566084", "0.42264973081", "0.17054986919", "0.0728273500545", "0.0152680721653", "0.00633920810354"],
+      "cdf": ["0.00763403608267", "0.0364136750272", "0.085274934595", "0.211324865405", "0.39624283042", "0.5", "0.60375716958", "0.788675134595", "0.914725065405", "0.963586324973", "0.992365963917", "0.996830395948"]
+    },
+    "df=3": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 3,
+      "two_sided": ["0.00407657758779", "0.0394810376193", "0.12656520255", "0.391002218956", "0.78376329204", "1", "0.78376329204", "0.391002218956", "0.12656520255", "0.0394810376193", "0.00407657758779", "0.0011036313311"],
+      "cdf": ["0.00203828879389", "0.0197405188096", "0.0632826012748", "0.195501109478", "0.39188164602", "0.5", "0.60811835398", "0.804498890522", "0.936717398725", "0.98025948119", "0.997961711206", "0.999448184334"]
+    },
+    "df=5": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 5,
+      "two_sided": ["0.000492906660572", "0.0172844317853", "0.0897532498846", "0.363217467649", "0.776249042263", "1", "0.776249042263", "0.363217467649", "0.0897532498846", "0.0172844317853", "0.000492906660572", "5.81333665022e-05"],
+      "cdf": ["0.000246453330286", "0.00864221589265", "0.0448766249423", "0.181608733825", "0.388124521132", "0.5", "0.611875478868", "0.818391266175", "0.955123375058", "0.991357784107", "0.99975354667", "0.999970933317"]
+    },
+    "df=10": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 10,
+      "two_sided": ["1.17749427897e-05", "0.00572650542989", "0.0620772442022", "0.340893132302", "0.770320607566", "1", "0.770320607566", "0.340893132302", "0.0620772442022", "0.00572650542989", "1.17749427897e-05", "1.98825463614e-07"],
+      "cdf": ["5.88747139483e-06", "0.00286325271494", "0.0310386221011", "0.170446566151", "0.385160303783", "0.5", "0.614839696217", "0.829553433849", "0.968961377899", "0.997136747285", "0.999994112529", "0.999999900587"]
+    },
+    "df=17.3": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 17.3,
+      "two_sided": ["3.2323016961e-07", "0.00268478837051", "0.0506882230229", "0.331093234763", "0.767751974533", "1", "0.767751974533", "0.331093234763", "0.0506882230229", "0.00268478837051", "3.2323016961e-07", "4.31580929938e-10"],
+      "cdf": ["1.61615084805e-07", "0.00134239418526", "0.0253441115114", "0.165546617381", "0.383875987266", "0.5", "0.616124012734", "0.834453382619", "0.974655888489", "0.998657605815", "0.999999838385", "0.999999999784"]
+    },
+    "df=30": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 30,
+      "two_sided": ["6.2658224757e-09", "0.00147680743764", "0.0442424712623", "0.325308615426", "0.766246105284", "1", "0.766246105284", "0.325308615426", "0.0442424712623", "0.00147680743764", "6.2658224757e-09", "1.9984963494e-13"],
+      "cdf": ["3.13291123785e-09", "0.000738403718822", "0.0221212356312", "0.162654307713", "0.383123052642", "0.5", "0.616876947358", "0.837345692287", "0.977878764369", "0.999261596281", "0.999999996867", "1"]
+    },
+    "df=100": {
+      "q": [-8, -3.5, -2.1, -1, -0.3, 0, 0.3, 1, 2.1, 3.5, 8, 12.5],
+      "df": 100,
+      "two_sided": ["2.27286480773e-12", "0.000696427717356", "0.0382452558213", "0.319724155784", "0.7647998803", "1", "0.7647998803", "0.319724155784", "0.0382452558213", "0.000696427717356", "2.27286480773e-12", "3.73592499601e-22"],
+      "cdf": ["1.13643240386e-12", "0.000348213858678", "0.0191226279106", "0.159862077892", "0.38239994015", "0.5", "0.61760005985", "0.840137922108", "0.980877372089", "0.999651786141", "0.999999999999", "1"]
+    },
+    "welch": {
+      "q": [0.5, 1.7, 4.2],
+      "df": 7.83,
+      "two_sided": ["0.630821330991", "0.128372187145", "0.00314338533484"],
+      "cdf": ["0.684589334505", "0.935813906427", "0.998428307333"]
+    }
+  },
+  "classify": {
+    "n2_scT_sm1": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": true,
+      "shell_min": 1,
+      "cls": ["Shell", "Soft-core", "Core", "Core"]
+    },
+    "n2_scT_sm2": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": true,
+      "shell_min": 2,
+      "cls": ["Shell", "Soft-core", "Core", "Core"]
+    },
+    "n2_scT_sm3": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": true,
+      "shell_min": 3,
+      "cls": ["Shell", "Soft-core", "Core", "Core"]
+    },
+    "n2_scT_sm4": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": true,
+      "shell_min": 4,
+      "cls": ["Shell", "Soft-core", "Core", "Core"]
+    },
+    "n2_scT_sm50": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": true,
+      "shell_min": 50,
+      "cls": ["Shell", "Soft-core", "Core", "Core"]
+    },
+    "n2_scF_sm1": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": false,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Core", "Core"]
+    },
+    "n2_scF_sm2": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": false,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Core", "Core"]
+    },
+    "n2_scF_sm3": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": false,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Core", "Core"]
+    },
+    "n2_scF_sm4": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": false,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Core", "Core"]
+    },
+    "n2_scF_sm50": {
+      "occ": [0, 1, 2, 3],
+      "n": 2,
+      "softcore": false,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Core", "Core"]
+    },
+    "n3_scT_sm1": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": true,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n3_scT_sm2": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": true,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Soft-core", "Core", "Core"]
+    },
+    "n3_scT_sm3": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": true,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Soft-core", "Core", "Core"]
+    },
+    "n3_scT_sm4": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": true,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Soft-core", "Core", "Core"]
+    },
+    "n3_scT_sm50": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": true,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Soft-core", "Core", "Core"]
+    },
+    "n3_scF_sm1": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": false,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n3_scF_sm2": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": false,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Shell", "Core", "Core"]
+    },
+    "n3_scF_sm3": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": false,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Cloud", "Core", "Core"]
+    },
+    "n3_scF_sm4": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": false,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Cloud", "Core", "Core"]
+    },
+    "n3_scF_sm50": {
+      "occ": [0, 1, 2, 3, 4],
+      "n": 3,
+      "softcore": false,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Cloud", "Core", "Core"]
+    },
+    "n5_scT_sm1": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": true,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n5_scT_sm2": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": true,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n5_scT_sm3": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": true,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n5_scT_sm4": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": true,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n5_scT_sm50": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": true,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n5_scF_sm1": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": false,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n5_scF_sm2": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": false,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n5_scF_sm3": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": false,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Core", "Core"]
+    },
+    "n5_scF_sm4": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": false,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Core", "Core"]
+    },
+    "n5_scF_sm50": {
+      "occ": [0, 1, 2, 3, 4, 5, 6],
+      "n": 5,
+      "softcore": false,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Core", "Core"]
+    },
+    "n12_scT_sm1": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": true,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n12_scT_sm2": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": true,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n12_scT_sm3": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": true,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n12_scT_sm4": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": true,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n12_scT_sm50": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": true,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Soft-core", "Core", "Core"]
+    },
+    "n12_scF_sm1": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": false,
+      "shell_min": 1,
+      "cls": ["Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n12_scF_sm2": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": false,
+      "shell_min": 2,
+      "cls": ["Shell", "Private", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n12_scF_sm3": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": false,
+      "shell_min": 3,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n12_scF_sm4": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": false,
+      "shell_min": 4,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Core", "Core"]
+    },
+    "n12_scF_sm50": {
+      "occ": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+      "n": 12,
+      "softcore": false,
+      "shell_min": 50,
+      "cls": ["Shell", "Private", "Cloud", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Shell", "Core", "Core"]
+    }
+  },
+  "matrix": {
+    "mat": {
+      "n": 6,
+      "md5": "b8f8186b36fc3f1e8868480a68610fcb",
+      "cols": ["Orthogroup", "gA", "gB", "gC", "gD"]
+    },
+    "pan": {
+      "n": 6,
+      "md5": "5afec87e27cda3d87c389c04477c0e15",
+      "cols": ["Orthogroup", "Occupancy", "Class", "TotalCN"]
+    },
+    "pan_nosc": {
+      "n": 6,
+      "md5": "e691ab7d4b66854cb8c183c00168f273",
+      "cols": ["Orthogroup", "Occupancy", "Class", "TotalCN"]
+    },
+    "pan_sm2": {
+      "n": 6,
+      "md5": "dd943a22e6cce6055bb029c010be9bd3",
+      "cols": ["Orthogroup", "Occupancy", "Class", "TotalCN"]
+    },
+    "summary": {
+      "n": 5,
+      "md5": "e1b397589d27fd26b7269aad78318dde",
+      "cols": ["Class", "n", "percentage"]
+    },
+    "summary_nosc": {
+      "n": 5,
+      "md5": "aed853b2d8237994dea18371925ea70f",
+      "cols": ["Class", "n", "percentage"]
+    },
+    "per_genome": {
+      "n": 20,
+      "md5": "d49fbad57563793000d8fdeb5a732ebb",
+      "cols": ["Genome", "Class", "OG_number"]
+    },
+    "summary_rows": ["Core", "Soft-core", "Shell", "Cloud", "Private"],
+    "summary_n": [1, 1, 0, 3, 1]
+  },
+  "io": {
+    "gc_genomes": ["gA", "gB", "gC", "gD"],
+    "gc_mat": {
+      "n": 4,
+      "md5": "00d3fb7a92d69aa1ef31546eccfacfcb",
+      "cols": ["Orthogroup", "gA", "gB", "gC", "gD"]
+    },
+    "og_genomes": ["gA", "gB", "gC", "gD", "Total"],
+    "og_mat": {
+      "n": 2,
+      "md5": "d75af08e4136334d855644f5e9520882",
+      "cols": ["Orthogroup", "gA", "gB", "gC", "gD", "Total"]
+    },
+    "semi_genomes": ["gA", "gB"],
+    "trait_genomes": ["gA", "gB", "gC", "gD"],
+    "trait_df": {
+      "n": 4,
+      "md5": "aec850012ac1497057945657b78886f7",
+      "cols": ["ID", "gA", "gB", "gC", "gD"]
+    },
+    "derived": {
+      "n": 3,
+      "md5": "cefd30ed5be4b3299a36bafe7f009a79",
+      "cols": ["Orthogroup", "gA", "gB"]
+    },
+    "derived_genomes": ["gA", "gB", "gC", "gD"],
+    "derived_dropped": 1,
+    "derived_file": "由 GeneCount 派生",
+    "derived_nohdr_genomes": ["gA", "gB", "gC", "gD"],
+    "derived_nohdr": {
+      "n": 3,
+      "md5": "5f7fe31f879d215aaa39abcf03431194",
+      "cols": ["Orthogroup", "gA", "gB", "gC", "gD"]
+    }
+  },
+  "curve": {
+    "sum": {
+      "n": 3,
+      "md5": "5384e3ad1b19c38da8f7676d66ac06c0",
+      "cols": ["n_genomes", "Pan_mean", "Pan_lo", "Pan_hi", "Core_mean", "Core_lo", "Core_hi"]
+    },
+    "long": {
+      "n": 6,
+      "md5": "dd89f3f1af29f1718f37d793a0d46814",
+      "cols": ["n_genomes", "Type", "Mean", "Lower", "Upper"]
+    },
+    "n_genomes": [1, 2, 3]
+  },
+  "assoc": {
+    "mat": {
+      "n": 8,
+      "md5": "a6a54b0b49d7666a2370f1845350c571",
+      "cols": ["Orthogroup", "g1", "g2", "g3", "g4", "g5", "g6"]
+    },
+    "trait": {
+      "n": 3,
+      "md5": "0d91f056393547bd044be512273b35c6",
+      "cols": ["ID", "g1", "g2", "g3", "g4", "g5", "g6"]
+    },
+    "genomes": ["g1", "g2", "g3", "g4", "g5", "g6"],
+    "spearman_none": {
+      "n": 12,
+      "md5": "6847bf6d11d70e86b6de7064f7a4a597",
+      "cols": ["Orthogroup", "Trait", "N", "States", "EffectSize", "P", "P_adj", "negLog10P"]
+    },
+    "spearman_bh": {
+      "n": 12,
+      "md5": "c662b52b4aba28928ea79d24c24543ae",
+      "cols": ["Orthogroup", "Trait", "N", "States", "EffectSize", "P", "P_adj", "negLog10P"]
+    },
+    "ttest_bh": {
+      "n": 9,
+      "md5": "e78c04ffd0b4a24b1e784afacf0506f2",
+      "cols": ["Orthogroup", "Trait", "State1", "State2", "N1", "N2", "Mean1", "Mean2", "SD1", "SD2", "Difference", "Direction", "P", "P_adj", "negLog10P"]
+    },
+    "ttest_none": {
+      "n": 9,
+      "md5": "5152821539e31f4c1913a808da2bb730",
+      "cols": ["Orthogroup", "Trait", "State1", "State2", "N1", "N2", "Mean1", "Mean2", "SD1", "SD2", "Difference", "Direction", "P", "P_adj", "negLog10P"]
+    },
+    "spearman_head": [
+      {
+        "Orthogroup": "a1",
+        "Trait": "T1",
+        "N": 6,
+        "States": 4
+      },
+      {
+        "Orthogroup": "a1",
+        "Trait": "T2",
+        "N": 5,
+        "States": 4
+      },
+      {
+        "Orthogroup": "a1",
+        "Trait": "T3",
+        "N": 6,
+        "States": 4
+      },
+      {
+        "Orthogroup": "a2",
+        "Trait": "T1",
+        "N": 6,
+        "States": 3
+      }
+    ],
+    "ttest_head": [
+      {
+        "Orthogroup": "a3",
+        "Trait": "T1",
+        "State1": 0,
+        "State2": 1,
+        "N1": 3,
+        "N2": 3,
+        "Mean1": "5",
+        "Mean2": "2",
+        "P": "0.02131164113",
+        "P_adj": "0.06393492339"
+      },
+      {
+        "Orthogroup": "a3",
+        "Trait": "T2",
+        "State1": 0,
+        "State2": 1,
+        "N1": 2,
+        "N2": 3,
+        "Mean1": "8.5",
+        "Mean2": "11.16666667",
+        "P": "0.05663848377",
+        "P_adj": "0.1699154513"
+      },
+      {
+        "Orthogroup": "a3",
+        "Trait": "T3",
+        "State1": 0,
+        "State2": 1,
+        "N1": 3,
+        "N2": 3,
+        "Mean1": "2.5",
+        "Mean2": "-1",
+        "P": "0.01278048383",
+        "P_adj": "0.03834145148"
+      },
+      {
+        "Orthogroup": "a4",
+        "Trait": "T1",
+        "State1": 0,
+        "State2": 2,
+        "N1": 3,
+        "N2": 3,
+        "Mean1": "3",
+        "Mean2": "4",
+        "P": "0.5903318163",
+        "P_adj": "0.5903318163"
+      }
+    ],
+    "p_adjust_in": [0.01, 0.04, 0.03, 0.2, null, 0.005],
+    "p_adjust_bh": ["0.025", "0.05", "0.05", "0.2", "NA", "0.025"]
+  },
+  "plot": {
+    "data": {
+      "n": 51,
+      "md5": "77b42021f69eaf15fea594a26d9d3b0c",
+      "cols": ["Orthogroup", "Trait", "Genome", "State", "Value", "P_adj", "Facet"]
+    },
+    "labels": {
+      "n": 9,
+      "md5": "1768bf9131de3a6cfae102b57e13ccdc",
+      "cols": ["Facet", "P_adj", "Label", "y_max", "y_min", "y_position"]
+    }
+  },
+  "single": {
+    "table": {
+      "n": 6,
+      "md5": "d5b8f700149e17efe3c9210a85b9a3fa",
+      "cols": ["Genome", "CopyNumber", "T1", "T2"]
+    }
+  }
+}

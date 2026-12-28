@@ -1,0 +1,33 @@
+{
+  "ok": false,
+  "errors": ["交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致", "前几个差异：OG0000000/SpA 自算1 vs 官方3"],
+  "warnings": [],
+  "results_dir": "D:/syri/PanVariome_Python/tests/golden/og_fixtures/results_mismatch",
+  "n_og": 2,
+  "n_species": 3,
+  "species": ["SpA", "SpB", "SpC"],
+  "n_genes_assigned": 5,
+  "n_genes_unassigned": 0,
+  "per_species_genes": {
+    "SpA": 2,
+    "SpB": 2,
+    "SpC": 1
+  },
+  "hog": {
+    "file": null,
+    "level": null,
+    "reason": "没有 Phylogenetic_Hierarchical_Orthogroups 目录",
+    "used_for_tables": false,
+    "note": "HOG 为层级拆分结果，成员与 OG 不同；仅记录，不参与三张表"
+  },
+  "cross_check": {
+    "available": true,
+    "ok": false,
+    "n_cells": 6,
+    "n_mismatch": 1,
+    "missing_og": [],
+    "message": "交叉校验失败：1 / 6 个单元格与官方 GeneCount 不一致"
+  },
+  "params": null,
+  "generated_at": "2026-11-18 22:04:23"
+}

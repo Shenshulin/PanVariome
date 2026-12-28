@@ -1,0 +1,3 @@
+# Produced by syri_suite local engine (orthologr DIAMOND2 RBH)
+# species: SpA, SpB, SpC
+# clusters: 2

@@ -1,0 +1,2 @@
+genome	gene_id	ref_id	best_ref_id	rbh_class	in_set	pident	evalue	bitscore	qcov	qcovhsp	alig_length	n_ref_hits
+GA	g4	r2		forward_only	FALSE	30.1	0.001	25	40.5	20.2	60	1

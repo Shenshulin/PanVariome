@@ -1,0 +1,35 @@
+同源基因鉴定方法（可直接用于论文 Methods）
+
+参考基因家族：3 条已知蛋白序列（multi-FASTA）。
+每个输入基因组提供一份预测蛋白 FASTA（.faa / .pep），以 header 第一个字段为基因 ID。
+工具：orthologr 0.99.0 调用 DIAMOND2 2.1.9（blastp）。
+
+流程：对每个基因组 G 独立执行「正向全命中 + 反向唯一最佳命中」两步。
+  正向：参考蛋白集 R 为 query，G 的全蛋白集为 subject（E ≤ 1E-3，max-target-seqs = 10000，sensitivity = fast）。
+         保留 DIAMOND 报告的全部显著命中，不按 query 只取最佳；
+         因此一个参考成员可以对应 G 里任意多个基因（旁系同源、基因家族扩增、多拷贝）。
+  反向：仅以正向命中的候选基因为 query、R 为 subject，用 DIAMOND_BH 按候选基因取唯一最佳参考蛋白 r'。
+        「最佳」沿用 orthologr::filter_best_hits：e-value 最小；并列时比对长度最大；仍并列取第一条。
+  特异性由反向唯一最佳命中保证：正向宽松只扩大候选集，不会放宽最终的归属判定。
+  附加过滤：identity / query HSP coverage 下限默认 0（不启用），由用户按需设置。
+  本次设置：identity ≥ 30%，query HSP coverage ≥ 0%（0% = 不启用）。
+
+判定（一行 = 一个「基因 × 参考成员」关系）：
+  strict      ：反向最佳命中恰好是同一个参考蛋白（标准 reciprocal best hit, RBH）。
+  family      ：反向最佳命中落在参考家族内任一成员（允许家族内旁系同源互换）。
+  forward_only：反向没有显著命中，仅列作人工复核，不计入同源基因集。
+  本次计入命中集的口径：family（strict + family，默认）
+  注意：参考家族含多个旁系同源成员时，标准 RBH 会因「最佳命中落在另一成员」而漏检，
+        故默认采用家族级口径，并保留 strict 列供需要保守判定者使用。
+
+关系口径：允许同一基因归入多个参考成员（多对多）。仅对重复的 (基因, 参考成员) 对去重。
+  同一基因相对其反向最佳参考是 strict，相对家族内其它成员是 family，二者可同时出现在 hits.tsv。
+  因此 hits.tsv 行数 ≥ 唯一基因数；summary.tsv 的 n_hit 是唯一基因数、n_pair 是关系数；
+  matrix.tsv 各列可能重叠，各列之和 ≥ 该基因组实际鉴定出的基因数。
+输出：hits.tsv（逐关系证据）、summary.tsv（每基因组汇总）、matrix.tsv（参考成员 × 基因组计数）、
+      forward_only.tsv（单向命中）、hits/<genome>.faa 与 hits_all.faa（命中序列，按基因去重）、run_report.json。
+
+局限：输入必须是预测蛋白集；未做基因预测、未做多序列比对或系统树；
+      qcov / qcovhsp 是正向比对（参考蛋白为 query）的覆盖度。
+      正向放宽会纳入更多弱同源命中；需要保守集合时请改用「仅标准 RBH（strict）」判定口径，
+      或对 hits.tsv 按 identity / bit score 二次筛选后再进入下游分析。

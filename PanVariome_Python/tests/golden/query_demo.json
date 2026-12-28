@@ -1,0 +1,311 @@
+{
+  "generator": "R/query.R::gb_gene_query_multi + gb_sv_presence_matrix",
+  "generated_at": "2026-11-18 19:52:53",
+  "r_version": "4.6.0",
+  "db": {
+    "file": "gene_browser.db",
+    "size": 280739840,
+    "mtime": 1793443922.66413
+  },
+  "args": {
+    "genes": ["BnaC03G0029800ZS", "BnaC03G0009600ZS", "BnaC03G0001300ZS", "Bnascaffold0025G0017100ZS", "NOPE_GENE"],
+    "flank": 2000,
+    "types": null,
+    "len_min": null,
+    "len_max": null,
+    "pos_tol": 100,
+    "len_tol": 100
+  },
+  "samples": ["darmor", "EXpress617", "ganganF73", "HTR001", "laurentian", "no2127", "NY", "quinta", "shengli", "Tapi", "westar", "zheyou", "zs4", "ZS9", "ZY821"],
+  "genes": {
+    "BnaC03G0029800ZS": {
+      "ok": true,
+      "message": "",
+      "info": {
+        "n": 1,
+        "md5": "2b991b91f25ee2c45581c2ed8522201a",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "hits": {
+        "n": 25,
+        "md5": "d3a81aa7f1f54d23045a8e68a4a5ea69",
+        "cols": ["sample", "chr", "start", "end", "type", "class", "len", "id", "n_samples", "region"]
+      },
+      "summary": {
+        "n": 12,
+        "md5": "30dbbe6afae10d75ea0008d293e5ac44",
+        "cols": ["sample", "type", "n"]
+      },
+      "region_summary": {
+        "n": 3,
+        "md5": "8af954a3ca849a4606db96ff6c285b8b",
+        "cols": ["region", "n"]
+      }
+    },
+    "BnaC03G0009600ZS": {
+      "ok": true,
+      "message": "",
+      "info": {
+        "n": 1,
+        "md5": "ac59b07e81f2136ee23beb5a2bd62577",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "hits": {
+        "n": 22,
+        "md5": "ff79388ff2876b3dcc619b1dd69ac6d6",
+        "cols": ["sample", "chr", "start", "end", "type", "class", "len", "id", "n_samples", "region"]
+      },
+      "summary": {
+        "n": 7,
+        "md5": "44a478484750e4132ec8e00905511af5",
+        "cols": ["sample", "type", "n"]
+      },
+      "region_summary": {
+        "n": 3,
+        "md5": "665efbe02cdfee335e5d8ce764e425fd",
+        "cols": ["region", "n"]
+      }
+    },
+    "BnaC03G0001300ZS": {
+      "ok": true,
+      "message": "",
+      "info": {
+        "n": 1,
+        "md5": "3c6f49015604c70f39693fc15526c501",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "hits": {
+        "n": 21,
+        "md5": "6ccc74bfb1e9ad518f22266bfaad7c59",
+        "cols": ["sample", "chr", "start", "end", "type", "class", "len", "id", "n_samples", "region"]
+      },
+      "summary": {
+        "n": 7,
+        "md5": "b8e7183ac56edebb405e269d50d47fc1",
+        "cols": ["sample", "type", "n"]
+      },
+      "region_summary": {
+        "n": 3,
+        "md5": "e9929f5b5af177a912311ec7113fb164",
+        "cols": ["region", "n"]
+      }
+    },
+    "Bnascaffold0025G0017100ZS": {
+      "ok": true,
+      "message": "该窗口内没有命中任何 SV",
+      "info": {
+        "n": 1,
+        "md5": "3f476c4bb6bf80dc72e7a8f556793bf8",
+        "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+      },
+      "hits": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "summary": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "region_summary": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      }
+    },
+    "NOPE_GENE": {
+      "ok": false,
+      "message": "找不到基因：NOPE_GENE",
+      "info": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "hits": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "summary": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      },
+      "region_summary": {
+        "n": 0,
+        "md5": null,
+        "cols": []
+      }
+    }
+  },
+  "multi": {
+    "ok": true,
+    "n_genes": 5,
+    "n_found": 4,
+    "not_found": [
+      "NOPE_GENE"
+    ],
+    "message": "",
+    "genes": {
+      "n": 4,
+      "md5": "cc082eee055182a60f0aeb0a45d43fa7",
+      "cols": ["gene", "chr", "start", "end", "strand", "length", "n_cds", "n_utr5", "n_utr3"]
+    },
+    "hits": {
+      "n": 68,
+      "md5": "5caeeea6d7fe1f24a4cb10be81163cc4",
+      "cols": ["Gene", "sample", "chr", "start", "end", "type", "class", "len", "id", "n_samples", "region"]
+    },
+    "summary": {
+      "n": 26,
+      "md5": "f6424dfe14a283a7235938d2c91af7cd",
+      "cols": ["Gene", "sample", "type", "n"]
+    },
+    "region_summary": {
+      "n": 9,
+      "md5": "bf5c265c50e7e9a8b46c6c776eedbc59",
+      "cols": ["Gene", "region", "n"]
+    }
+  },
+  "matrix": {
+    "n_sv": 33,
+    "all_samples": ["darmor", "EXpress617", "ganganF73", "HTR001", "laurentian", "no2127", "NY", "quinta", "shengli", "Tapi", "westar", "zheyou", "zs4", "ZS9", "ZY821"],
+    "mat": {
+      "n": 65,
+      "md5": "765f8fae0359d801fd8942e11ac447fe",
+      "cols": ["Gene", "cl", "sample", "sv_ord", "label"]
+    },
+    "svs": {
+      "n": 33,
+      "md5": "4fdf5f8a2fc7185a79dc4dfc2f189b48",
+      "cols": ["Gene", "chr", "cl", "start", "end", "type", "sv_ord", "label"]
+    },
+    "wide": {
+      "n": 33,
+      "md5": "d96a00e725a8eedc82b803c7cfb08fb2",
+      "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+    },
+    "by_gene": {
+      "BnaC03G0001300ZS": {
+        "n": 14,
+        "md5": "bb1c0d8baedf02a65cbcc88c7a0539b9",
+        "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+      },
+      "BnaC03G0009600ZS": {
+        "n": 8,
+        "md5": "a9a8c9d52706771ea2dc4035f810f78e",
+        "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+      },
+      "BnaC03G0029800ZS": {
+        "n": 11,
+        "md5": "ecdc31b90880120f98d503c256d7790d",
+        "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+      }
+    }
+  },
+  "matrix_tol0": {
+    "n_sv": 36,
+    "all_samples": ["darmor", "EXpress617", "ganganF73", "HTR001", "laurentian", "no2127", "NY", "quinta", "shengli", "Tapi", "westar", "zheyou", "zs4", "ZS9", "ZY821"],
+    "mat": {
+      "n": 68,
+      "md5": "353d4f9e6690eb6189ba84b6c8b2dea3",
+      "cols": ["Gene", "cl", "sample", "sv_ord", "label"]
+    },
+    "svs": {
+      "n": 36,
+      "md5": "0fba588c4f6207628562d0c3dc1a11ba",
+      "cols": ["Gene", "chr", "cl", "start", "end", "type", "sv_ord", "label"]
+    },
+    "wide": {
+      "n": 36,
+      "md5": "45df813cb973e1c2ae528d308f6bf515",
+      "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+    },
+    "by_gene": {
+      "BnaC03G0001300ZS": {
+        "n": 16,
+        "md5": "d5c8711ae2e68cc03f7f55c781f92b31",
+        "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+      },
+      "BnaC03G0009600ZS": {
+        "n": 8,
+        "md5": "a9a8c9d52706771ea2dc4035f810f78e",
+        "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+      },
+      "BnaC03G0029800ZS": {
+        "n": 12,
+        "md5": "3889b26bf9f8463865d91ee59e84d2c4",
+        "cols": ["Gene", "SV", "EXpress617", "HTR001", "NY", "Tapi", "ZS9", "ZY821", "darmor", "ganganF73", "laurentian", "no2127", "quinta", "shengli", "westar", "zheyou", "zs4"]
+      }
+    }
+  },
+  "insdel": {
+    "gene": "BnaC03G0029800ZS",
+    "segments": {
+      "n": 34,
+      "md5": "c60e415603bc6d04a712e21bfe2f4458",
+      "cols": ["start", "end", "kind", "Gene"]
+    },
+    "len_min0": {
+      "events": {
+        "n": 21,
+        "md5": "4b500b5c07b9da128333593f5a188f41",
+        "cols": ["Gene", "chr", "sample", "type", "start", "end", "len", "region", "n_rec"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "7fa60fd606fab7f368dd7cec45390850",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "all_samples": [
+        "darmor",
+        "EXpress617",
+        "ganganF73",
+        "HTR001",
+        "laurentian",
+        "no2127",
+        "NY",
+        "quinta",
+        "shengli",
+        "Tapi",
+        "westar",
+        "zheyou",
+        "zs4",
+        "ZS9",
+        "ZY821"
+      ],
+      "n_all": 0
+    },
+    "len_min100": {
+      "events": {
+        "n": 3,
+        "md5": "75080fb5c2aee42dffaa1e68a2fbfd0f",
+        "cols": ["Gene", "chr", "sample", "type", "start", "end", "len", "region", "n_rec"]
+      },
+      "window": {
+        "n": 1,
+        "md5": "7fa60fd606fab7f368dd7cec45390850",
+        "cols": ["Gene", "chr", "gene_start", "gene_end", "strand", "win_start", "win_end"]
+      },
+      "all_samples": [
+        "darmor",
+        "EXpress617",
+        "ganganF73",
+        "HTR001",
+        "laurentian",
+        "no2127",
+        "NY",
+        "quinta",
+        "shengli",
+        "Tapi",
+        "westar",
+        "zheyou",
+        "zs4",
+        "ZS9",
+        "ZY821"
+      ],
+      "n_all": 0
+    }
+  }
+}

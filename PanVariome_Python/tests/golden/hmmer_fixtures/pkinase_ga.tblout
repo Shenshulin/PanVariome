@@ -1,0 +1,18 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+sp|P31749|AKT1_HUMAN -          Pkinase              PF00069.32   3.9e-83  267.9   0.0   5.2e-83  267.5   0.0   1.2   1   0   0   1   1   1   1 RAC-alpha serine/threonine-protein kinase OS=Homo sapiens OX=9606 GN=AKT1 PE=1 SV=2
+sp|Q9Y243|AKT3_HUMAN -          Pkinase              PF00069.32   4.9e-83  267.5   0.0   8.1e-83  266.8   0.0   1.3   1   0   0   1   1   1   1 RAC-gamma serine/threonine-protein kinase OS=Homo sapiens OX=9606 GN=AKT3 PE=1 SV=1
+sp|P00519|ABL1_HUMAN -          Pkinase              PF00069.32   3.5e-51  163.1   0.0   5.8e-51  162.4   0.0   1.3   1   0   0   1   1   1   1 Tyrosine-protein kinase ABL1 OS=Homo sapiens OX=9606 GN=ABL1 PE=1 SV=4
+sp|P12931|SRC_HUMAN  -          Pkinase              PF00069.32   2.2e-48  153.9   0.0   3.6e-48  153.3   0.0   1.3   1   0   0   1   1   1   1 Proto-oncogene tyrosine-protein kinase Src OS=Homo sapiens OX=9606 GN=SRC PE=1 SV=3
+sp|P00533|EGFR_HUMAN -          Pkinase              PF00069.32   5.3e-42  133.0   0.0   8.2e-42  132.4   0.0   1.2   1   0   0   1   1   1   1 Epidermal growth factor receptor OS=Homo sapiens OX=9606 GN=EGFR PE=1 SV=2
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      b2src/Pkinase.hmm
+# Target file:     b2src/all.fa
+# Option settings: D:\syri\tools\windows\hmmer\bin\hmmsearch.exe --tblout b2src/ga.tbl --domtblout b2src/ga.dom --notextw --cut_ga b2src/Pkinase.hmm b2src/all.fa 
+# Current dir:     [unknown]
+# Date:            Thu Nov 19 09:10:46 2026
+# [ok]

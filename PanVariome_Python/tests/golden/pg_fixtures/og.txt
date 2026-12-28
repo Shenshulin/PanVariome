@@ -1,0 +1,3 @@
+Orthogroup,gA,gB,gC,gD,Total
+OG1,3,2,1,1,7
+OG2,0,0,2,2,4

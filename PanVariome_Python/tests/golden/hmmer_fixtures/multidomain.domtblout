@@ -1,0 +1,18 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+sp1_hit2             -             66 TestFam              -             66   1.4e-55  173.6   0.0   1   1   1.2e-55   1.5e-55  173.5   0.0     1    65     1    65     1    66 0.99 -
+sp1_hit1             -             65 TestFam              -             66   2.6e-55  172.7   0.0   1   1   2.3e-55   2.9e-55  172.5   0.0     1    65     1    65     1    65 1.00 -
+sp1_noise1           -             66 TestFam              -             66   1.1e-54  170.6   2.0   1   2   1.3e-24   1.6e-24   74.0   0.1    37    66     1    30     1    30 0.98 -
+sp1_noise1           -             66 TestFam              -             66   1.1e-54  170.6   2.0   2   2   1.1e-32   1.4e-32   99.9   0.2    25    62    29    66    29    66 0.99 -
+sp1_partial          -             36 TestFam              -             66   5.9e-28   85.1   0.1   1   1     5e-28   6.3e-28   85.0   0.1     1    36     1    36     1    36 0.99 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      D:\syri\_pvtest\hmmer_test\family.hmm
+# Target file:     D:\syri\_pvtest\hmmer_test\proteome.faa
+# Option settings: D:\syri\_pvtest\hmmer_build\hmmer-3.4\src\hmmsearch.exe --domtblout D:\syri\_pvtest\hmmer_test\hits.domtblout --notextw --cpu 2 D:\syri\_pvtest\hmmer_test\family.hmm D:\syri\_pvtest\hmmer_test\proteome.faa 
+# Current dir:     [unknown]
+# Date:            Sat Nov  7 03:14:12 2026
+# [ok]

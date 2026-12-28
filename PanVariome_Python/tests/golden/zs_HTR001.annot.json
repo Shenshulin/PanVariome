@@ -1,0 +1,39 @@
+{
+  "generator": "R/syri_gff.R::syri_annotate_sv",
+  "generated_at": "2026-11-18 16:16:58",
+  "r_version": "4.6.0",
+  "source_file": "zs_HTR001syri.out",
+  "source_size": 280579409,
+  "source_mtime": 1784531013.23382,
+  "gff_file": "Bna_ZS11.gff3",
+  "upstream": 2000,
+  "n_rows": 3144085,
+  "n_dropped": 6509,
+  "region_counts": [
+    {
+      "Region": "CDS",
+      "N": 293224
+    },
+    {
+      "Region": "5'UTR",
+      "N": 17771
+    },
+    {
+      "Region": "3'UTR",
+      "N": 20310
+    },
+    {
+      "Region": "内含子",
+      "N": 446276
+    },
+    {
+      "Region": "启动子",
+      "N": 550964
+    },
+    {
+      "Region": "基因间",
+      "N": 1815540
+    }
+  ],
+  "md5": "8834739c0eddce210ca7cc88f3963e7e"
+}

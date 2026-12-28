@@ -1,0 +1,9 @@
+Species	Gene_ID	Transcript_ID	Protein_ID	Reference_ID	Method	Identity	Alignment_Length	Query_Coverage	Subject_Coverage	E_value	Bit_Score	Homology_Class	Pfam_ID	Domain_Start	Domain_End	Domain_Evalue	Domain_Coverage	Evidence_Level	Significant
+HsA			sp|P00519|ABL1_HUMAN	Pkinase	pfam_hmm		248	97.71	21.95	2.6e-51	163.1	candidate	PF00069.32	244	491	4.4e-51	97.71	high_confidence	True
+HsA			sp|P12931|SRC_HUMAN	Pkinase	pfam_hmm		243	96.56	45.34	1.7e-48	153.9	candidate	PF00069.32	273	515	2.7e-48	96.56	high_confidence	True
+HsA			sp|P00533|EGFR_HUMAN	Pkinase	pfam_hmm		253	97.71	20.91	4e-42	133.0	candidate	PF00069.32	712	964	6.1e-42	97.71	high_confidence	True
+HsB			sp|P31749|AKT1_HUMAN	Pkinase	pfam_hmm		259	100.0	53.96	3.9e-83	267.9	candidate	PF00069.32	150	408	5.2e-83	100.0	high_confidence	True
+HsB			sp|Q9Y243|AKT3_HUMAN	Pkinase	pfam_hmm		256	99.24	53.44	4.9e-83	267.5	candidate	PF00069.32	150	405	8.1e-83	99.24	high_confidence	True
+HsB			sp|P00519|ABL1_HUMAN	Pkinase	pfam_hmm		248	97.71	21.95	3.5e-51	163.1	candidate	PF00069.32	244	491	5.8e-51	97.71	high_confidence	True
+HsB			sp|P12931|SRC_HUMAN	Pkinase	pfam_hmm		243	96.56	45.34	2.2e-48	153.9	candidate	PF00069.32	273	515	3.6e-48	96.56	high_confidence	True
+HsB			sp|P00533|EGFR_HUMAN	Pkinase	pfam_hmm		253	97.71	20.91	5.3e-42	133.0	candidate	PF00069.32	712	964	8.2e-42	97.71	high_confidence	True

@@ -1,0 +1,8 @@
+{
+  "engine": "orthologr",
+  "n_genomes": 2,
+  "genomes": [
+    "GA",
+    "GB"
+  ]
+}

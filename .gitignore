@@ -1,6 +1,8 @@
 # =============================================================================
-#  仓库根：D:\syri —— PanVariome 在线版（R Shiny 应用直接位于仓库根）
-#  其余目录（PanVariome_Python / syri_out / data_test / pathway …）一律不入库。
+#  仓库根：D:\syri —— PanVariome
+#    · 在线版（R Shiny 应用直接位于仓库根）
+#    · Python 本地版（PanVariome_Python/，Flet 桌面版，仅源码与文档入库）
+#  其余目录（syri_out / data_test / pathway …）一律不入库。
 #
 #  采用「先全忽略、再逐项放行」的白名单写法：这样以后在 D:\syri 下新建任何
 #  目录都不会被意外提交，也不会让 git status 去遍历 14GB 的数据目录。
@@ -19,6 +21,19 @@
 !/scripts/
 !/tests/
 !/www/
+
+# ---- Python 本地版：只放行源码与文档，排除 release/build/external_tools 等大产物 ----
+!/PanVariome_Python/
+/PanVariome_Python/*
+!/PanVariome_Python/README.md
+!/PanVariome_Python/CHANGELOG.md
+!/PanVariome_Python/pyproject.toml
+!/PanVariome_Python/PanVariomeFlet.spec
+!/PanVariome_Python/flet_entry.py
+!/PanVariome_Python/src/
+!/PanVariome_Python/tests/
+!/PanVariome_Python/scripts/
+!/PanVariome_Python/docs/
 
 # ---- 大目录：数据库、构建产物、第三方二进制、运行日志 ----
 # db/ 里是建好的 SQLite 索引（139MB ~ 9GB），远超 GitHub 单文件 100MB 上限
@@ -51,6 +66,7 @@
 **/.Rproj.user/
 **/__pycache__/
 **/*.pyc
+**/*.egg-info/
 **/.DS_Store
 **/Thumbs.db
 **/~$*

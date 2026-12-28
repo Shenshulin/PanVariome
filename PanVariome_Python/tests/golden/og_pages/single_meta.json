@@ -1,0 +1,23 @@
+[
+  {
+    "og": "OG0000000",
+    "trait": "OC",
+    "file": "single_OG0000000_OC.csv",
+    "method": "Welch t-test",
+    "p": 0.614151197109119
+  },
+  {
+    "og": "OG0000009",
+    "trait": "PC",
+    "file": "single_OG0000009_PC.csv",
+    "method": "Spearman",
+    "p": 0.0062674990994515
+  },
+  {
+    "og": "OG0000202",
+    "trait": "C18:0",
+    "file": "single_OG0000202_C18_0.csv",
+    "method": "Welch t-test",
+    "p": 0.955757553481673
+  }
+]

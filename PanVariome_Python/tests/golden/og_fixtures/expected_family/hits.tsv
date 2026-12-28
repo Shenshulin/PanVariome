@@ -1,0 +1,9 @@
+genome	gene_id	ref_id	best_ref_id	rbh_class	in_set	pident	evalue	bitscore	qcov	qcovhsp	alig_length	n_ref_hits
+GA	g1	r1	r1	strict	TRUE	90.4	1e-30	210.4	95.5	80.3	120	1
+GA	g2	r1	r2	family	TRUE	50.2	1e-05	55.2	60.4	40.1	90	2
+GA	g2	r2	r2	strict	TRUE	70.6	1e-12	150.2	80.2	60.7	110	2
+GA	g3	r3	r1	family	TRUE	95	1e-50	321	99	90.9	200	1
+GA	g4	r2		forward_only	FALSE	30.1	0.001	25	40.5	20.2	60	1
+GB	g1	r1	r1	strict	TRUE	90.4	1e-30	210.4	95.5	80.3	120	1
+GB	g2	r1	r2	family	TRUE	50.2	1e-05	55.2	60.4	40.1	90	2
+GB	g2	r2	r2	strict	TRUE	70.6	1e-12	150.2	80.2	60.7	110	2

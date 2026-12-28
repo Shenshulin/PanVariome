@@ -1,0 +1,10 @@
+FASTA: D:\syri\Bna_westar.b1_proteins.fasta
+Total records: 172
+First sequence ID: westar_ONTA01g0005010.1
+First header: >westar_ONTA01g0005010.1
+First sequence length: 451
+Character set (sorted): ACDEFGHIKLMNPQRSTVWXY
+Special amino acid chars present: X
+Illegal chars present: (none)
+First 100 aa: MEENRVRLICKRTVVSTKPVEQGRLYRFSVFDHVMEPNHIRFVYYYQSSKTREPERSQRSXENHXRILSIVIQLXPGDWLRKLMVRKRTGGRXRATTLGX
+Last 50 aa: XCFLHRLGRDQXAEWLWSVFLKEKWSRFXRMSFFKAFPLFYFGNYKTKNI

@@ -1,0 +1,152 @@
+{
+  "generator": "R/syri_gff.R::syri_gene_sv_overlap",
+  "r_version": "4.6.0",
+  "upstream": 2000,
+  "n_found": 5,
+  "n_missing": 1,
+  "missing": "G_MISSING",
+  "summary_cols": ["Gene", "Chr", "Start", "End", "Strand", "n_SV", "n_gene_body", "n_promoter"],
+  "detail_cols": ["Gene", "Kind", "Sample", "ID", "Type", "ChrA", "StartA", "EndA", "Len"],
+  "summary": [
+    {
+      "Gene": "G1",
+      "Chr": "chr1",
+      "Start": 5000,
+      "End": 9000,
+      "Strand": "+",
+      "n_SV": 4,
+      "n_gene_body": 3,
+      "n_promoter": 2
+    },
+    {
+      "Gene": "G2",
+      "Chr": "chr1",
+      "Start": 20000,
+      "End": 25000,
+      "Strand": "-",
+      "n_SV": 2,
+      "n_gene_body": 1,
+      "n_promoter": 1
+    },
+    {
+      "Gene": "G4",
+      "Chr": "chr2",
+      "Start": 10000,
+      "End": 12000,
+      "Strand": ".",
+      "n_SV": 1,
+      "n_gene_body": 1,
+      "n_promoter": 0
+    },
+    {
+      "Gene": "G5",
+      "Chr": "chr1",
+      "Start": 30000,
+      "End": 32000,
+      "Strand": "+",
+      "n_SV": 1,
+      "n_gene_body": 0,
+      "n_promoter": 1
+    },
+    {
+      "Gene": "G3",
+      "Chr": "chr1",
+      "Start": 1,
+      "End": 3000,
+      "Strand": "+",
+      "n_SV": 0,
+      "n_gene_body": 0,
+      "n_promoter": 0
+    }
+  ],
+  "detail": [
+    {
+      "Gene": "G1",
+      "Kind": "Promoter",
+      "Sample": "S1",
+      "ID": "V2",
+      "Type": "INS",
+      "ChrA": "chr1",
+      "StartA": 3500,
+      "EndA": 3600,
+      "Len": 100
+    },
+    {
+      "Gene": "G1",
+      "Kind": "Gene body + Promoter",
+      "Sample": "S1",
+      "ID": "V3",
+      "Type": "INV",
+      "ChrA": "chr1",
+      "StartA": 4800,
+      "EndA": 5200,
+      "Len": 400
+    },
+    {
+      "Gene": "G1",
+      "Kind": "Gene body",
+      "Sample": "S1",
+      "ID": "V1",
+      "Type": "DEL",
+      "ChrA": "chr1",
+      "StartA": 6000,
+      "EndA": 6500,
+      "Len": 500
+    },
+    {
+      "Gene": "G1",
+      "Kind": "Gene body",
+      "Sample": "S2",
+      "ID": "V6",
+      "Type": "DEL",
+      "ChrA": "chr1",
+      "StartA": 7000,
+      "EndA": 7500,
+      "Len": 500
+    },
+    {
+      "Gene": "G2",
+      "Kind": "Gene body",
+      "Sample": "S2",
+      "ID": "V5",
+      "Type": "DEL",
+      "ChrA": "chr1",
+      "StartA": 21000,
+      "EndA": 21500,
+      "Len": 500
+    },
+    {
+      "Gene": "G2",
+      "Kind": "Promoter",
+      "Sample": "S2",
+      "ID": "V4",
+      "Type": "DEL",
+      "ChrA": "chr1",
+      "StartA": 25500,
+      "EndA": 26000,
+      "Len": 500
+    },
+    {
+      "Gene": "G4",
+      "Kind": "Gene body",
+      "Sample": "S1",
+      "ID": "V7",
+      "Type": "DEL",
+      "ChrA": "chr2",
+      "StartA": 11000,
+      "EndA": 11500,
+      "Len": 500
+    },
+    {
+      "Gene": "G5",
+      "Kind": "Promoter",
+      "Sample": "S1",
+      "ID": "V8",
+      "Type": "DEL",
+      "ChrA": "chr1",
+      "StartA": 29000,
+      "EndA": 29500,
+      "Len": 500
+    }
+  ]
+}

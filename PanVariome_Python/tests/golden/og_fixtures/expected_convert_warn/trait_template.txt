@@ -1,0 +1,2 @@
+ID	SpA	SpB	SpC
+Trait1	NA	NA	NA

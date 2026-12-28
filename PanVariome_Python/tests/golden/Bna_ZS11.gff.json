@@ -1,0 +1,49 @@
+{
+  "generator": "R/syri_gff.R::syri_read_gff",
+  "generated_at": "2026-11-18 16:09:17",
+  "r_version": "4.6.0",
+  "source_file": "Bna_ZS11.gff3",
+  "source_size": 125560165,
+  "source_mtime": 1578126994,
+  "n_rows": 1326351,
+  "n_genes": 100919,
+  "n_cds": 526075,
+  "n_utr5": 29204,
+  "n_utr3": 26304,
+  "n_chr": 884,
+  "has_generic_utr": false,
+  "n_promoter": 100915,
+  "counts": [
+    {
+      "type": "exon",
+      "N": 536616
+    },
+    {
+      "type": "CDS",
+      "N": 526075
+    },
+    {
+      "type": "mRNA",
+      "N": 107233
+    },
+    {
+      "type": "gene",
+      "N": 100919
+    },
+    {
+      "type": "five_prime_UTR",
+      "N": 29204
+    },
+    {
+      "type": "three_prime_UTR",
+      "N": 26304
+    }
+  ],
+  "md5": {
+    "genes": "60f7d48271cd68a02d28e767e1bf4115",
+    "cds": "124f818e0a2bd0a6e8c842cc1889c0eb",
+    "utr5": "1107c24a729a699dce8402f1e9da1bce",
+    "utr3": "b752951a7e55082a6a9c6e294ac30839",
+    "promoter": "181582f8d0a8d01821e4de16e19b96eb"
+  }
+}

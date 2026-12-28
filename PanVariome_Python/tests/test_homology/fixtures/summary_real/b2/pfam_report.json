@@ -1,0 +1,234 @@
+{
+  "module": "homology.family_pfam",
+  "version": "0.6.0a3",
+  "mode": "pfam",
+  "method": "pfam_hmm",
+  "family_name": "PkinaseDemo",
+  "elapsed_seconds": 0.29,
+  "inputs": {
+    "models": [
+      {
+        "file": "tests\\golden\\hmmer_fixtures\\Pkinase.hmm",
+        "models": [
+          {
+            "name": "Pkinase",
+            "accession": "PF00069.32",
+            "length": 262,
+            "has_ga": true,
+            "ga": [
+              31.7,
+              31.7
+            ]
+          }
+        ],
+        "cut_ga": true
+      }
+    ],
+    "targets": [
+      {
+        "species": "HsA",
+        "path": ".tmp_demo\\b2\\spA.faa",
+        "mapping": ""
+      },
+      {
+        "species": "HsB",
+        "path": "tests\\golden\\hmmer_fixtures\\pkinase_proteome.faa",
+        "mapping": ""
+      }
+    ]
+  },
+  "ga": {
+    "policy": "auto",
+    "applied_files": [
+      "tests\\golden\\hmmer_fixtures\\Pkinase.hmm"
+    ],
+    "n_models_with_ga": 1,
+    "n_models": 1
+  },
+  "params": {
+    "report_evalue": 10.0,
+    "report_dom_evalue": 10.0,
+    "threads": 2,
+    "timeout": 3600.0,
+    "ga_policy": "auto"
+  },
+  "thresholds": {
+    "family_name": "PkinaseDemo",
+    "gate": {
+      "full_evalue": {
+        "value": 1e-05,
+        "kind": "序列级 E-value 上限"
+      },
+      "dom_evalue": {
+        "value": 1e-05,
+        "kind": "domain i-Evalue 上限"
+      },
+      "partial_dom_evalue": {
+        "value": 1e-05,
+        "kind": "partial_domain 的 domain 显著性"
+      },
+      "min_bit_score": {
+        "value": null,
+        "enabled": false,
+        "kind": "序列级 bit score 下限"
+      },
+      "min_dom_bit_score": {
+        "value": null,
+        "enabled": false,
+        "kind": "domain bit score 下限"
+      }
+    },
+    "coverage": {
+      "min_hmm_coverage": {
+        "value": 0.7,
+        "kind": "HMM 覆盖度（domain 并集 / 模型长度）"
+      },
+      "min_protein_coverage": {
+        "value": 0.0,
+        "enabled": false,
+        "kind": "蛋白覆盖度（domain 并集 / 蛋白长度）"
+      }
+    },
+    "hmmer_report": {
+      "report_evalue": 10.0,
+      "report_dom_evalue": 10.0,
+      "note": "故意放宽，用于保留 low_confidence 供人工判读"
+    },
+    "ga_policy": "auto",
+    "threads": 2,
+    "timeout": 3600.0
+  },
+  "totals": {
+    "n_models": 1,
+    "n_models_with_ga": 1,
+    "n_model_files": 1,
+    "n_species": 2,
+    "n_seq_hits": 8,
+    "n_dom_hits": 8,
+    "n_members": 8,
+    "n_unique_proteins": 5,
+    "n_high_confidence": 8,
+    "n_partial_domain": 0,
+    "n_low_confidence": 0
+  },
+  "per_search": [
+    {
+      "model_file": "tests\\golden\\hmmer_fixtures\\Pkinase.hmm",
+      "models": "Pkinase",
+      "species": "HsA",
+      "n_seq_hits": 3,
+      "n_domain_hits": 3,
+      "n_high_confidence": 3,
+      "n_partial_domain": 0,
+      "n_low_confidence": 0,
+      "ga_applied": true,
+      "seconds": 0.057,
+      "hmmer": {
+        "model": "tests\\golden\\hmmer_fixtures\\Pkinase.hmm",
+        "target": ".tmp_demo\\b2\\spA.faa",
+        "tblout": ".tmp_demo\\b2cli\\work\\hmm\\Pkinase__HsA.tblout",
+        "domtblout": ".tmp_demo\\b2cli\\work\\hmm\\Pkinase__HsA.domtblout",
+        "n_seq_hits": 3,
+        "n_dom_hits": 3,
+        "ga_applied": true,
+        "seconds": 0.057,
+        "returncode": 0,
+        "log": ".tmp_demo\\b2cli\\work\\logs\\hmmsearch_Pkinase__HsA.log",
+        "params": {
+          "program": "hmmsearch",
+          "cut_ga": true,
+          "evalue": null,
+          "dom_evalue": null,
+          "cpu": 2,
+          "notextw": true,
+          "noali": true
+        }
+      }
+    },
+    {
+      "model_file": "tests\\golden\\hmmer_fixtures\\Pkinase.hmm",
+      "models": "Pkinase",
+      "species": "HsB",
+      "n_seq_hits": 5,
+      "n_domain_hits": 5,
+      "n_high_confidence": 5,
+      "n_partial_domain": 0,
+      "n_low_confidence": 0,
+      "ga_applied": true,
+      "seconds": 0.056,
+      "hmmer": {
+        "model": "tests\\golden\\hmmer_fixtures\\Pkinase.hmm",
+        "target": "tests\\golden\\hmmer_fixtures\\pkinase_proteome.faa",
+        "tblout": ".tmp_demo\\b2cli\\work\\hmm\\Pkinase__HsB.tblout",
+        "domtblout": ".tmp_demo\\b2cli\\work\\hmm\\Pkinase__HsB.domtblout",
+        "n_seq_hits": 5,
+        "n_dom_hits": 5,
+        "ga_applied": true,
+        "seconds": 0.056,
+        "returncode": 0,
+        "log": ".tmp_demo\\b2cli\\work\\logs\\hmmsearch_Pkinase__HsB.log",
+        "params": {
+          "program": "hmmsearch",
+          "cut_ga": true,
+          "evalue": null,
+          "dom_evalue": null,
+          "cpu": 2,
+          "notextw": true,
+          "noali": true
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "Species": "HsA",
+      "Family": "PkinaseDemo",
+      "Model": "Pkinase",
+      "Pfam_ID": "PF00069.32",
+      "N_Members": 3,
+      "N_Unique_Proteins": 3,
+      "N_High_Confidence": 3,
+      "N_Partial_Domain": 0,
+      "N_Low_Confidence": 0,
+      "Mean_HMM_Coverage": 97.33,
+      "Mean_Protein_Coverage": 29.4,
+      "Mean_Bit_Score": 150.0
+    },
+    {
+      "Species": "HsB",
+      "Family": "PkinaseDemo",
+      "Model": "Pkinase",
+      "Pfam_ID": "PF00069.32",
+      "N_Members": 5,
+      "N_Unique_Proteins": 5,
+      "N_High_Confidence": 5,
+      "N_Partial_Domain": 0,
+      "N_Low_Confidence": 0,
+      "Mean_HMM_Coverage": 98.24,
+      "Mean_Protein_Coverage": 39.12,
+      "Mean_Bit_Score": 197.08
+    }
+  ],
+  "tools": {
+    "hmmsearch": "3.4 (Aug 2023)"
+  },
+  "warnings": [
+    "合并 FASTA 中有 3 个 ID 在多物种里重复，按物种取序列请用 by_species/ 下的文件。"
+  ],
+  "notes": [
+    "1 个模型文件按 GA 阈值筛选（hmmsearch --cut_ga），显著性由模型自带的 gathering threshold 裁决，本程序的 E-value 阈值不参与显著性判定，只记录在参数里供复现。",
+    "`Identity` 列为空是刻意的：profile HMM 没有序列 identity，拿 coverage 顶替会让下游误以为两者可比。`Method` 恒为 pfam_hmm，与 B1 的 blastp_family 不可混算。",
+    "证据等级（Evidence_Level）描述的是**结构域证据强度**，不等于家族成员资格，更不等于功能已验证。"
+  ],
+  "outputs": {
+    "members": "family_members.tsv",
+    "domains": "domain_annotation.tsv",
+    "fasta": "family_members.fasta",
+    "summary": "family_summary.tsv",
+    "report_json": "pfam_report.json",
+    "report_html": "pfam_report.html"
+  },
+  "model_accessions": {
+    "Pkinase": "PF00069.32"
+  }
+}

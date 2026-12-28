@@ -1,0 +1,13 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      D:\syri\_pvtest\hmmer_test\family.hmm
+# Target file:     D:\syri\_pvtest\hmmer_test\negative.faa
+# Option settings: D:\syri\_pvtest\hmmer_build\hmmer-3.4\src\hmmsearch.exe --domtblout D:\syri\_pvtest\hmmer_test\no_hits.domtblout --notextw D:\syri\_pvtest\hmmer_test\family.hmm D:\syri\_pvtest\hmmer_test\negative.faa 
+# Current dir:     [unknown]
+# Date:            Sat Nov  7 03:14:12 2026
+# [ok]

@@ -1,0 +1,4647 @@
+{
+  "generator": "R/gb_plot.R + R/syri_plot.R + R/gb_util.R",
+  "generated_at": "2026-11-18 20:45:34",
+  "r_version": "4.6.0",
+  "locale": {
+    "ctype": "en_US.UTF-8",
+    "collate": "en_US.UTF-8"
+  },
+  "db": {
+    "file": "gene_browser.db",
+    "size": 280739840,
+    "mtime": 1793443922.66413
+  },
+  "args": {
+    "genes": ["BnaC03G0029800ZS", "BnaC03G0009600ZS", "BnaC03G0001300ZS"],
+    "flank": 2000
+  },
+  "fmt_num": {
+    "input": [
+      0,
+      1,
+      5,
+      999,
+      1000,
+      -5,
+      1234.5,
+      12345.678,
+      1234567.891,
+      12345678.9,
+      1000000000,
+      0.5,
+      0.0001234,
+      3.14159,
+      8080,
+      1000000
+    ],
+    "out": [
+      "0",
+      "1",
+      "5",
+      "999",
+      "1,000",
+      "-5",
+      "1,234.5",
+      "12,345.68",
+      "1,234,568",
+      "12,345,679",
+      "1,000,000,000",
+      "0.5",
+      "0.0001234",
+      "3.14159",
+      "8,080",
+      "1,000,000"
+    ]
+  },
+  "nice_len": {
+    "input": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      9,
+      10,
+      25,
+      70,
+      100,
+      1370,
+      4999,
+      0.7,
+      0.03,
+      123456789
+    ],
+    "out": [
+      1,
+      1,
+      2,
+      2,
+      5,
+      5,
+      10,
+      20,
+      50,
+      100,
+      1000,
+      2000,
+      0.5,
+      0.02,
+      100000000
+    ]
+  },
+  "pick_labels": [
+    {
+      "cx": [
+        0,
+        10,
+        20
+      ],
+      "w": [
+        4,
+        4,
+        4
+      ],
+      "prio": [
+        1,
+        2,
+        3
+      ],
+      "keep": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "cx": [
+        100,
+        101,
+        102
+      ],
+      "w": [
+        30,
+        30,
+        30
+      ],
+      "prio": [
+        5,
+        1,
+        9
+      ],
+      "keep": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "cx": [
+        0,
+        15,
+        30,
+        45,
+        60
+      ],
+      "w": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "prio": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "keep": [
+        true,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "cx": [
+        50,
+        50,
+        50
+      ],
+      "w": [
+        10,
+        20,
+        30
+      ],
+      "prio": [
+        3,
+        3,
+        3
+      ],
+      "keep": [
+        true,
+        false,
+        false
+      ]
+    }
+  ],
+  "facet_height": {
+    "n": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "out": [
+      320,
+      430,
+      600,
+      770,
+      940,
+      1110,
+      1280,
+      1450,
+      1620,
+      1790,
+      1960,
+      2130,
+      2300,
+      2400,
+      2400,
+      2400,
+      2400,
+      2400,
+      2400,
+      2400
+    ]
+  },
+  "facet_pick": [
+    {
+      "genes": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "n_all": 5,
+      "n_show": 5,
+      "dropped": 0,
+      "budget_hit": false
+    },
+    {
+      "genes": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "n_all": 5,
+      "n_show": 3,
+      "dropped": 2,
+      "budget_hit": false
+    },
+    {
+      "genes": [
+        "g1"
+      ],
+      "n_all": 5,
+      "n_show": 1,
+      "dropped": 4,
+      "budget_hit": true
+    },
+    {
+      "genes": [
+        "g1",
+        "g2",
+        "g3",
+        "g4",
+        "g5"
+      ],
+      "n_all": 5,
+      "n_show": 5,
+      "dropped": 0,
+      "budget_hit": false
+    },
+    {
+      "genes": [
+        "a",
+        "b"
+      ],
+      "n_all": 2,
+      "n_show": 2,
+      "dropped": 0,
+      "budget_hit": false
+    }
+  ],
+  "chr_levels": {
+    "input": [
+      "scaffoldC01",
+      "scaffoldA01",
+      "(B侧未比对)",
+      "scaffoldA02",
+      "scaffoldC01"
+    ],
+    "out": [
+      "scaffoldA01",
+      "scaffoldA02",
+      "scaffoldC01",
+      "(B侧未比对)"
+    ]
+  },
+  "sample_order": {
+    "counts": {
+      "EXpress617": 61027,
+      "HTR001": 46968,
+      "NY": 69379,
+      "Tapi": 65187,
+      "ZS9": 59220,
+      "ZY821": 48870,
+      "darmor": 57218,
+      "ganganF73": 52739,
+      "laurentian": 63777,
+      "no2127": 100344,
+      "quinta": 65585,
+      "shengli": 58543,
+      "westar": 37982,
+      "zheyou": 49724,
+      "zs4": 66278
+    },
+    "out": [
+      "no2127",
+      "NY",
+      "zs4",
+      "quinta",
+      "Tapi",
+      "laurentian",
+      "EXpress617",
+      "ZS9",
+      "shengli",
+      "darmor",
+      "ganganF73",
+      "zheyou",
+      "ZY821",
+      "HTR001",
+      "westar"
+    ]
+  },
+  "density": {
+    "data": [
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 365.076625198098,
+        "Dens": 0.000730012986112014
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 396.223438917529,
+        "Dens": 0.00688845666338579
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 430.027568767091,
+        "Dens": 0.0386572944270741
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 466.715725866551,
+        "Dens": 0.138180092888139
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 506.533963382049,
+        "Dens": 0.349049676138963
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 549.749326708761,
+        "Dens": 0.675591786968324
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 596.651644440249,
+        "Dens": 0.999381999094357
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 647.555472135842,
+        "Dens": 1.11321931662103
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 702.802201922141,
+        "Dens": 1.00937939407012
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 762.762352076911,
+        "Dens": 0.881680121808402
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 827.83805195072,
+        "Dens": 0.862708425454095
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 898.465738891713,
+        "Dens": 0.978424315278677
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 975.119085260757,
+        "Dens": 1.14730528748233
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1058.31217516729,
+        "Dens": 1.22555243793096
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1148.60295223102,
+        "Dens": 1.23457543101371
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1246.59696149227,
+        "Dens": 1.31992339448193
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1352.95141056646,
+        "Dens": 1.4485323411727
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1468.37957727938,
+        "Dens": 1.48116857824621
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1593.65559334346,
+        "Dens": 1.40927729825391
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1729.61963615738,
+        "Dens": 1.30832431997642
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 1877.18356354833,
+        "Dens": 1.26058431098578
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 2037.33702924691,
+        "Dens": 1.31132512770692
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 2211.15412010892,
+        "Dens": 1.37453059488088
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 2399.8005595971,
+        "Dens": 1.33486896422855
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 2604.54152583398,
+        "Dens": 1.25122931735601
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 2826.75013665823,
+        "Dens": 1.17318510494057
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 3067.9166585907,
+        "Dens": 1.04323253127641
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 3329.65850147098,
+        "Dens": 0.838263536985217
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 3613.7310657946,
+        "Dens": 0.554121066712603
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 3922.03951549978,
+        "Dens": 0.261050162928353
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 4256.65155515922,
+        "Dens": 0.0783214976935374
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "DEL",
+        "Len": 4619.8112972685,
+        "Dens": 0.0140408657409208
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 368.396569489815,
+        "Dens": 0.000881239017224961
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 398.639217311071,
+        "Dens": 0.00823896891212451
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 431.364564003565,
+        "Dens": 0.0458654103812549
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 466.776420877792,
+        "Dens": 0.161115452120135
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 505.095330653264,
+        "Dens": 0.394062016398199
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 546.559940984088,
+        "Dens": 0.739022759311923
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 591.428490740888,
+        "Dens": 1.07482126388365
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 639.980418305535,
+        "Dens": 1.16735184933345
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 692.518101895038,
+        "Dens": 0.989884087041962
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 749.368742753233,
+        "Dens": 0.793090773412369
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 810.886402938639,
+        "Dens": 0.750166335148976
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 877.454210399713,
+        "Dens": 0.88683194289173
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 949.486745070562,
+        "Dens": 1.14674143131261
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1027.43262084754,
+        "Dens": 1.34073108977638
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1111.77727952717,
+        "Dens": 1.36961233113564
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1203.04601410572,
+        "Dens": 1.40671687181193
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1301.80724026955,
+        "Dens": 1.52942605055777
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1408.67603645068,
+        "Dens": 1.56551398563128
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1524.31797449484,
+        "Dens": 1.44254690861012
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1649.45326479925,
+        "Dens": 1.28764523288091
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1784.8612417357,
+        "Dens": 1.22486986735278
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 1931.38521729383,
+        "Dens": 1.28266529682618
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 2089.93773317281,
+        "Dens": 1.40399819877053
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 2261.50624403118,
+        "Dens": 1.45735806671049
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 2447.15926728958,
+        "Dens": 1.38565925301829
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 2648.05303778711,
+        "Dens": 1.28492535464832
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 2865.43870873597,
+        "Dens": 1.16985324125504
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 3100.67014382156,
+        "Dens": 0.940624553900243
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 3355.21234897657,
+        "Dens": 0.589631686336357
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 3630.65059634177,
+        "Dens": 0.258347523800284
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 3928.70029723681,
+        "Dens": 0.0726624176521491
+      },
+      {
+        "Sample": "EXpress617",
+        "Type": "INS",
+        "Len": 4251.21768562927,
+        "Dens": 0.012401305834523
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 329.084381303745,
+        "Dens": 0.000527018983935362
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 366.429648875172,
+        "Dens": 0.00500328682360515
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 408.012945016828,
+        "Dens": 0.0295659849104817
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 454.315211152622,
+        "Dens": 0.114655476133879
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 505.871967067463,
+        "Dens": 0.304938669839995
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 563.279504587698,
+        "Dens": 0.565520399736064
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 627.201784134937,
+        "Dens": 0.742258553913787
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 698.378113916981,
+        "Dens": 0.748717788137187
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 777.631700571356,
+        "Dens": 0.705453873220363
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 865.879170155931,
+        "Dens": 0.739012211062253
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 964.141169603882,
+        "Dens": 0.833667206378811
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 1073.55417125664,
+        "Dens": 0.925713017175338
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 1195.38361700295,
+        "Dens": 1.00434852572951
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 1331.03855404558,
+        "Dens": 1.0573292153305
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 1482.08793156933,
+        "Dens": 1.04478300159608
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 1650.27874679295,
+        "Dens": 0.990649359091938
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 1837.5562502778,
+        "Dens": 0.952146549437063
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 2046.08644418217,
+        "Dens": 0.93869934477086
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 2278.28113367041,
+        "Dens": 0.92281145643778
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 2536.82582121462,
+        "Dens": 0.88814905085924
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 2824.7107664072,
+        "Dens": 0.846518323053673
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 3145.2655705138,
+        "Dens": 0.823323839102605
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 3502.19768576243,
+        "Dens": 0.852380652484324
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 3899.63529475704,
+        "Dens": 0.939051865292052
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 4342.17505594753,
+        "Dens": 1.04150941268839
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 4834.93526736777,
+        "Dens": 1.07473824322798
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 5383.61506351926,
+        "Dens": 0.963789897906534
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 5994.56033005598,
+        "Dens": 0.717959857477571
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 6674.83709862242,
+        "Dens": 0.417570300313393
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 7432.31327070991,
+        "Dens": 0.173555331663423
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 8275.74961572786,
+        "Dens": 0.0475504442237514
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "DEL",
+        "Len": 9214.90109574971,
+        "Dens": 0.00812777511273093
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 327.786606172881,
+        "Dens": 0.00066787946291951
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 364.633726229132,
+        "Dens": 0.00622363363573385
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 405.62290160696,
+        "Dens": 0.0362913268265092
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 451.219748676404,
+        "Dens": 0.138362349378054
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 501.942224635236,
+        "Dens": 0.358036417376101
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 558.366511241632,
+        "Dens": 0.638911061632391
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 621.133559948496,
+        "Dens": 0.796236519371035
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 690.956372788867,
+        "Dens": 0.74674101397744
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 768.628101719595,
+        "Dens": 0.651614511907113
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 855.031058427757,
+        "Dens": 0.664045881589438
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 951.14673694665,
+        "Dens": 0.759140784766432
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 1058.06696293325,
+        "Dens": 0.860864406661916
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 1177.0062962573,
+        "Dens": 0.964775391755064
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 1309.31582778917,
+        "Dens": 1.06137567246533
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 1456.4985271111,
+        "Dens": 1.07707507312287
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 1620.22631549398,
+        "Dens": 1.01073657447726
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 1802.35905808023,
+        "Dens": 0.962831623540124
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 2004.96569101424,
+        "Dens": 0.984252570187135
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 2230.34772351408,
+        "Dens": 1.00719890784894
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 2481.065381856,
+        "Dens": 0.952642535931967
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 2759.9666922544,
+        "Dens": 0.848380904419834
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 3070.21983300389,
+        "Dens": 0.787299679262345
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 3415.34912338775,
+        "Dens": 0.817166101107385
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 3799.27505816834,
+        "Dens": 0.915740057191545
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 4226.35884243138,
+        "Dens": 1.03273272944468
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 4701.45193267722,
+        "Dens": 1.09180459122909
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 5229.95114692115,
+        "Dens": 1.00752395970355
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 5817.85996982558,
+        "Dens": 0.761683457079695
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 6471.85674925945,
+        "Dens": 0.439432379434005
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 7199.3705589636,
+        "Dens": 0.178362513380085
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 8008.66558908349,
+        "Dens": 0.0474194054607951
+      },
+      {
+        "Sample": "HTR001",
+        "Type": "INS",
+        "Len": 8908.93502320334,
+        "Dens": 0.00785750142227149
+      }
+    ],
+    "n_by_type": {
+      "DEL": 4000,
+      "INS": 4000
+    },
+    "skipped": [],
+    "msg": ""
+  },
+  "insdel": {
+    "gene": "BnaC03G0029800ZS",
+    "plot_px": 880,
+    "n_lane": 15,
+    "y_lab": [
+      "ZS11 (ref)",
+      "quinta (8)",
+      "darmor (6)",
+      "EXpress617 (4)",
+      "NY (3)",
+      "ganganF73 (0)",
+      "HTR001 (0)",
+      "laurentian (0)",
+      "no2127 (0)",
+      "shengli (0)",
+      "Tapi (0)",
+      "westar (0)",
+      "zheyou (0)",
+      "zs4 (0)",
+      "ZS9 (0)",
+      "ZY821 (0)"
+    ],
+    "events": [
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "INS",
+        "start": 1463712,
+        "end": 1463712,
+        "len": 10,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1463712,
+        "x2": 1463727.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 252.279067138871,
+        "lab_px": 57.2,
+        "lab": "+10 bp",
+        "lab_rank": 8,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|quinta|INS|1463712|1463712|10|Intron",
+        "tip": "quinta · INS · 10 bp · at 1,463,712 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "DEL",
+        "start": 1463778,
+        "end": 1464083,
+        "len": 305,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1463778,
+        "x2": 1464083,
+        "w_px": 20.2245497701756,
+        "centre_px": 266.26780197423,
+        "lab_px": 64.4,
+        "lab": "-305 bp",
+        "lab_rank": 1,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|quinta|DEL|1463778|1464083|305|Intron",
+        "tip": "quinta · DEL · 305 bp · 1,463,778–1,464,083 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "DEL",
+        "start": 1465000,
+        "end": 1465040,
+        "len": 40,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1465000,
+        "x2": 1465040,
+        "w_px": 2.65239996985909,
+        "centre_px": 338.512546153267,
+        "lab_px": 57.2,
+        "lab": "-40 bp",
+        "lab_rank": 2,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|quinta|DEL|1465000|1465040|40|Intron",
+        "tip": "quinta · DEL · 40 bp · 1,465,000–1,465,040 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "DEL",
+        "start": 1465046,
+        "end": 1465059,
+        "len": 13,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1465046,
+        "x2": 1465061.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 340.736606133671,
+        "lab_px": 57.2,
+        "lab": "-13 bp",
+        "lab_rank": 7,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|quinta|DEL|1465046|1465059|13|Intron",
+        "tip": "quinta · DEL · 13 bp · 1,465,046–1,465,059 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "DEL",
+        "start": 1465363,
+        "end": 1465382,
+        "len": 19,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1465363,
+        "x2": 1465382,
+        "w_px": 1.25988998568307,
+        "centre_px": 361.88682088765,
+        "lab_px": 57.2,
+        "lab": "-19 bp",
+        "lab_rank": 3,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|quinta|DEL|1465363|1465382|19|Intron",
+        "tip": "quinta · DEL · 19 bp · 1,465,363–1,465,382 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "INS",
+        "start": 1465548,
+        "end": 1465548,
+        "len": 14,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1465548,
+        "x2": 1465563.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 374.024225755403,
+        "lab_px": 57.2,
+        "lab": "+14 bp",
+        "lab_rank": 5,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|quinta|INS|1465548|1465548|14|Intron",
+        "tip": "quinta · INS · 14 bp · at 1,465,548 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "DEL",
+        "start": 1471095,
+        "end": 1471111,
+        "len": 16,
+        "region": "CDS",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1471095,
+        "x2": 1471111,
+        "w_px": 1.06095998794364,
+        "centre_px": 741.876271569588,
+        "lab_px": 57.2,
+        "lab": "-16 bp",
+        "lab_rank": 4,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|quinta|DEL|1471095|1471111|16|CDS",
+        "tip": "quinta · DEL · 16 bp · 1,471,095–1,471,111 · CDS"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "quinta",
+        "type": "INS",
+        "start": 1471190,
+        "end": 1471190,
+        "len": 14,
+        "region": "Flank",
+        "n_rec": 1,
+        "y": 1,
+        "x1": 1471190,
+        "x2": 1471205.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 748.145241504028,
+        "lab_px": 57.2,
+        "lab": "+14 bp",
+        "lab_rank": 6,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|quinta|INS|1471190|1471190|14|Flank",
+        "tip": "quinta · INS · 14 bp · at 1,471,190 · Flank"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "darmor",
+        "type": "DEL",
+        "start": 1465000,
+        "end": 1465040,
+        "len": 40,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 2,
+        "x1": 1465000,
+        "x2": 1465040,
+        "w_px": 2.65239996985909,
+        "centre_px": 338.512546153267,
+        "lab_px": 57.2,
+        "lab": "-40 bp",
+        "lab_rank": 1,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|darmor|DEL|1465000|1465040|40|Intron",
+        "tip": "darmor · DEL · 40 bp · 1,465,000–1,465,040 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "darmor",
+        "type": "DEL",
+        "start": 1465046,
+        "end": 1465059,
+        "len": 13,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 2,
+        "x1": 1465046,
+        "x2": 1465061.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 340.736606133671,
+        "lab_px": 57.2,
+        "lab": "-13 bp",
+        "lab_rank": 6,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|darmor|DEL|1465046|1465059|13|Intron",
+        "tip": "darmor · DEL · 13 bp · 1,465,046–1,465,059 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "darmor",
+        "type": "DEL",
+        "start": 1465363,
+        "end": 1465382,
+        "len": 19,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 2,
+        "x1": 1465363,
+        "x2": 1465382,
+        "w_px": 1.25988998568307,
+        "centre_px": 361.88682088765,
+        "lab_px": 57.2,
+        "lab": "-19 bp",
+        "lab_rank": 2,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|darmor|DEL|1465363|1465382|19|Intron",
+        "tip": "darmor · DEL · 19 bp · 1,465,363–1,465,382 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "darmor",
+        "type": "INS",
+        "start": 1465548,
+        "end": 1465548,
+        "len": 14,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 2,
+        "x1": 1465548,
+        "x2": 1465563.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 374.024225755403,
+        "lab_px": 57.2,
+        "lab": "+14 bp",
+        "lab_rank": 4,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|darmor|INS|1465548|1465548|14|Intron",
+        "tip": "darmor · INS · 14 bp · at 1,465,548 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "darmor",
+        "type": "DEL",
+        "start": 1471095,
+        "end": 1471111,
+        "len": 16,
+        "region": "CDS",
+        "n_rec": 1,
+        "y": 2,
+        "x1": 1471095,
+        "x2": 1471111,
+        "w_px": 1.06095998794364,
+        "centre_px": 741.876271569588,
+        "lab_px": 57.2,
+        "lab": "-16 bp",
+        "lab_rank": 3,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|darmor|DEL|1471095|1471111|16|CDS",
+        "tip": "darmor · DEL · 16 bp · 1,471,095–1,471,111 · CDS"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "darmor",
+        "type": "INS",
+        "start": 1471190,
+        "end": 1471190,
+        "len": 14,
+        "region": "Flank",
+        "n_rec": 1,
+        "y": 2,
+        "x1": 1471190,
+        "x2": 1471205.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 748.145241504028,
+        "lab_px": 57.2,
+        "lab": "+14 bp",
+        "lab_rank": 5,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|darmor|INS|1471190|1471190|14|Flank",
+        "tip": "darmor · INS · 14 bp · at 1,471,190 · Flank"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "EXpress617",
+        "type": "DEL",
+        "start": 1463778,
+        "end": 1464083,
+        "len": 305,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 3,
+        "x1": 1463778,
+        "x2": 1464083,
+        "w_px": 20.2245497701756,
+        "centre_px": 266.26780197423,
+        "lab_px": 64.4,
+        "lab": "-305 bp",
+        "lab_rank": 1,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|EXpress617|DEL|1463778|1464083|305|Intron",
+        "tip": "EXpress617 · DEL · 305 bp · 1,463,778–1,464,083 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "EXpress617",
+        "type": "INS",
+        "start": 1465548,
+        "end": 1465548,
+        "len": 14,
+        "region": "Intron",
+        "n_rec": 1,
+        "y": 3,
+        "x1": 1465548,
+        "x2": 1465563.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 374.024225755403,
+        "lab_px": 57.2,
+        "lab": "+14 bp",
+        "lab_rank": 3,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|EXpress617|INS|1465548|1465548|14|Intron",
+        "tip": "EXpress617 · INS · 14 bp · at 1,465,548 · Intron"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "EXpress617",
+        "type": "DEL",
+        "start": 1471095,
+        "end": 1471111,
+        "len": 16,
+        "region": "CDS",
+        "n_rec": 1,
+        "y": 3,
+        "x1": 1471095,
+        "x2": 1471111,
+        "w_px": 1.06095998794364,
+        "centre_px": 741.876271569588,
+        "lab_px": 57.2,
+        "lab": "-16 bp",
+        "lab_rank": 2,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|EXpress617|DEL|1471095|1471111|16|CDS",
+        "tip": "EXpress617 · DEL · 16 bp · 1,471,095–1,471,111 · CDS"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "EXpress617",
+        "type": "INS",
+        "start": 1471190,
+        "end": 1471190,
+        "len": 14,
+        "region": "Flank",
+        "n_rec": 1,
+        "y": 3,
+        "x1": 1471190,
+        "x2": 1471205.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 748.145241504028,
+        "lab_px": 57.2,
+        "lab": "+14 bp",
+        "lab_rank": 4,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|EXpress617|INS|1471190|1471190|14|Flank",
+        "tip": "EXpress617 · INS · 14 bp · at 1,471,190 · Flank"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "NY",
+        "type": "DEL",
+        "start": 1461057,
+        "end": 1461084,
+        "len": 27,
+        "region": "Flank",
+        "n_rec": 1,
+        "y": 4,
+        "x1": 1461057,
+        "x2": 1461084,
+        "w_px": 1.79036997965489,
+        "centre_px": 76.6212041293045,
+        "lab_px": 57.2,
+        "lab": "-27 bp",
+        "lab_rank": 2,
+        "show_lab": false,
+        "did": "BnaC03G0029800ZS|NY|DEL|1461057|1461084|27|Flank",
+        "tip": "NY · DEL · 27 bp · 1,461,057–1,461,084 · Flank"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "NY",
+        "type": "INS",
+        "start": 1461706,
+        "end": 1461706,
+        "len": 127,
+        "region": "Flank",
+        "n_rec": 1,
+        "y": 4,
+        "x1": 1461706,
+        "x2": 1461721.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 119.261208650437,
+        "lab_px": 64.4,
+        "lab": "+127 bp",
+        "lab_rank": 1,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|NY|INS|1461706|1461706|127|Flank",
+        "tip": "NY · INS · 127 bp · at 1,461,706 · Flank"
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "sample": "NY",
+        "type": "INS",
+        "start": 1473114,
+        "end": 1473114,
+        "len": 25,
+        "region": "Flank",
+        "n_rec": 1,
+        "y": 4,
+        "x1": 1473114,
+        "x2": 1473129.08068182,
+        "w_px": 0.999999999992702,
+        "centre_px": 875.72568005425,
+        "lab_px": 57.2,
+        "lab": "+25 bp",
+        "lab_rank": 3,
+        "show_lab": true,
+        "did": "BnaC03G0029800ZS|NY|INS|1473114|1473114|25|Flank",
+        "tip": "NY · INS · 25 bp · at 1,473,114 · Flank"
+      }
+    ],
+    "labelled": [
+      {
+        "did": "BnaC03G0029800ZS|NY|INS|1461706|1461706|127|Flank",
+        "lab": "+127 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|EXpress617|DEL|1463778|1464083|305|Intron",
+        "lab": "-305 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|quinta|DEL|1463778|1464083|305|Intron",
+        "lab": "-305 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|quinta|DEL|1465000|1465040|40|Intron",
+        "lab": "-40 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|darmor|DEL|1465000|1465040|40|Intron",
+        "lab": "-40 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|EXpress617|INS|1465548|1465548|14|Intron",
+        "lab": "+14 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|EXpress617|DEL|1471095|1471111|16|CDS",
+        "lab": "-16 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|quinta|DEL|1471095|1471111|16|CDS",
+        "lab": "-16 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|darmor|DEL|1471095|1471111|16|CDS",
+        "lab": "-16 bp"
+      },
+      {
+        "did": "BnaC03G0029800ZS|NY|INS|1473114|1473114|25|Flank",
+        "lab": "+25 bp"
+      }
+    ]
+  },
+  "matrix": {
+    "n_sv": 33,
+    "all_samples": [
+      "darmor",
+      "EXpress617",
+      "ganganF73",
+      "HTR001",
+      "laurentian",
+      "no2127",
+      "NY",
+      "quinta",
+      "shengli",
+      "Tapi",
+      "westar",
+      "zheyou",
+      "zs4",
+      "ZS9",
+      "ZY821"
+    ],
+    "x_lab": [
+      "darmor",
+      "EXpress617",
+      "ganganF73",
+      "HTR001",
+      "laurentian",
+      "no2127",
+      "NY",
+      "quinta",
+      "shengli",
+      "Tapi",
+      "westar",
+      "zheyou",
+      "zs4",
+      "ZS9",
+      "ZY821"
+    ],
+    "n_tiles": 495,
+    "genes_drawn": [
+      "BnaC03G0001300ZS",
+      "BnaC03G0009600ZS",
+      "BnaC03G0029800ZS"
+    ],
+    "tiles_md5": "e78ef6ca721cf481be89dea6ba490a2c",
+    "tiles": [
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "TRANS 8,808–286,999",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 64,988–65,002",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,259–65,259",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 65,474–65,474",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 65,527–65,555",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 66,278–66,278",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,820–66,830",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 66,926–66,941",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 67,551–67,575",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 68,057–68,057",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 68,752–68,767",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "westar",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 69,512–69,512",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "DEL 70,265–70,284",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0001300ZS",
+        "label": "INS 71,107–71,107",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,752–461,779",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 461,879–461,891",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 463,601–463,616",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 465,835–465,851",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 466,006–466,006",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "INS 468,454–468,454",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "Tapi",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "TRANS 468,814–469,962",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0009600ZS",
+        "label": "DEL 469,012–469,032",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "NY",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,461,057–1,461,084",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "NY",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,461,706–1,461,706",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,463,712–1,463,712",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,463,778–1,464,083",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,023–1,465,049",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,465,363–1,465,382",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,465,548–1,465,548",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "DEL 1,471,095–1,471,111",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "darmor",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,471,190–1,471,190",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "EXpress617",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "NY",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "Tapi",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "no2127",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "quinta",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "TRANS 1,471,536–1,473,828",
+        "sample": "zs4",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "EXpress617",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "HTR001",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "NY",
+        "present": 1
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "Tapi",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "ZS9",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "ZY821",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "darmor",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "ganganF73",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "laurentian",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "no2127",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "quinta",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "shengli",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "westar",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "zheyou",
+        "present": 0
+      },
+      {
+        "Gene": "BnaC03G0029800ZS",
+        "label": "INS 1,473,114–1,473,114",
+        "sample": "zs4",
+        "present": 0
+      }
+    ]
+  }
+}

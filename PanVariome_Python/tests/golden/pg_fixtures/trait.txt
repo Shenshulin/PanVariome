@@ -1,0 +1,5 @@
+ID	gA	gB	gC	gD
+height	1.2	3.4	2.2	5.1
+width	5	NA	7	9
+depth	0.5	0.7	0.9	1.1
+free	10	11	12	13

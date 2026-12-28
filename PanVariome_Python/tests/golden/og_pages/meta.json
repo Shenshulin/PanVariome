@@ -1,0 +1,10 @@
+{
+  "gc_rows": 204,
+  "gc_cols": 16,
+  "og_rows": 193,
+  "og_cols": 7,
+  "og_dropped": 11,
+  "gc_genomes": ["Bna_Express617.bahd", "Bna_HTR001.bahd", "Bna_NY7.bahd", "Bna_Tapidor.bahd", "Bna_ZS11.bahd", "Bna_ZS4.bahd", "Bna_ZS9.bahd", "Bna_ZY821.bahd", "Bna_darmor.bahd", "Bna_ganganF73.bahd", "Bna_laurentian.bahd", "Bna_no2127.bahd", "Bna_quinta.bahd", "Bna_shengli.bahd", "Bna_westar.bahd", "Bna_zheyou.bahd"],
+  "og_genomes": ["Bna_HTR001.bahd", "Bna_NY7.bahd", "Bna_ZS11.bahd", "Bna_ZS4.bahd", "Bna_ZS9.bahd", "Bna_ZY821.bahd", "Bna_westar.bahd"],
+  "traits": ["OC", "PC", "GLS", "C18:1", "C22:1", "C18:2", "C18:3", "C16:0", "C18:0"]
+}

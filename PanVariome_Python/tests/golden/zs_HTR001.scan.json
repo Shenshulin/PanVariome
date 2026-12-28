@@ -1,0 +1,2524 @@
+{
+  "generator": "R/syri_io.R::syri_scan_file",
+  "generated_at": "2026-11-18 14:45:49",
+  "r_version": "4.6.0",
+  "source_file": "zs_HTR001syri.out",
+  "source_path": "D:/syri/syri_out/zs_HTR001syri.out",
+  "source_size": 280579409,
+  "source_mtime": 1784531013.23382,
+  "drop_snp": true,
+  "sample": "zs_HTR001",
+  "n_raw": 3150594,
+  "n_records": 1177700,
+  "n_snp": 1972894,
+  "by_class": [
+    {
+      "Class": "SR",
+      "N": 21454
+    },
+    {
+      "Class": "AL",
+      "N": 37233
+    },
+    {
+      "Class": "ShV",
+      "N": 1105444
+    },
+    {
+      "Class": "NOTAL",
+      "N": 13569
+    }
+  ],
+  "by_type": [
+    {
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 550163
+    },
+    {
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 547188
+    },
+    {
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 26567
+    },
+    {
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 13569
+    },
+    {
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 9691
+    },
+    {
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 5532
+    },
+    {
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 3898
+    },
+    {
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 3732
+    },
+    {
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 3437
+    },
+    {
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 2586
+    },
+    {
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 1945
+    },
+    {
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 1938
+    },
+    {
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 1695
+    },
+    {
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 1418
+    },
+    {
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 1287
+    },
+    {
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 1161
+    },
+    {
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 1006
+    },
+    {
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 463
+    },
+    {
+      "Class": "SR",
+      "Type": "INV",
+      "N": 424
+    }
+  ],
+  "by_dup": [
+    {
+      "DupType": "copyloss",
+      "N": 1112
+    },
+    {
+      "DupType": "copygain",
+      "N": 1055
+    }
+  ],
+  "len_summary": [
+    {
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 550163,
+      "Min": 1,
+      "Q1": 1,
+      "Median": 1,
+      "Q3": 2,
+      "Max": 62124,
+      "TotalBp": 10377600
+    },
+    {
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 547188,
+      "Min": 1,
+      "Q1": 1,
+      "Median": 1,
+      "Q3": 1,
+      "Max": 99381,
+      "TotalBp": 9802327
+    },
+    {
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 26567,
+      "Min": 101,
+      "Q1": 1209,
+      "Median": 3770,
+      "Q3": 11129.5,
+      "Max": 1781702,
+      "TotalBp": 673738897
+    },
+    {
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 9691,
+      "Min": 2,
+      "Q1": 237.5,
+      "Median": 1421,
+      "Q3": 5167,
+      "Max": 4596729,
+      "TotalBp": 88398850
+    },
+    {
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 7060,
+      "Min": 1,
+      "Q1": 500,
+      "Median": 3258.5,
+      "Q3": 10861.5,
+      "Max": 555207,
+      "TotalBp": 84102944
+    },
+    {
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 5532,
+      "Min": 103,
+      "Q1": 8574.5,
+      "Median": 27702.5,
+      "Q3": 81035.75,
+      "Max": 6986686,
+      "TotalBp": 705882702
+    },
+    {
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 3898,
+      "Min": 6,
+      "Q1": 9,
+      "Median": 11,
+      "Q3": 21,
+      "Max": 54489,
+      "TotalBp": 5839855
+    },
+    {
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 3732,
+      "Min": 45,
+      "Q1": 508.75,
+      "Median": 1071,
+      "Q3": 3979,
+      "Max": 151039,
+      "TotalBp": 12818961
+    },
+    {
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 3437,
+      "Min": 101,
+      "Q1": 794,
+      "Median": 2285,
+      "Q3": 6435,
+      "Max": 975802,
+      "TotalBp": 45952977
+    },
+    {
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 2586,
+      "Min": 102,
+      "Q1": 1317,
+      "Median": 4600,
+      "Q3": 13310.75,
+      "Max": 884737,
+      "TotalBp": 44710533
+    },
+    {
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 1945,
+      "Min": 101,
+      "Q1": 642,
+      "Median": 1557,
+      "Q3": 5024,
+      "Max": 14803250,
+      "TotalBp": 50510862
+    },
+    {
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 1938,
+      "Min": 101,
+      "Q1": 699.5,
+      "Median": 1855.5,
+      "Q3": 5065.25,
+      "Max": 236757,
+      "TotalBp": 11685634
+    },
+    {
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 1695,
+      "Min": 101,
+      "Q1": 695,
+      "Median": 1780,
+      "Q3": 4935,
+      "Max": 1058560,
+      "TotalBp": 12789296
+    },
+    {
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 1418,
+      "Min": 101,
+      "Q1": 1004.5,
+      "Median": 3234,
+      "Q3": 8570.75,
+      "Max": 786344,
+      "TotalBp": 13993767
+    },
+    {
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 1287,
+      "Min": 103,
+      "Q1": 1093,
+      "Median": 3397,
+      "Q3": 8895,
+      "Max": 158918,
+      "TotalBp": 12527340
+    },
+    {
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 1161,
+      "Min": 101,
+      "Q1": 847,
+      "Median": 2811,
+      "Q3": 7029,
+      "Max": 1615506,
+      "TotalBp": 14883068
+    },
+    {
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 1006,
+      "Min": 103,
+      "Q1": 982.75,
+      "Median": 3140,
+      "Q3": 7644.75,
+      "Max": 568726,
+      "TotalBp": 13715867
+    },
+    {
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 463,
+      "Min": 50,
+      "Q1": 303.5,
+      "Median": 842,
+      "Q3": 4119.5,
+      "Max": 52949,
+      "TotalBp": 1846129
+    },
+    {
+      "Class": "SR",
+      "Type": "INV",
+      "N": 424,
+      "Min": 117,
+      "Q1": 5882.25,
+      "Median": 13920.5,
+      "Q3": 40092,
+      "Max": 15998510,
+      "TotalBp": 100220892
+    }
+  ],
+  "by_chr": [
+    {
+      "ChrA": "(B侧未比对)",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 6509
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 84
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 124
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 59
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 145
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1632
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 189
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 458
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 63
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 517
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 18
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 55
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 132
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 425
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 137
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 248
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 191
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 31655
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 28086
+    },
+    {
+      "ChrA": "scaffoldA01",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 31
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 47
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 26
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 48
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 184
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 2306
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 188
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 593
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 46
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 784
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 12
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 45
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 165
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 501
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 168
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 249
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 264
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 23480
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 25157
+    },
+    {
+      "ChrA": "scaffoldA02",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 19
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 83
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 47
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 56
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 123
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 2014
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 460
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 419
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 47
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 796
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 16
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 51
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 120
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 426
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 140
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 303
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 279
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 32435
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 31116
+    },
+    {
+      "ChrA": "scaffoldA03",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 15
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 70
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 268
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 57
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 100
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1602
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 178
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 429
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 65
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 609
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 14
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 55
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 93
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 389
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 136
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 219
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 220
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 17427
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 23398
+    },
+    {
+      "ChrA": "scaffoldA04",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 13
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 214
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 64
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 160
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 220
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 2096
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 400
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 769
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 157
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 685
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 25
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 157
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 212
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 505
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 234
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 305
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 271
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 26150
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 28818
+    },
+    {
+      "ChrA": "scaffoldA05",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 27
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 143
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 539
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 166
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 98
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 446
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 78
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 299
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 115
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 385
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 15
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 102
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 87
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 113
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 71
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 123
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 128
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 28790
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 36340
+    },
+    {
+      "ChrA": "scaffoldA06",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 18
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 39
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 21
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 42
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 57
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 659
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 404
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 192
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 36
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 344
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 11
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 37
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 47
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 141
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 56
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 148
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 121
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 17703
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 18176
+    },
+    {
+      "ChrA": "scaffoldA07",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 6
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 73
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 104
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 56
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 115
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1705
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 108
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 439
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 70
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 524
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 21
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 52
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 113
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 412
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 106
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 199
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 222
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 15898
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 17554
+    },
+    {
+      "ChrA": "scaffoldA08",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 13
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 198
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 157
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 174
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 169
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 2348
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 272
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 731
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 169
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 815
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 27
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 146
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 152
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 552
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 179
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 320
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 291
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 30356
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 34753
+    },
+    {
+      "ChrA": "scaffoldA09",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 48
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 71
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 115
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 65
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 126
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1915
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 136
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 432
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 71
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 634
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 15
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 64
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 118
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 430
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 133
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 222
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 264
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 17664
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 20104
+    },
+    {
+      "ChrA": "scaffoldA10",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 11
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 70
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 88
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 91
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 125
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 978
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 152
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 325
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 52
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 356
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 16
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 29
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 83
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 149
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 112
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 159
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 151
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 28619
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 27807
+    },
+    {
+      "ChrA": "scaffoldC01",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 25
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 36
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 72
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 21
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 40
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 682
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 40
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 200
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 33
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 197
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 39
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 19
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 38
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 143
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 34
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 103
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 91
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 39699
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 26948
+    },
+    {
+      "ChrA": "scaffoldC02",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 30
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 67
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 223
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 27
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 59
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1743
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 126
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 357
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 46
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 745
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 44
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 24
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 51
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 291
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 76
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 266
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 205
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 41423
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 37766
+    },
+    {
+      "ChrA": "scaffoldC03",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 29
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 73
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 165
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 32
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 132
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1694
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 146
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 447
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 64
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 637
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 45
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 24
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 75
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 290
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 130
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 216
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 247
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 40555
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 39152
+    },
+    {
+      "ChrA": "scaffoldC04",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 38
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 20
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 28
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 44
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 74
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1134
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 84
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 234
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 18
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 334
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 21
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 25
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 57
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 176
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 79
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 174
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 184
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 31310
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 28580
+    },
+    {
+      "ChrA": "scaffoldC05",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 19
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 69
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 405
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 136
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 20
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 456
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 288
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 112
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 53
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 380
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 14
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 73
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 19
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 76
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 24
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 198
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 157
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 26598
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 29419
+    },
+    {
+      "ChrA": "scaffoldC06",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 25
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 23
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 22
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 15
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 46
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 882
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 75
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 167
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 19
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 286
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 18
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 13
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 40
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 127
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 47
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 125
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 132
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 34667
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 27844
+    },
+    {
+      "ChrA": "scaffoldC07",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 24
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 22
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 62
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 20
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 65
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1209
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 39
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 245
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 21
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 378
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 28
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 19
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 58
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 200
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 36
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 165
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 160
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 32035
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 36248
+    },
+    {
+      "ChrA": "scaffoldC08",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 27
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "AL",
+      "Type": "DUPAL",
+      "N": 16
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "AL",
+      "Type": "INVAL",
+      "N": 56
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "AL",
+      "Type": "INVDPAL",
+      "N": 18
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "AL",
+      "Type": "INVTRAL",
+      "N": 40
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "AL",
+      "Type": "SYNAL",
+      "N": 1066
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "AL",
+      "Type": "TRANSAL",
+      "N": 74
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "NOTAL",
+      "Type": "NOTAL",
+      "N": 212
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "DUP",
+      "N": 16
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "HDR",
+      "N": 285
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "INV",
+      "N": 25
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "INVDP",
+      "N": 16
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "INVTR",
+      "N": 35
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "SYN",
+      "N": 186
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "SR",
+      "Type": "TRANS",
+      "N": 47
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "ShV",
+      "Type": "CPG",
+      "N": 156
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "ShV",
+      "Type": "CPL",
+      "N": 154
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "ShV",
+      "Type": "DEL",
+      "N": 33699
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "ShV",
+      "Type": "INS",
+      "N": 29922
+    },
+    {
+      "ChrA": "scaffoldC09",
+      "Class": "ShV",
+      "Type": "TDM",
+      "N": 45
+    }
+  ]
+}
